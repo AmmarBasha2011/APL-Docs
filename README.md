@@ -5,6 +5,7 @@
 
 - الريبو الرئيسي: [APL](https://github.com/AmmarBasha2011/APL)
 - الأمثلة: [APL-Examples](https://github.com/AmmarBasha2011/APL-Examples)
+- تجربة من غير تثبيت: [ملهى APL في المتصفح](https://ammarbasha2011.github.io/APL/playground/)
 
 ## المحتويات
 
@@ -16,7 +17,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (106)
+## المكتبات الرسمية (111)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -27,6 +28,7 @@
 | aiohttp | [apl-aiohttp](https://github.com/AmmarBasha2011/apl-aiohttp) |
 | archive | [apl-archive](https://github.com/AmmarBasha2011/apl-archive) |
 | argparse | [apl-argparse](https://github.com/AmmarBasha2011/apl-argparse) |
+| arrow | [apl-arrow](https://github.com/AmmarBasha2011/apl-arrow) |
 | astropy_ext | [apl-astropy_ext](https://github.com/AmmarBasha2011/apl-astropy_ext) |
 | asyncio | [apl-asyncio](https://github.com/AmmarBasha2011/apl-asyncio) |
 | base64 | [apl-base64](https://github.com/AmmarBasha2011/apl-base64) |
@@ -37,6 +39,7 @@
 | cdp_use | [apl-cdp_use](https://github.com/AmmarBasha2011/apl-cdp_use) |
 | celery | [apl-celery](https://github.com/AmmarBasha2011/apl-celery) |
 | collections | [apl-collections](https://github.com/AmmarBasha2011/apl-collections) |
+| colorama | [apl-colorama](https://github.com/AmmarBasha2011/apl-colorama) |
 | configparser | [apl-configparser](https://github.com/AmmarBasha2011/apl-configparser) |
 | crypto_ext | [apl-crypto_ext](https://github.com/AmmarBasha2011/apl-crypto_ext) |
 | csv | [apl-csv](https://github.com/AmmarBasha2011/apl-csv) |
@@ -107,10 +110,12 @@
 | subprocess | [apl-subprocess](https://github.com/AmmarBasha2011/apl-subprocess) |
 | sympy_ext | [apl-sympy_ext](https://github.com/AmmarBasha2011/apl-sympy_ext) |
 | syslib | [apl-syslib](https://github.com/AmmarBasha2011/apl-syslib) |
+| tabulate | [apl-tabulate](https://github.com/AmmarBasha2011/apl-tabulate) |
 | taskdeep | [apl-taskdeep](https://github.com/AmmarBasha2011/apl-taskdeep) |
 | telegram | [apl-telegram](https://github.com/AmmarBasha2011/apl-telegram) |
 | tenacity | [apl-tenacity](https://github.com/AmmarBasha2011/apl-tenacity) |
 | textdata | [apl-textdata](https://github.com/AmmarBasha2011/apl-textdata) |
+| textdistance | [apl-textdistance](https://github.com/AmmarBasha2011/apl-textdistance) |
 | textual | [apl-textual](https://github.com/AmmarBasha2011/apl-textual) |
 | textwrap | [apl-textwrap](https://github.com/AmmarBasha2011/apl-textwrap) |
 | threading | [apl-threading](https://github.com/AmmarBasha2011/apl-threading) |
@@ -121,6 +126,7 @@
 | utildeep | [apl-utildeep](https://github.com/AmmarBasha2011/apl-utildeep) |
 | utiltools | [apl-utiltools](https://github.com/AmmarBasha2011/apl-utiltools) |
 | uuid | [apl-uuid](https://github.com/AmmarBasha2011/apl-uuid) |
+| validators | [apl-validators](https://github.com/AmmarBasha2011/apl-validators) |
 | web | [apl-web](https://github.com/AmmarBasha2011/apl-web) |
 | webdeep | [apl-webdeep](https://github.com/AmmarBasha2011/apl-webdeep) |
 | weblibs | [apl-weblibs](https://github.com/AmmarBasha2011/apl-weblibs) |
