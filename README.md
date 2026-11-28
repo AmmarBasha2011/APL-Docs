@@ -17,7 +17,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (111)
+## المكتبات الرسمية (116)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -62,6 +62,7 @@
 | humanize | [apl-humanize](https://github.com/AmmarBasha2011/apl-humanize) |
 | idlelib | [apl-idlelib](https://github.com/AmmarBasha2011/apl-idlelib) |
 | itertools | [apl-itertools](https://github.com/AmmarBasha2011/apl-itertools) |
+| jinja2 | [apl-jinja2](https://github.com/AmmarBasha2011/apl-jinja2) |
 | json | [apl-json](https://github.com/AmmarBasha2011/apl-json) |
 | lightgbm | [apl-lightgbm](https://github.com/AmmarBasha2011/apl-lightgbm) |
 | logging | [apl-logging](https://github.com/AmmarBasha2011/apl-logging) |
@@ -71,6 +72,7 @@
 | more_itertools | [apl-more_itertools](https://github.com/AmmarBasha2011/apl-more_itertools) |
 | mypy | [apl-mypy](https://github.com/AmmarBasha2011/apl-mypy) |
 | net | [apl-net](https://github.com/AmmarBasha2011/apl-net) |
+| networkx | [apl-networkx](https://github.com/AmmarBasha2011/apl-networkx) |
 | nltk_ext | [apl-nltk_ext](https://github.com/AmmarBasha2011/apl-nltk_ext) |
 | numdeep | [apl-numdeep](https://github.com/AmmarBasha2011/apl-numdeep) |
 | numpy | [apl-numpy](https://github.com/AmmarBasha2011/apl-numpy) |
@@ -81,16 +83,19 @@
 | os | [apl-os](https://github.com/AmmarBasha2011/apl-os) |
 | pandas_ext | [apl-pandas_ext](https://github.com/AmmarBasha2011/apl-pandas_ext) |
 | pathlib | [apl-pathlib](https://github.com/AmmarBasha2011/apl-pathlib) |
+| pillow | [apl-pillow](https://github.com/AmmarBasha2011/apl-pillow) |
 | pkgs_ext1 | [apl-pkgs_ext1](https://github.com/AmmarBasha2011/apl-pkgs_ext1) |
 | pkgs_ext2 | [apl-pkgs_ext2](https://github.com/AmmarBasha2011/apl-pkgs_ext2) |
 | plotly_ext | [apl-plotly_ext](https://github.com/AmmarBasha2011/apl-plotly_ext) |
 | polars | [apl-polars](https://github.com/AmmarBasha2011/apl-polars) |
 | pprint | [apl-pprint](https://github.com/AmmarBasha2011/apl-pprint) |
+| pydantic | [apl-pydantic](https://github.com/AmmarBasha2011/apl-pydantic) |
 | pygdeep | [apl-pygdeep](https://github.com/AmmarBasha2011/apl-pygdeep) |
 | random | [apl-random](https://github.com/AmmarBasha2011/apl-random) |
 | re | [apl-re](https://github.com/AmmarBasha2011/apl-re) |
 | redis | [apl-redis](https://github.com/AmmarBasha2011/apl-redis) |
 | requests | [apl-requests](https://github.com/AmmarBasha2011/apl-requests) |
+| rich | [apl-rich](https://github.com/AmmarBasha2011/apl-rich) |
 | scipy | [apl-scipy](https://github.com/AmmarBasha2011/apl-scipy) |
 | secauth | [apl-secauth](https://github.com/AmmarBasha2011/apl-secauth) |
 | secdeep | [apl-secdeep](https://github.com/AmmarBasha2011/apl-secdeep) |
