@@ -5,6 +5,7 @@
 
 - الريبو الرئيسي: [APL](https://github.com/AmmarBasha2011/APL)
 - الأمثلة: [APL-Examples](https://github.com/AmmarBasha2011/APL-Examples)
+- التوثيق كموقع، وكل مثال فيه زرار "جرّب": <https://ammarbasha2011.github.io/APL-Docs/>
 - تجربة من غير تثبيت: [ملهى APL في المتصفح](https://ammarbasha2011.github.io/APL/playground/)
 
 ## المحتويات
