@@ -17,7 +17,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (116)
+## المكتبات الرسمية (121)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -38,6 +38,7 @@
 | cachetools | [apl-cachetools](https://github.com/AmmarBasha2011/apl-cachetools) |
 | cdp_use | [apl-cdp_use](https://github.com/AmmarBasha2011/apl-cdp_use) |
 | celery | [apl-celery](https://github.com/AmmarBasha2011/apl-celery) |
+| click | [apl-click](https://github.com/AmmarBasha2011/apl-click) |
 | collections | [apl-collections](https://github.com/AmmarBasha2011/apl-collections) |
 | colorama | [apl-colorama](https://github.com/AmmarBasha2011/apl-colorama) |
 | configparser | [apl-configparser](https://github.com/AmmarBasha2011/apl-configparser) |
@@ -66,6 +67,7 @@
 | json | [apl-json](https://github.com/AmmarBasha2011/apl-json) |
 | lightgbm | [apl-lightgbm](https://github.com/AmmarBasha2011/apl-lightgbm) |
 | logging | [apl-logging](https://github.com/AmmarBasha2011/apl-logging) |
+| markdown | [apl-markdown](https://github.com/AmmarBasha2011/apl-markdown) |
 | math | [apl-math](https://github.com/AmmarBasha2011/apl-math) |
 | matplotlib_ext | [apl-matplotlib_ext](https://github.com/AmmarBasha2011/apl-matplotlib_ext) |
 | mediadeep | [apl-mediadeep](https://github.com/AmmarBasha2011/apl-mediadeep) |
@@ -89,8 +91,10 @@
 | plotly_ext | [apl-plotly_ext](https://github.com/AmmarBasha2011/apl-plotly_ext) |
 | polars | [apl-polars](https://github.com/AmmarBasha2011/apl-polars) |
 | pprint | [apl-pprint](https://github.com/AmmarBasha2011/apl-pprint) |
+| psutil | [apl-psutil](https://github.com/AmmarBasha2011/apl-psutil) |
 | pydantic | [apl-pydantic](https://github.com/AmmarBasha2011/apl-pydantic) |
 | pygdeep | [apl-pygdeep](https://github.com/AmmarBasha2011/apl-pygdeep) |
+| pygments | [apl-pygments](https://github.com/AmmarBasha2011/apl-pygments) |
 | random | [apl-random](https://github.com/AmmarBasha2011/apl-random) |
 | re | [apl-re](https://github.com/AmmarBasha2011/apl-re) |
 | redis | [apl-redis](https://github.com/AmmarBasha2011/apl-redis) |
@@ -125,6 +129,7 @@
 | textwrap | [apl-textwrap](https://github.com/AmmarBasha2011/apl-textwrap) |
 | threading | [apl-threading](https://github.com/AmmarBasha2011/apl-threading) |
 | time | [apl-time](https://github.com/AmmarBasha2011/apl-time) |
+| tqdm | [apl-tqdm](https://github.com/AmmarBasha2011/apl-tqdm) |
 | twisted_ext | [apl-twisted_ext](https://github.com/AmmarBasha2011/apl-twisted_ext) |
 | unittest | [apl-unittest](https://github.com/AmmarBasha2011/apl-unittest) |
 | urllib | [apl-urllib](https://github.com/AmmarBasha2011/apl-urllib) |
