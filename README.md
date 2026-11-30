@@ -18,7 +18,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (121)
+## المكتبات الرسمية (126)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -66,6 +66,7 @@
 | itertools | [apl-itertools](https://github.com/AmmarBasha2011/apl-itertools) |
 | jinja2 | [apl-jinja2](https://github.com/AmmarBasha2011/apl-jinja2) |
 | json | [apl-json](https://github.com/AmmarBasha2011/apl-json) |
+| jsonschema | [apl-jsonschema](https://github.com/AmmarBasha2011/apl-jsonschema) |
 | lightgbm | [apl-lightgbm](https://github.com/AmmarBasha2011/apl-lightgbm) |
 | logging | [apl-logging](https://github.com/AmmarBasha2011/apl-logging) |
 | markdown | [apl-markdown](https://github.com/AmmarBasha2011/apl-markdown) |
@@ -84,11 +85,13 @@
 | operator | [apl-operator](https://github.com/AmmarBasha2011/apl-operator) |
 | optuna | [apl-optuna](https://github.com/AmmarBasha2011/apl-optuna) |
 | os | [apl-os](https://github.com/AmmarBasha2011/apl-os) |
+| packaging | [apl-packaging](https://github.com/AmmarBasha2011/apl-packaging) |
 | pandas_ext | [apl-pandas_ext](https://github.com/AmmarBasha2011/apl-pandas_ext) |
 | pathlib | [apl-pathlib](https://github.com/AmmarBasha2011/apl-pathlib) |
 | pillow | [apl-pillow](https://github.com/AmmarBasha2011/apl-pillow) |
 | pkgs_ext1 | [apl-pkgs_ext1](https://github.com/AmmarBasha2011/apl-pkgs_ext1) |
 | pkgs_ext2 | [apl-pkgs_ext2](https://github.com/AmmarBasha2011/apl-pkgs_ext2) |
+| platformdirs | [apl-platformdirs](https://github.com/AmmarBasha2011/apl-platformdirs) |
 | plotly_ext | [apl-plotly_ext](https://github.com/AmmarBasha2011/apl-plotly_ext) |
 | polars | [apl-polars](https://github.com/AmmarBasha2011/apl-polars) |
 | pprint | [apl-pprint](https://github.com/AmmarBasha2011/apl-pprint) |
@@ -96,6 +99,7 @@
 | pydantic | [apl-pydantic](https://github.com/AmmarBasha2011/apl-pydantic) |
 | pygdeep | [apl-pygdeep](https://github.com/AmmarBasha2011/apl-pygdeep) |
 | pygments | [apl-pygments](https://github.com/AmmarBasha2011/apl-pygments) |
+| pyparsing | [apl-pyparsing](https://github.com/AmmarBasha2011/apl-pyparsing) |
 | random | [apl-random](https://github.com/AmmarBasha2011/apl-random) |
 | re | [apl-re](https://github.com/AmmarBasha2011/apl-re) |
 | redis | [apl-redis](https://github.com/AmmarBasha2011/apl-redis) |
@@ -134,6 +138,7 @@
 | twisted_ext | [apl-twisted_ext](https://github.com/AmmarBasha2011/apl-twisted_ext) |
 | unittest | [apl-unittest](https://github.com/AmmarBasha2011/apl-unittest) |
 | urllib | [apl-urllib](https://github.com/AmmarBasha2011/apl-urllib) |
+| urllib3 | [apl-urllib3](https://github.com/AmmarBasha2011/apl-urllib3) |
 | utildeep | [apl-utildeep](https://github.com/AmmarBasha2011/apl-utildeep) |
 | utiltools | [apl-utiltools](https://github.com/AmmarBasha2011/apl-utiltools) |
 | uuid | [apl-uuid](https://github.com/AmmarBasha2011/apl-uuid) |
