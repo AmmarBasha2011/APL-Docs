@@ -18,7 +18,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (126)
+## المكتبات الرسمية (134)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -27,6 +27,7 @@
 | acp | [apl-acp](https://github.com/AmmarBasha2011/apl-acp) |
 | advanced | [apl-advanced](https://github.com/AmmarBasha2011/apl-advanced) |
 | aiohttp | [apl-aiohttp](https://github.com/AmmarBasha2011/apl-aiohttp) |
+| anyio | [apl-anyio](https://github.com/AmmarBasha2011/apl-anyio) |
 | archive | [apl-archive](https://github.com/AmmarBasha2011/apl-archive) |
 | argparse | [apl-argparse](https://github.com/AmmarBasha2011/apl-argparse) |
 | arrow | [apl-arrow](https://github.com/AmmarBasha2011/apl-arrow) |
@@ -36,6 +37,7 @@
 | black | [apl-black](https://github.com/AmmarBasha2011/apl-black) |
 | bokeh_ext | [apl-bokeh_ext](https://github.com/AmmarBasha2011/apl-bokeh_ext) |
 | botdeep | [apl-botdeep](https://github.com/AmmarBasha2011/apl-botdeep) |
+| bs4 | [apl-bs4](https://github.com/AmmarBasha2011/apl-bs4) |
 | cachetools | [apl-cachetools](https://github.com/AmmarBasha2011/apl-cachetools) |
 | cdp_use | [apl-cdp_use](https://github.com/AmmarBasha2011/apl-cdp_use) |
 | celery | [apl-celery](https://github.com/AmmarBasha2011/apl-celery) |
@@ -50,9 +52,11 @@
 | datadeep | [apl-datadeep](https://github.com/AmmarBasha2011/apl-datadeep) |
 | datafiles | [apl-datafiles](https://github.com/AmmarBasha2011/apl-datafiles) |
 | datetime | [apl-datetime](https://github.com/AmmarBasha2011/apl-datetime) |
+| dateutil | [apl-dateutil](https://github.com/AmmarBasha2011/apl-dateutil) |
 | decimal | [apl-decimal](https://github.com/AmmarBasha2011/apl-decimal) |
 | devtools | [apl-devtools](https://github.com/AmmarBasha2011/apl-devtools) |
 | docutils_ext | [apl-docutils_ext](https://github.com/AmmarBasha2011/apl-docutils_ext) |
+| draw | [apl-draw](https://github.com/AmmarBasha2011/apl-draw) |
 | enum | [apl-enum](https://github.com/AmmarBasha2011/apl-enum) |
 | faker | [apl-faker](https://github.com/AmmarBasha2011/apl-faker) |
 | fastapi | [apl-fastapi](https://github.com/AmmarBasha2011/apl-fastapi) |
@@ -61,6 +65,8 @@
 | functools | [apl-functools](https://github.com/AmmarBasha2011/apl-functools) |
 | getpass | [apl-getpass](https://github.com/AmmarBasha2011/apl-getpass) |
 | hashlib | [apl-hashlib](https://github.com/AmmarBasha2011/apl-hashlib) |
+| hijri | [apl-hijri](https://github.com/AmmarBasha2011/apl-hijri) |
+| httpkit | [apl-httpkit](https://github.com/AmmarBasha2011/apl-httpkit) |
 | humanize | [apl-humanize](https://github.com/AmmarBasha2011/apl-humanize) |
 | idlelib | [apl-idlelib](https://github.com/AmmarBasha2011/apl-idlelib) |
 | itertools | [apl-itertools](https://github.com/AmmarBasha2011/apl-itertools) |
@@ -115,6 +121,7 @@
 | sphinx_ext | [apl-sphinx_ext](https://github.com/AmmarBasha2011/apl-sphinx_ext) |
 | sqlalchemy_ext | [apl-sqlalchemy_ext](https://github.com/AmmarBasha2011/apl-sqlalchemy_ext) |
 | sqlite3 | [apl-sqlite3](https://github.com/AmmarBasha2011/apl-sqlite3) |
+| sqlparse | [apl-sqlparse](https://github.com/AmmarBasha2011/apl-sqlparse) |
 | statistics | [apl-statistics](https://github.com/AmmarBasha2011/apl-statistics) |
 | statsmodels_ext | [apl-statsmodels_ext](https://github.com/AmmarBasha2011/apl-statsmodels_ext) |
 | stdfull | [apl-stdfull](https://github.com/AmmarBasha2011/apl-stdfull) |
@@ -149,6 +156,7 @@
 | webserver | [apl-webserver](https://github.com/AmmarBasha2011/apl-webserver) |
 | xgboost | [apl-xgboost](https://github.com/AmmarBasha2011/apl-xgboost) |
 | xml | [apl-xml](https://github.com/AmmarBasha2011/apl-xml) |
+| yaml | [apl-yaml](https://github.com/AmmarBasha2011/apl-yaml) |
 | zoneinfo | [apl-zoneinfo](https://github.com/AmmarBasha2011/apl-zoneinfo) |
 
 كل ريبو فيه: `apl-library.json` (الكونفيج)، ملف الكود، `README.md` بالكلمات اللي
