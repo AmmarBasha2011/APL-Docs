@@ -18,7 +18,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (335)
+## المكتبات الرسمية (340)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -105,6 +105,7 @@
 | elasticsearch | [apl-elasticsearch](https://github.com/AmmarBasha2011/apl-elasticsearch) |
 | emoji | [apl-emoji](https://github.com/AmmarBasha2011/apl-emoji) |
 | enum | [apl-enum](https://github.com/AmmarBasha2011/apl-enum) |
+| factory_boy | [apl-factory_boy](https://github.com/AmmarBasha2011/apl-factory_boy) |
 | faker | [apl-faker](https://github.com/AmmarBasha2011/apl-faker) |
 | falcon | [apl-falcon](https://github.com/AmmarBasha2011/apl-falcon) |
 | fastapi | [apl-fastapi](https://github.com/AmmarBasha2011/apl-fastapi) |
@@ -172,6 +173,7 @@
 | matplotlib_ext | [apl-matplotlib_ext](https://github.com/AmmarBasha2011/apl-matplotlib_ext) |
 | mccabe | [apl-mccabe](https://github.com/AmmarBasha2011/apl-mccabe) |
 | mediadeep | [apl-mediadeep](https://github.com/AmmarBasha2011/apl-mediadeep) |
+| mimesis | [apl-mimesis](https://github.com/AmmarBasha2011/apl-mimesis) |
 | mistune | [apl-mistune](https://github.com/AmmarBasha2011/apl-mistune) |
 | mitmproxy | [apl-mitmproxy](https://github.com/AmmarBasha2011/apl-mitmproxy) |
 | mongoengine | [apl-mongoengine](https://github.com/AmmarBasha2011/apl-mongoengine) |
@@ -287,6 +289,7 @@
 | sortedcontainers | [apl-sortedcontainers](https://github.com/AmmarBasha2011/apl-sortedcontainers) |
 | spacy | [apl-spacy](https://github.com/AmmarBasha2011/apl-spacy) |
 | sphinx_ext | [apl-sphinx_ext](https://github.com/AmmarBasha2011/apl-sphinx_ext) |
+| sqlalchemy | [apl-sqlalchemy](https://github.com/AmmarBasha2011/apl-sqlalchemy) |
 | sqlalchemy_ext | [apl-sqlalchemy_ext](https://github.com/AmmarBasha2011/apl-sqlalchemy_ext) |
 | sqlite3 | [apl-sqlite3](https://github.com/AmmarBasha2011/apl-sqlite3) |
 | sqlparse | [apl-sqlparse](https://github.com/AmmarBasha2011/apl-sqlparse) |
@@ -298,6 +301,7 @@
 | storedeep | [apl-storedeep](https://github.com/AmmarBasha2011/apl-storedeep) |
 | streamlit | [apl-streamlit](https://github.com/AmmarBasha2011/apl-streamlit) |
 | string | [apl-string](https://github.com/AmmarBasha2011/apl-string) |
+| structlog | [apl-structlog](https://github.com/AmmarBasha2011/apl-structlog) |
 | subprocess | [apl-subprocess](https://github.com/AmmarBasha2011/apl-subprocess) |
 | svgwrite | [apl-svgwrite](https://github.com/AmmarBasha2011/apl-svgwrite) |
 | sympy_ext | [apl-sympy_ext](https://github.com/AmmarBasha2011/apl-sympy_ext) |
@@ -329,6 +333,7 @@
 | unittest | [apl-unittest](https://github.com/AmmarBasha2011/apl-unittest) |
 | urllib | [apl-urllib](https://github.com/AmmarBasha2011/apl-urllib) |
 | urllib3 | [apl-urllib3](https://github.com/AmmarBasha2011/apl-urllib3) |
+| urwid | [apl-urwid](https://github.com/AmmarBasha2011/apl-urwid) |
 | utildeep | [apl-utildeep](https://github.com/AmmarBasha2011/apl-utildeep) |
 | utiltools | [apl-utiltools](https://github.com/AmmarBasha2011/apl-utiltools) |
 | uuid | [apl-uuid](https://github.com/AmmarBasha2011/apl-uuid) |
