@@ -18,7 +18,7 @@
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
 
-## المكتبات الرسمية (806)
+## المكتبات الرسمية (871)
 
 كل مكتبة في ريبو مستقل، والاسم `apl-<اسم المكتبة>`:
 
@@ -41,8 +41,10 @@
 | alembic | [apl-alembic](https://github.com/AmmarBasha2011/apl-alembic) |
 | algolia | [apl-algolia](https://github.com/AmmarBasha2011/apl-algolia) |
 | alive_progress | [apl-alive_progress](https://github.com/AmmarBasha2011/apl-alive_progress) |
+| allauth | [apl-allauth](https://github.com/AmmarBasha2011/apl-allauth) |
 | alpaca | [apl-alpaca](https://github.com/AmmarBasha2011/apl-alpaca) |
 | altair | [apl-altair](https://github.com/AmmarBasha2011/apl-altair) |
+| amqp | [apl-amqp](https://github.com/AmmarBasha2011/apl-amqp) |
 | ansible | [apl-ansible](https://github.com/AmmarBasha2011/apl-ansible) |
 | anthropic | [apl-anthropic](https://github.com/AmmarBasha2011/apl-anthropic) |
 | antlr4 | [apl-antlr4](https://github.com/AmmarBasha2011/apl-antlr4) |
@@ -59,6 +61,7 @@
 | arrow | [apl-arrow](https://github.com/AmmarBasha2011/apl-arrow) |
 | ase | [apl-ase](https://github.com/AmmarBasha2011/apl-ase) |
 | asn1crypto | [apl-asn1crypto](https://github.com/AmmarBasha2011/apl-asn1crypto) |
+| assertpy | [apl-assertpy](https://github.com/AmmarBasha2011/apl-assertpy) |
 | astroid | [apl-astroid](https://github.com/AmmarBasha2011/apl-astroid) |
 | astropy_ext | [apl-astropy_ext](https://github.com/AmmarBasha2011/apl-astropy_ext) |
 | asyncio | [apl-asyncio](https://github.com/AmmarBasha2011/apl-asyncio) |
@@ -77,10 +80,12 @@
 | azure_core | [apl-azure_core](https://github.com/AmmarBasha2011/apl-azure_core) |
 | azure_cosmos | [apl-azure_cosmos](https://github.com/AmmarBasha2011/apl-azure_cosmos) |
 | azure_mgmt_compute | [apl-azure_mgmt_compute](https://github.com/AmmarBasha2011/apl-azure_mgmt_compute) |
+| azure_mgmt_containerservice | [apl-azure_mgmt_containerservice](https://github.com/AmmarBasha2011/apl-azure_mgmt_containerservice) |
 | azure_mgmt_datafactory | [apl-azure_mgmt_datafactory](https://github.com/AmmarBasha2011/apl-azure_mgmt_datafactory) |
 | azure_mgmt_network | [apl-azure_mgmt_network](https://github.com/AmmarBasha2011/apl-azure_mgmt_network) |
 | azure_mgmt_storage | [apl-azure_mgmt_storage](https://github.com/AmmarBasha2011/apl-azure_mgmt_storage) |
 | azure_mgmt_web | [apl-azure_mgmt_web](https://github.com/AmmarBasha2011/apl-azure_mgmt_web) |
+| azure_search_documents | [apl-azure_search_documents](https://github.com/AmmarBasha2011/apl-azure_search_documents) |
 | babel | [apl-babel](https://github.com/AmmarBasha2011/apl-babel) |
 | backtrader | [apl-backtrader](https://github.com/AmmarBasha2011/apl-backtrader) |
 | bandit | [apl-bandit](https://github.com/AmmarBasha2011/apl-bandit) |
@@ -104,15 +109,18 @@
 | boltons | [apl-boltons](https://github.com/AmmarBasha2011/apl-boltons) |
 | borb | [apl-borb](https://github.com/AmmarBasha2011/apl-borb) |
 | botdeep | [apl-botdeep](https://github.com/AmmarBasha2011/apl-botdeep) |
+| boto3 | [apl-boto3](https://github.com/AmmarBasha2011/apl-boto3) |
 | botocore | [apl-botocore](https://github.com/AmmarBasha2011/apl-botocore) |
 | bottle | [apl-bottle](https://github.com/AmmarBasha2011/apl-bottle) |
 | braintree | [apl-braintree](https://github.com/AmmarBasha2011/apl-braintree) |
 | bs4 | [apl-bs4](https://github.com/AmmarBasha2011/apl-bs4) |
 | cachecontrol | [apl-cachecontrol](https://github.com/AmmarBasha2011/apl-cachecontrol) |
+| cachelib | [apl-cachelib](https://github.com/AmmarBasha2011/apl-cachelib) |
 | cachetools | [apl-cachetools](https://github.com/AmmarBasha2011/apl-cachetools) |
 | cairocffi | [apl-cairocffi](https://github.com/AmmarBasha2011/apl-cairocffi) |
 | cairosvg | [apl-cairosvg](https://github.com/AmmarBasha2011/apl-cairosvg) |
 | camelot | [apl-camelot](https://github.com/AmmarBasha2011/apl-camelot) |
+| cantera | [apl-cantera](https://github.com/AmmarBasha2011/apl-cantera) |
 | capstone | [apl-capstone](https://github.com/AmmarBasha2011/apl-capstone) |
 | cartopy | [apl-cartopy](https://github.com/AmmarBasha2011/apl-cartopy) |
 | casadi | [apl-casadi](https://github.com/AmmarBasha2011/apl-casadi) |
@@ -123,21 +131,26 @@
 | ccxt | [apl-ccxt](https://github.com/AmmarBasha2011/apl-ccxt) |
 | cdp_use | [apl-cdp_use](https://github.com/AmmarBasha2011/apl-cdp_use) |
 | celery | [apl-celery](https://github.com/AmmarBasha2011/apl-celery) |
+| cement | [apl-cement](https://github.com/AmmarBasha2011/apl-cement) |
 | cerberus | [apl-cerberus](https://github.com/AmmarBasha2011/apl-cerberus) |
 | certbot | [apl-certbot](https://github.com/AmmarBasha2011/apl-certbot) |
 | cffi | [apl-cffi](https://github.com/AmmarBasha2011/apl-cffi) |
 | chalice | [apl-chalice](https://github.com/AmmarBasha2011/apl-chalice) |
 | chameleon | [apl-chameleon](https://github.com/AmmarBasha2011/apl-chameleon) |
+| channels | [apl-channels](https://github.com/AmmarBasha2011/apl-channels) |
 | chardet | [apl-chardet](https://github.com/AmmarBasha2011/apl-chardet) |
 | charts | [apl-charts](https://github.com/AmmarBasha2011/apl-charts) |
+| cheroot | [apl-cheroot](https://github.com/AmmarBasha2011/apl-cheroot) |
 | cherrypy | [apl-cherrypy](https://github.com/AmmarBasha2011/apl-cherrypy) |
 | cirq | [apl-cirq](https://github.com/AmmarBasha2011/apl-cirq) |
+| ciw | [apl-ciw](https://github.com/AmmarBasha2011/apl-ciw) |
 | cleo | [apl-cleo](https://github.com/AmmarBasha2011/apl-cleo) |
 | click | [apl-click](https://github.com/AmmarBasha2011/apl-click) |
 | clickhouse_connect | [apl-clickhouse_connect](https://github.com/AmmarBasha2011/apl-clickhouse_connect) |
 | clickhouse_driver | [apl-clickhouse_driver](https://github.com/AmmarBasha2011/apl-clickhouse_driver) |
 | cloudflare | [apl-cloudflare](https://github.com/AmmarBasha2011/apl-cloudflare) |
 | cobra | [apl-cobra](https://github.com/AmmarBasha2011/apl-cobra) |
+| cobrapy | [apl-cobrapy](https://github.com/AmmarBasha2011/apl-cobrapy) |
 | cohere | [apl-cohere](https://github.com/AmmarBasha2011/apl-cohere) |
 | collections | [apl-collections](https://github.com/AmmarBasha2011/apl-collections) |
 | colorama | [apl-colorama](https://github.com/AmmarBasha2011/apl-colorama) |
@@ -149,8 +162,10 @@
 | confluent_kafka | [apl-confluent_kafka](https://github.com/AmmarBasha2011/apl-confluent_kafka) |
 | connexion | [apl-connexion](https://github.com/AmmarBasha2011/apl-connexion) |
 | construct | [apl-construct](https://github.com/AmmarBasha2011/apl-construct) |
+| couchdb | [apl-couchdb](https://github.com/AmmarBasha2011/apl-couchdb) |
 | coverage | [apl-coverage](https://github.com/AmmarBasha2011/apl-coverage) |
 | cpuinfo | [apl-cpuinfo](https://github.com/AmmarBasha2011/apl-cpuinfo) |
+| crispy_forms | [apl-crispy_forms](https://github.com/AmmarBasha2011/apl-crispy_forms) |
 | crypto_ext | [apl-crypto_ext](https://github.com/AmmarBasha2011/apl-crypto_ext) |
 | cryptography | [apl-cryptography](https://github.com/AmmarBasha2011/apl-cryptography) |
 | cssselect | [apl-cssselect](https://github.com/AmmarBasha2011/apl-cssselect) |
@@ -161,6 +176,7 @@
 | cv2_ext | [apl-cv2_ext](https://github.com/AmmarBasha2011/apl-cv2_ext) |
 | cvxopt | [apl-cvxopt](https://github.com/AmmarBasha2011/apl-cvxopt) |
 | cvxpy | [apl-cvxpy](https://github.com/AmmarBasha2011/apl-cvxpy) |
+| cx_freeze | [apl-cx_freeze](https://github.com/AmmarBasha2011/apl-cx_freeze) |
 | cython | [apl-cython](https://github.com/AmmarBasha2011/apl-cython) |
 | dagster | [apl-dagster](https://github.com/AmmarBasha2011/apl-dagster) |
 | daphne | [apl-daphne](https://github.com/AmmarBasha2011/apl-daphne) |
@@ -190,6 +206,7 @@
 | diskcache | [apl-diskcache](https://github.com/AmmarBasha2011/apl-diskcache) |
 | distro | [apl-distro](https://github.com/AmmarBasha2011/apl-distro) |
 | django | [apl-django](https://github.com/AmmarBasha2011/apl-django) |
+| django_filter | [apl-django_filter](https://github.com/AmmarBasha2011/apl-django_filter) |
 | djangorestframework | [apl-djangorestframework](https://github.com/AmmarBasha2011/apl-djangorestframework) |
 | dnslib | [apl-dnslib](https://github.com/AmmarBasha2011/apl-dnslib) |
 | dnspython | [apl-dnspython](https://github.com/AmmarBasha2011/apl-dnspython) |
@@ -198,6 +215,7 @@
 | docutils | [apl-docutils](https://github.com/AmmarBasha2011/apl-docutils) |
 | docutils_ext | [apl-docutils_ext](https://github.com/AmmarBasha2011/apl-docutils_ext) |
 | docx | [apl-docx](https://github.com/AmmarBasha2011/apl-docx) |
+| doit | [apl-doit](https://github.com/AmmarBasha2011/apl-doit) |
 | dotenv | [apl-dotenv](https://github.com/AmmarBasha2011/apl-dotenv) |
 | dpkt | [apl-dpkt](https://github.com/AmmarBasha2011/apl-dpkt) |
 | dramatiq | [apl-dramatiq](https://github.com/AmmarBasha2011/apl-dramatiq) |
@@ -207,6 +225,7 @@
 | dulwich | [apl-dulwich](https://github.com/AmmarBasha2011/apl-dulwich) |
 | dynaconf | [apl-dynaconf](https://github.com/AmmarBasha2011/apl-dynaconf) |
 | earthengine | [apl-earthengine](https://github.com/AmmarBasha2011/apl-earthengine) |
+| easygui | [apl-easygui](https://github.com/AmmarBasha2011/apl-easygui) |
 | ebooklib | [apl-ebooklib](https://github.com/AmmarBasha2011/apl-ebooklib) |
 | ecdsa | [apl-ecdsa](https://github.com/AmmarBasha2011/apl-ecdsa) |
 | elasticsearch | [apl-elasticsearch](https://github.com/AmmarBasha2011/apl-elasticsearch) |
@@ -214,7 +233,9 @@
 | elftools | [apl-elftools](https://github.com/AmmarBasha2011/apl-elftools) |
 | eli5 | [apl-eli5](https://github.com/AmmarBasha2011/apl-eli5) |
 | emoji | [apl-emoji](https://github.com/AmmarBasha2011/apl-emoji) |
+| engineio | [apl-engineio](https://github.com/AmmarBasha2011/apl-engineio) |
 | enum | [apl-enum](https://github.com/AmmarBasha2011/apl-enum) |
+| eth_account | [apl-eth_account](https://github.com/AmmarBasha2011/apl-eth_account) |
 | evaluate | [apl-evaluate](https://github.com/AmmarBasha2011/apl-evaluate) |
 | evdev | [apl-evdev](https://github.com/AmmarBasha2011/apl-evdev) |
 | eventlet | [apl-eventlet](https://github.com/AmmarBasha2011/apl-eventlet) |
@@ -227,9 +248,11 @@
 | fakeredis | [apl-fakeredis](https://github.com/AmmarBasha2011/apl-fakeredis) |
 | falcon | [apl-falcon](https://github.com/AmmarBasha2011/apl-falcon) |
 | fastapi | [apl-fastapi](https://github.com/AmmarBasha2011/apl-fastapi) |
+| fastapi_users | [apl-fastapi_users](https://github.com/AmmarBasha2011/apl-fastapi_users) |
 | fastavro | [apl-fastavro](https://github.com/AmmarBasha2011/apl-fastavro) |
 | fastparquet | [apl-fastparquet](https://github.com/AmmarBasha2011/apl-fastparquet) |
 | fiona | [apl-fiona](https://github.com/AmmarBasha2011/apl-fiona) |
+| fipy | [apl-fipy](https://github.com/AmmarBasha2011/apl-fipy) |
 | fire | [apl-fire](https://github.com/AmmarBasha2011/apl-fire) |
 | firebase_admin | [apl-firebase_admin](https://github.com/AmmarBasha2011/apl-firebase_admin) |
 | flake8 | [apl-flake8](https://github.com/AmmarBasha2011/apl-flake8) |
@@ -237,6 +260,7 @@
 | flask_admin | [apl-flask_admin](https://github.com/AmmarBasha2011/apl-flask_admin) |
 | flask_appbuilder | [apl-flask_appbuilder](https://github.com/AmmarBasha2011/apl-flask_appbuilder) |
 | flask_login | [apl-flask_login](https://github.com/AmmarBasha2011/apl-flask_login) |
+| flatbuffers | [apl-flatbuffers](https://github.com/AmmarBasha2011/apl-flatbuffers) |
 | flet | [apl-flet](https://github.com/AmmarBasha2011/apl-flet) |
 | folium | [apl-folium](https://github.com/AmmarBasha2011/apl-folium) |
 | fonttools | [apl-fonttools](https://github.com/AmmarBasha2011/apl-fonttools) |
@@ -251,10 +275,13 @@
 | gcp_container | [apl-gcp_container](https://github.com/AmmarBasha2011/apl-gcp_container) |
 | gcp_dataproc | [apl-gcp_dataproc](https://github.com/AmmarBasha2011/apl-gcp_dataproc) |
 | gcp_monitoring | [apl-gcp_monitoring](https://github.com/AmmarBasha2011/apl-gcp_monitoring) |
+| gcp_pubsub | [apl-gcp_pubsub](https://github.com/AmmarBasha2011/apl-gcp_pubsub) |
+| gcp_redis | [apl-gcp_redis](https://github.com/AmmarBasha2011/apl-gcp_redis) |
 | gcp_resourcemanager | [apl-gcp_resourcemanager](https://github.com/AmmarBasha2011/apl-gcp_resourcemanager) |
 | gcp_run | [apl-gcp_run](https://github.com/AmmarBasha2011/apl-gcp_run) |
 | gcp_speech | [apl-gcp_speech](https://github.com/AmmarBasha2011/apl-gcp_speech) |
 | gcs | [apl-gcs](https://github.com/AmmarBasha2011/apl-gcs) |
+| gcsfs | [apl-gcsfs](https://github.com/AmmarBasha2011/apl-gcsfs) |
 | geemap | [apl-geemap](https://github.com/AmmarBasha2011/apl-geemap) |
 | geopandas | [apl-geopandas](https://github.com/AmmarBasha2011/apl-geopandas) |
 | geopy | [apl-geopy](https://github.com/AmmarBasha2011/apl-geopy) |
@@ -271,10 +298,13 @@
 | google_auth | [apl-google_auth](https://github.com/AmmarBasha2011/apl-google_auth) |
 | google_cloud_aiplatform | [apl-google_cloud_aiplatform](https://github.com/AmmarBasha2011/apl-google_cloud_aiplatform) |
 | google_cloud_bigquery | [apl-google_cloud_bigquery](https://github.com/AmmarBasha2011/apl-google_cloud_bigquery) |
+| google_cloud_bigtable | [apl-google_cloud_bigtable](https://github.com/AmmarBasha2011/apl-google_cloud_bigtable) |
 | google_cloud_dataflow | [apl-google_cloud_dataflow](https://github.com/AmmarBasha2011/apl-google_cloud_dataflow) |
+| google_cloud_functions | [apl-google_cloud_functions](https://github.com/AmmarBasha2011/apl-google_cloud_functions) |
 | google_cloud_run | [apl-google_cloud_run](https://github.com/AmmarBasha2011/apl-google_cloud_run) |
 | google_cloud_storage | [apl-google_cloud_storage](https://github.com/AmmarBasha2011/apl-google_cloud_storage) |
 | googleapiclient | [apl-googleapiclient](https://github.com/AmmarBasha2011/apl-googleapiclient) |
+| gpiozero | [apl-gpiozero](https://github.com/AmmarBasha2011/apl-gpiozero) |
 | gql | [apl-gql](https://github.com/AmmarBasha2011/apl-gql) |
 | graphene | [apl-graphene](https://github.com/AmmarBasha2011/apl-graphene) |
 | graphql_core | [apl-graphql_core](https://github.com/AmmarBasha2011/apl-graphql_core) |
@@ -285,6 +315,7 @@
 | guppy3 | [apl-guppy3](https://github.com/AmmarBasha2011/apl-guppy3) |
 | gymnasium | [apl-gymnasium](https://github.com/AmmarBasha2011/apl-gymnasium) |
 | h2 | [apl-h2](https://github.com/AmmarBasha2011/apl-h2) |
+| h3 | [apl-h3](https://github.com/AmmarBasha2011/apl-h3) |
 | h5py | [apl-h5py](https://github.com/AmmarBasha2011/apl-h5py) |
 | hamcrest | [apl-hamcrest](https://github.com/AmmarBasha2011/apl-hamcrest) |
 | hashlib | [apl-hashlib](https://github.com/AmmarBasha2011/apl-hashlib) |
@@ -295,6 +326,7 @@
 | holidays | [apl-holidays](https://github.com/AmmarBasha2011/apl-holidays) |
 | holoviews | [apl-holoviews](https://github.com/AmmarBasha2011/apl-holoviews) |
 | html5lib | [apl-html5lib](https://github.com/AmmarBasha2011/apl-html5lib) |
+| httpcore | [apl-httpcore](https://github.com/AmmarBasha2011/apl-httpcore) |
 | httpkit | [apl-httpkit](https://github.com/AmmarBasha2011/apl-httpkit) |
 | httpx | [apl-httpx](https://github.com/AmmarBasha2011/apl-httpx) |
 | hubspot | [apl-hubspot](https://github.com/AmmarBasha2011/apl-hubspot) |
@@ -331,6 +363,7 @@
 | itsdangerous | [apl-itsdangerous](https://github.com/AmmarBasha2011/apl-itsdangerous) |
 | jax | [apl-jax](https://github.com/AmmarBasha2011/apl-jax) |
 | jedi | [apl-jedi](https://github.com/AmmarBasha2011/apl-jedi) |
+| jenkins | [apl-jenkins](https://github.com/AmmarBasha2011/apl-jenkins) |
 | jinja2 | [apl-jinja2](https://github.com/AmmarBasha2011/apl-jinja2) |
 | jira | [apl-jira](https://github.com/AmmarBasha2011/apl-jira) |
 | jks | [apl-jks](https://github.com/AmmarBasha2011/apl-jks) |
@@ -344,6 +377,7 @@
 | jsonschema | [apl-jsonschema](https://github.com/AmmarBasha2011/apl-jsonschema) |
 | jupyter_client | [apl-jupyter_client](https://github.com/AmmarBasha2011/apl-jupyter_client) |
 | jupyter_server | [apl-jupyter_server](https://github.com/AmmarBasha2011/apl-jupyter_server) |
+| jupyterlab | [apl-jupyterlab](https://github.com/AmmarBasha2011/apl-jupyterlab) |
 | jupytext | [apl-jupytext](https://github.com/AmmarBasha2011/apl-jupytext) |
 | jwcrypto | [apl-jwcrypto](https://github.com/AmmarBasha2011/apl-jwcrypto) |
 | jwt | [apl-jwt](https://github.com/AmmarBasha2011/apl-jwt) |
@@ -374,6 +408,7 @@
 | litellm | [apl-litellm](https://github.com/AmmarBasha2011/apl-litellm) |
 | litestar | [apl-litestar](https://github.com/AmmarBasha2011/apl-litestar) |
 | llvmlite | [apl-llvmlite](https://github.com/AmmarBasha2011/apl-llvmlite) |
+| lmdb | [apl-lmdb](https://github.com/AmmarBasha2011/apl-lmdb) |
 | lmfit | [apl-lmfit](https://github.com/AmmarBasha2011/apl-lmfit) |
 | locust | [apl-locust](https://github.com/AmmarBasha2011/apl-locust) |
 | logging | [apl-logging](https://github.com/AmmarBasha2011/apl-logging) |
@@ -397,6 +432,7 @@
 | mido | [apl-mido](https://github.com/AmmarBasha2011/apl-mido) |
 | mimesis | [apl-mimesis](https://github.com/AmmarBasha2011/apl-mimesis) |
 | mingus | [apl-mingus](https://github.com/AmmarBasha2011/apl-mingus) |
+| minigrid | [apl-minigrid](https://github.com/AmmarBasha2011/apl-minigrid) |
 | mir_eval | [apl-mir_eval](https://github.com/AmmarBasha2011/apl-mir_eval) |
 | mistletoe | [apl-mistletoe](https://github.com/AmmarBasha2011/apl-mistletoe) |
 | mistune | [apl-mistune](https://github.com/AmmarBasha2011/apl-mistune) |
@@ -405,6 +441,7 @@
 | mne | [apl-mne](https://github.com/AmmarBasha2011/apl-mne) |
 | moderngl | [apl-moderngl](https://github.com/AmmarBasha2011/apl-moderngl) |
 | mongoengine | [apl-mongoengine](https://github.com/AmmarBasha2011/apl-mongoengine) |
+| mongomock | [apl-mongomock](https://github.com/AmmarBasha2011/apl-mongomock) |
 | more_itertools | [apl-more_itertools](https://github.com/AmmarBasha2011/apl-more_itertools) |
 | moto | [apl-moto](https://github.com/AmmarBasha2011/apl-moto) |
 | motor | [apl-motor](https://github.com/AmmarBasha2011/apl-motor) |
@@ -415,9 +452,11 @@
 | msgspec | [apl-msgspec](https://github.com/AmmarBasha2011/apl-msgspec) |
 | msoffcrypto | [apl-msoffcrypto](https://github.com/AmmarBasha2011/apl-msoffcrypto) |
 | msprime | [apl-msprime](https://github.com/AmmarBasha2011/apl-msprime) |
+| mss | [apl-mss](https://github.com/AmmarBasha2011/apl-mss) |
 | mujoco | [apl-mujoco](https://github.com/AmmarBasha2011/apl-mujoco) |
 | music21 | [apl-music21](https://github.com/AmmarBasha2011/apl-music21) |
 | mutagen | [apl-mutagen](https://github.com/AmmarBasha2011/apl-mutagen) |
+| mutmut | [apl-mutmut](https://github.com/AmmarBasha2011/apl-mutmut) |
 | mypy | [apl-mypy](https://github.com/AmmarBasha2011/apl-mypy) |
 | mysql | [apl-mysql](https://github.com/AmmarBasha2011/apl-mysql) |
 | nameko | [apl-nameko](https://github.com/AmmarBasha2011/apl-nameko) |
@@ -436,10 +475,13 @@
 | networkx | [apl-networkx](https://github.com/AmmarBasha2011/apl-networkx) |
 | nevergrad | [apl-nevergrad](https://github.com/AmmarBasha2011/apl-nevergrad) |
 | newrelic | [apl-newrelic](https://github.com/AmmarBasha2011/apl-newrelic) |
+| nglview | [apl-nglview](https://github.com/AmmarBasha2011/apl-nglview) |
 | nibabel | [apl-nibabel](https://github.com/AmmarBasha2011/apl-nibabel) |
 | nicegui | [apl-nicegui](https://github.com/AmmarBasha2011/apl-nicegui) |
 | niquests | [apl-niquests](https://github.com/AmmarBasha2011/apl-niquests) |
+| nlopt | [apl-nlopt](https://github.com/AmmarBasha2011/apl-nlopt) |
 | nltk_ext | [apl-nltk_ext](https://github.com/AmmarBasha2011/apl-nltk_ext) |
+| nose2 | [apl-nose2](https://github.com/AmmarBasha2011/apl-nose2) |
 | npyscreen | [apl-npyscreen](https://github.com/AmmarBasha2011/apl-npyscreen) |
 | nuitka | [apl-nuitka](https://github.com/AmmarBasha2011/apl-nuitka) |
 | num2words | [apl-num2words](https://github.com/AmmarBasha2011/apl-num2words) |
@@ -483,6 +525,7 @@
 | parso | [apl-parso](https://github.com/AmmarBasha2011/apl-parso) |
 | passlib | [apl-passlib](https://github.com/AmmarBasha2011/apl-passlib) |
 | pathlib | [apl-pathlib](https://github.com/AmmarBasha2011/apl-pathlib) |
+| patool | [apl-patool](https://github.com/AmmarBasha2011/apl-patool) |
 | patsy | [apl-patsy](https://github.com/AmmarBasha2011/apl-patsy) |
 | pdfminer_six | [apl-pdfminer_six](https://github.com/AmmarBasha2011/apl-pdfminer_six) |
 | pdfplumber | [apl-pdfplumber](https://github.com/AmmarBasha2011/apl-pdfplumber) |
@@ -496,6 +539,7 @@
 | petl | [apl-petl](https://github.com/AmmarBasha2011/apl-petl) |
 | pettingzoo | [apl-pettingzoo](https://github.com/AmmarBasha2011/apl-pettingzoo) |
 | pexpect | [apl-pexpect](https://github.com/AmmarBasha2011/apl-pexpect) |
+| pgzero | [apl-pgzero](https://github.com/AmmarBasha2011/apl-pgzero) |
 | phonenumbers | [apl-phonenumbers](https://github.com/AmmarBasha2011/apl-phonenumbers) |
 | piccolo | [apl-piccolo](https://github.com/AmmarBasha2011/apl-piccolo) |
 | pika | [apl-pika](https://github.com/AmmarBasha2011/apl-pika) |
@@ -509,6 +553,7 @@
 | pkgs_ext2 | [apl-pkgs_ext2](https://github.com/AmmarBasha2011/apl-pkgs_ext2) |
 | plaid | [apl-plaid](https://github.com/AmmarBasha2011/apl-plaid) |
 | platformdirs | [apl-platformdirs](https://github.com/AmmarBasha2011/apl-platformdirs) |
+| platypus | [apl-platypus](https://github.com/AmmarBasha2011/apl-platypus) |
 | plotly_ext | [apl-plotly_ext](https://github.com/AmmarBasha2011/apl-plotly_ext) |
 | plumbum | [apl-plumbum](https://github.com/AmmarBasha2011/apl-plumbum) |
 | ply | [apl-ply](https://github.com/AmmarBasha2011/apl-ply) |
@@ -525,6 +570,7 @@
 | prefect | [apl-prefect](https://github.com/AmmarBasha2011/apl-prefect) |
 | prettytable | [apl-prettytable](https://github.com/AmmarBasha2011/apl-prettytable) |
 | prody | [apl-prody](https://github.com/AmmarBasha2011/apl-prody) |
+| progressbar2 | [apl-progressbar2](https://github.com/AmmarBasha2011/apl-progressbar2) |
 | prometheus_client | [apl-prometheus_client](https://github.com/AmmarBasha2011/apl-prometheus_client) |
 | prompt_toolkit | [apl-prompt_toolkit](https://github.com/AmmarBasha2011/apl-prompt_toolkit) |
 | protobuf | [apl-protobuf](https://github.com/AmmarBasha2011/apl-protobuf) |
@@ -534,6 +580,7 @@
 | pulp | [apl-pulp](https://github.com/AmmarBasha2011/apl-pulp) |
 | pulumi | [apl-pulumi](https://github.com/AmmarBasha2011/apl-pulumi) |
 | pulumi_aws | [apl-pulumi_aws](https://github.com/AmmarBasha2011/apl-pulumi_aws) |
+| pulumi_docker | [apl-pulumi_docker](https://github.com/AmmarBasha2011/apl-pulumi_docker) |
 | pulumi_gcp | [apl-pulumi_gcp](https://github.com/AmmarBasha2011/apl-pulumi_gcp) |
 | pulumi_kubernetes | [apl-pulumi_kubernetes](https://github.com/AmmarBasha2011/apl-pulumi_kubernetes) |
 | py2neo | [apl-py2neo](https://github.com/AmmarBasha2011/apl-py2neo) |
@@ -542,12 +589,14 @@
 | pyarabic | [apl-pyarabic](https://github.com/AmmarBasha2011/apl-pyarabic) |
 | pyarrow | [apl-pyarrow](https://github.com/AmmarBasha2011/apl-pyarrow) |
 | pyasn1 | [apl-pyasn1](https://github.com/AmmarBasha2011/apl-pyasn1) |
+| pybedtools | [apl-pybedtools](https://github.com/AmmarBasha2011/apl-pybedtools) |
 | pyboy | [apl-pyboy](https://github.com/AmmarBasha2011/apl-pyboy) |
 | pybtex | [apl-pybtex](https://github.com/AmmarBasha2011/apl-pybtex) |
 | pycodestyle | [apl-pycodestyle](https://github.com/AmmarBasha2011/apl-pycodestyle) |
 | pycparser | [apl-pycparser](https://github.com/AmmarBasha2011/apl-pycparser) |
 | pycryptodome | [apl-pycryptodome](https://github.com/AmmarBasha2011/apl-pycryptodome) |
 | pydantic | [apl-pydantic](https://github.com/AmmarBasha2011/apl-pydantic) |
+| pydantic_core | [apl-pydantic_core](https://github.com/AmmarBasha2011/apl-pydantic_core) |
 | pydicom | [apl-pydicom](https://github.com/AmmarBasha2011/apl-pydicom) |
 | pydot | [apl-pydot](https://github.com/AmmarBasha2011/apl-pydot) |
 | pydub | [apl-pydub](https://github.com/AmmarBasha2011/apl-pydub) |
@@ -565,13 +614,17 @@
 | pygit2 | [apl-pygit2](https://github.com/AmmarBasha2011/apl-pygit2) |
 | pyglet | [apl-pyglet](https://github.com/AmmarBasha2011/apl-pyglet) |
 | pygments | [apl-pygments](https://github.com/AmmarBasha2011/apl-pygments) |
+| pygmo | [apl-pygmo](https://github.com/AmmarBasha2011/apl-pygmo) |
 | pyhanko | [apl-pyhanko](https://github.com/AmmarBasha2011/apl-pyhanko) |
 | pyiceberg | [apl-pyiceberg](https://github.com/AmmarBasha2011/apl-pyiceberg) |
 | pyinstaller | [apl-pyinstaller](https://github.com/AmmarBasha2011/apl-pyinstaller) |
+| pyinstrument | [apl-pyinstrument](https://github.com/AmmarBasha2011/apl-pyinstrument) |
+| pylandstats | [apl-pylandstats](https://github.com/AmmarBasha2011/apl-pylandstats) |
 | pylatexenc | [apl-pylatexenc](https://github.com/AmmarBasha2011/apl-pylatexenc) |
 | pylint | [apl-pylint](https://github.com/AmmarBasha2011/apl-pylint) |
 | pymatgen | [apl-pymatgen](https://github.com/AmmarBasha2011/apl-pymatgen) |
 | pymdownx | [apl-pymdownx](https://github.com/AmmarBasha2011/apl-pymdownx) |
+| pymemcache | [apl-pymemcache](https://github.com/AmmarBasha2011/apl-pymemcache) |
 | pymilvus | [apl-pymilvus](https://github.com/AmmarBasha2011/apl-pymilvus) |
 | pymisp | [apl-pymisp](https://github.com/AmmarBasha2011/apl-pymisp) |
 | pymongo | [apl-pymongo](https://github.com/AmmarBasha2011/apl-pymongo) |
@@ -611,6 +664,7 @@
 | pyspark | [apl-pyspark](https://github.com/AmmarBasha2011/apl-pyspark) |
 | python_can | [apl-python_can](https://github.com/AmmarBasha2011/apl-python_can) |
 | python_chess | [apl-python_chess](https://github.com/AmmarBasha2011/apl-python_chess) |
+| python_control | [apl-python_control](https://github.com/AmmarBasha2011/apl-python_control) |
 | python_xlib | [apl-python_xlib](https://github.com/AmmarBasha2011/apl-python_xlib) |
 | pytube | [apl-pytube](https://github.com/AmmarBasha2011/apl-pytube) |
 | pytz | [apl-pytz](https://github.com/AmmarBasha2011/apl-pytz) |
@@ -638,10 +692,12 @@
 | redis_om | [apl-redis_om](https://github.com/AmmarBasha2011/apl-redis_om) |
 | redshift | [apl-redshift](https://github.com/AmmarBasha2011/apl-redshift) |
 | reflex | [apl-reflex](https://github.com/AmmarBasha2011/apl-reflex) |
+| remi | [apl-remi](https://github.com/AmmarBasha2011/apl-remi) |
 | reportlab | [apl-reportlab](https://github.com/AmmarBasha2011/apl-reportlab) |
 | requests | [apl-requests](https://github.com/AmmarBasha2011/apl-requests) |
 | requests_cache | [apl-requests_cache](https://github.com/AmmarBasha2011/apl-requests_cache) |
 | responses | [apl-responses](https://github.com/AmmarBasha2011/apl-responses) |
+| respx | [apl-respx](https://github.com/AmmarBasha2011/apl-respx) |
 | returns | [apl-returns](https://github.com/AmmarBasha2011/apl-returns) |
 | rich | [apl-rich](https://github.com/AmmarBasha2011/apl-rich) |
 | robot | [apl-robot](https://github.com/AmmarBasha2011/apl-robot) |
@@ -655,6 +711,7 @@
 | sanic | [apl-sanic](https://github.com/AmmarBasha2011/apl-sanic) |
 | scapy | [apl-scapy](https://github.com/AmmarBasha2011/apl-scapy) |
 | schemathesis | [apl-schemathesis](https://github.com/AmmarBasha2011/apl-schemathesis) |
+| scikit_fem | [apl-scikit_fem](https://github.com/AmmarBasha2011/apl-scikit_fem) |
 | scipy | [apl-scipy](https://github.com/AmmarBasha2011/apl-scipy) |
 | scrapy | [apl-scrapy](https://github.com/AmmarBasha2011/apl-scrapy) |
 | seaborn | [apl-seaborn](https://github.com/AmmarBasha2011/apl-seaborn) |
@@ -673,12 +730,15 @@
 | shap | [apl-shap](https://github.com/AmmarBasha2011/apl-shap) |
 | shapefile | [apl-shapefile](https://github.com/AmmarBasha2011/apl-shapefile) |
 | shapely | [apl-shapely](https://github.com/AmmarBasha2011/apl-shapely) |
+| shopify | [apl-shopify](https://github.com/AmmarBasha2011/apl-shopify) |
 | shortuuid | [apl-shortuuid](https://github.com/AmmarBasha2011/apl-shortuuid) |
 | shutil | [apl-shutil](https://github.com/AmmarBasha2011/apl-shutil) |
+| simple_salesforce | [apl-simple_salesforce](https://github.com/AmmarBasha2011/apl-simple_salesforce) |
 | simpleitk | [apl-simpleitk](https://github.com/AmmarBasha2011/apl-simpleitk) |
 | simplejson | [apl-simplejson](https://github.com/AmmarBasha2011/apl-simplejson) |
 | simplemma | [apl-simplemma](https://github.com/AmmarBasha2011/apl-simplemma) |
 | simpy | [apl-simpy](https://github.com/AmmarBasha2011/apl-simpy) |
+| siphon | [apl-siphon](https://github.com/AmmarBasha2011/apl-siphon) |
 | skia | [apl-skia](https://github.com/AmmarBasha2011/apl-skia) |
 | skimage | [apl-skimage](https://github.com/AmmarBasha2011/apl-skimage) |
 | sklearn | [apl-sklearn](https://github.com/AmmarBasha2011/apl-sklearn) |
@@ -690,10 +750,12 @@
 | slack_sdk | [apl-slack_sdk](https://github.com/AmmarBasha2011/apl-slack_sdk) |
 | smart_open | [apl-smart_open](https://github.com/AmmarBasha2011/apl-smart_open) |
 | snowballstemmer | [apl-snowballstemmer](https://github.com/AmmarBasha2011/apl-snowballstemmer) |
+| solana | [apl-solana](https://github.com/AmmarBasha2011/apl-solana) |
 | sortedcontainers | [apl-sortedcontainers](https://github.com/AmmarBasha2011/apl-sortedcontainers) |
 | spacy | [apl-spacy](https://github.com/AmmarBasha2011/apl-spacy) |
 | speech_recognition | [apl-speech_recognition](https://github.com/AmmarBasha2011/apl-speech_recognition) |
 | sphinx_ext | [apl-sphinx_ext](https://github.com/AmmarBasha2011/apl-sphinx_ext) |
+| splinter | [apl-splinter](https://github.com/AmmarBasha2011/apl-splinter) |
 | spotipy | [apl-spotipy](https://github.com/AmmarBasha2011/apl-spotipy) |
 | sqlalchemy | [apl-sqlalchemy](https://github.com/AmmarBasha2011/apl-sqlalchemy) |
 | sqlalchemy_ext | [apl-sqlalchemy_ext](https://github.com/AmmarBasha2011/apl-sqlalchemy_ext) |
@@ -736,6 +798,7 @@
 | temporalio | [apl-temporalio](https://github.com/AmmarBasha2011/apl-temporalio) |
 | tenacity | [apl-tenacity](https://github.com/AmmarBasha2011/apl-tenacity) |
 | tensorboard | [apl-tensorboard](https://github.com/AmmarBasha2011/apl-tensorboard) |
+| testcontainers | [apl-testcontainers](https://github.com/AmmarBasha2011/apl-testcontainers) |
 | textblob | [apl-textblob](https://github.com/AmmarBasha2011/apl-textblob) |
 | textdata | [apl-textdata](https://github.com/AmmarBasha2011/apl-textdata) |
 | textdistance | [apl-textdistance](https://github.com/AmmarBasha2011/apl-textdistance) |
@@ -789,6 +852,7 @@
 | vedo | [apl-vedo](https://github.com/AmmarBasha2011/apl-vedo) |
 | virtualenv | [apl-virtualenv](https://github.com/AmmarBasha2011/apl-virtualenv) |
 | vispy | [apl-vispy](https://github.com/AmmarBasha2011/apl-vispy) |
+| vobject | [apl-vobject](https://github.com/AmmarBasha2011/apl-vobject) |
 | voluptuous | [apl-voluptuous](https://github.com/AmmarBasha2011/apl-voluptuous) |
 | vtk | [apl-vtk](https://github.com/AmmarBasha2011/apl-vtk) |
 | w3lib | [apl-w3lib](https://github.com/AmmarBasha2011/apl-w3lib) |
@@ -829,6 +893,7 @@
 | zipp | [apl-zipp](https://github.com/AmmarBasha2011/apl-zipp) |
 | zmq | [apl-zmq](https://github.com/AmmarBasha2011/apl-zmq) |
 | zoneinfo | [apl-zoneinfo](https://github.com/AmmarBasha2011/apl-zoneinfo) |
+| zope_interface | [apl-zope_interface](https://github.com/AmmarBasha2011/apl-zope_interface) |
 | zstandard | [apl-zstandard](https://github.com/AmmarBasha2011/apl-zstandard) |
 
 كل ريبو فيه: `apl-library.json` (الكونفيج)، ملف الكود، `README.md` بالكلمات اللي
