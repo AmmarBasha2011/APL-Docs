@@ -8,6 +8,8 @@
 - التوثيق كموقع، وكل مثال فيه زرار "جرّب": <https://ammarbasha2011.github.io/APL-Docs/>
 - تجربة من غير تثبيت: [ملهى APL في المتصفح](https://ammarbasha2011.github.io/APL/playground/)
 
+**لوكيل ذكاء اصطناعي:** ملف [APL-for-AI-agents.md](https://github.com/AmmarBasha2011/APL/blob/main/APL-for-AI-agents.md) يعلّمه اللغة من الصفر.
+
 ## المحتويات
 
 | الملف | إيه فيه |
