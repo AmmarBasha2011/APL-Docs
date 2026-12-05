@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-04",
+ "apl_sha": "954ec1a",
+ "catalog": 1787,
+ "installed": 1787,
+ "broken": [
+  "clandestined",
+  "evdev",
+  "prody",
+  "pyjks",
+  "sfepy"
+ ],
+ "examples_pass": 2008,
+ "examples_total": 2008
+}
