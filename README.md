@@ -1,5 +1,9 @@
 # APL-Docs — التوثيق الرسمي للغة APL
 
+![مكتبات](https://img.shields.io/endpoint?url=https://ammarbasha2011.github.io/APL-Docs/badge-libs.json)
+![آخر اختبار](https://img.shields.io/endpoint?url=https://ammarbasha2011.github.io/APL-Docs/badge-tested.json)
+![مكسورة](https://img.shields.io/endpoint?url=https://ammarbasha2011.github.io/APL-Docs/badge-broken.json)
+
 ده التوثيق الرسمي الكامل للغة APL (عمار). اللغة مبنية على Python، والكود بيتكتب
 بالعربي ويتحوّل لـ Python نظيف ويشتغل.
 
@@ -21,6 +25,10 @@
 | [docs/المكتبات.md](docs/المكتبات.md) | تحميل مكتبة وإنشاء مكتبة ونشرها |
 | [docs/الأمثلة.md](docs/الأمثلة.md) | الأمثلة وأوامرها |
 | [docs/المساهمة.md](docs/المساهمة.md) | إزاي تساهم في اللغة |
+| [docs/المساهمة-بمكتبة.md](docs/المساهمة-بمكتبة.md) | دليل إضافة مكتبة خطوة خطوة |
+| [docs/المكتبات-الأشهر.md](docs/المكتبات-الأشهر.md) | 57 مكتبة مشهورة، لكل واحدة مثال كامل اتشغّل فعلاً |
+| [docs/أمثلة-جاهزة-حسب-النوع.md](docs/أمثلة-جاهزة-حسب-النوع.md) | أمثلة APL-Examples حسب النوع (بيتولّد وقت البناء) |
+| [بحث المكتبات](https://ammarbasha2011.github.io/APL-Docs/libraries.html) | بحث بالعربي في كل المكتبات وأمر التثبيت جاهز للنسخ |
 
 ## المكتبات الرسمية (2182)
 
