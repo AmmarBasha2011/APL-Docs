@@ -2,6 +2,8 @@ name: docs-site
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 3 * * *"   # يومياً: يسحب حالة الاختبار الليلي وكتالوج المكتبات الجديد
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,6 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install markdown
+      - run: python tools/build_extras.py
       - run: python tools/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

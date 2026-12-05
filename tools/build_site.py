@@ -54,7 +54,9 @@ def runnable(code):
     first = code.strip().split("\n")[0] if code.strip() else ""
     return bool(first) and not SHELL.match(first) and not NEEDS_DEVICE.search(code)
 
-def add_buttons(page):
+def add_buttons(page, enabled=True):
+    if not enabled:
+        return page, 0
     count = [0]
     def fix(m):
         code = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))
@@ -142,11 +144,11 @@ def norm_arabic(text):
     return text
 
 
-def render(src, title, pages, search=True):
+def render(src, title, pages, search=True, buttons=True):
     body = markdown.markdown(src, extensions=["fenced_code", "tables", "toc"])
     body = re.sub(r'href="(?:docs/)?([^"/#:]+)\.md(#[^"]*)?"', r'href="\1.html\2"', body)
-    body, n = add_buttons(body)
-    nav = "".join('<a href="%s.html">%s</a>' % (p, p) for p in pages)
+    body, n = add_buttons(body, buttons)
+    nav = "".join('<a href="%s.html">%s</a>' % (p, p) for p in pages) + '<a href="libraries.html">بحث المكتبات</a>'
     search_box = ('<span class="search"><input id="q" type="search" placeholder="دوّر في التوثيق…" '
                   'aria-label="بحث في التوثيق"><span class="results" id="results"></span></span>'
                   '<script>%s</script>' % SEARCH_JS) if search else ""
@@ -159,14 +161,16 @@ def render(src, title, pages, search=True):
 def main():
     import json
     os.makedirs(OUT, exist_ok=True)
-    names = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "docs")) if f.endswith(".md"))
+    all_names = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "docs")) if f.endswith(".md"))
+    # صفحات المكتبات الفردية (lib-*) مش في القايمة العلوية: ليها فهرس وصفحة بحث.
+    names = [n for n in all_names if not n.startswith("lib-")]
     total = 0
     index = []
-    jobs = [("index", os.path.join(ROOT, "README.md"))] + [(n, os.path.join(ROOT, "docs", n + ".md")) for n in names]
+    jobs = [("index", os.path.join(ROOT, "README.md"))] + [(n, os.path.join(ROOT, "docs", n + ".md")) for n in all_names]
     for name, path in jobs:
         src = open(path, encoding="utf-8").read()
         title = (re.match(r"#\s*(.+)", src) or [None, name])[1]
-        page, n = render(src, title, names)
+        page, n = render(src, title, names, buttons=not name.startswith("lib-"))
         open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8").write(page)
         index.extend(sections(name, markdown.markdown(
             open(path, encoding="utf-8").read(), extensions=["fenced_code", "tables", "toc"]), title))
