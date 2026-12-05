@@ -84,7 +84,7 @@ button{background:var(--acc);color:#04130c;border:0;border-radius:8px;padding:2p
 <nav><a href="index.html">التوثيق</a><a href="المكتبات-الأشهر.html">أشهر المكتبات بالأمثلة</a></nav>
 <main><h1>مكتبات APL</h1>
 <p class="dim" id="meta">جاري التحميل...</p>
-<input id="q" type="search" placeholder="اكتب اسم مكتبة (مثل requests أو pandas)..." autofocus>
+<input id="q" type="search" placeholder="اكتب اسم مكتبة (مثل requests أو numpy)..." autofocus>
 <div id="out"></div><p><button id="more" hidden>اعرض أكتر</button></p></main>
 <script>
 (function(){
