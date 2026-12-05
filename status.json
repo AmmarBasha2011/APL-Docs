@@ -11,5 +11,8 @@
   "sfepy"
  ],
  "examples_pass": 2008,
- "examples_total": 2008
+ "examples_total": 2008,
+ "conflicts": [
+  "beanie"
+ ]
 }
