@@ -3,6 +3,7 @@
 """build_extras.py: صفحات بتتولّد وقت بناء الموقع (مش بتتخزّن في الريبو).
 
   site/libraries.html + libraries-index.json   صفحة بحث بالعربي في كل مكتبات APL
+                                                (وفيها بلوك منفصل لنطاق آخر اختبار من status.json)
   docs/أمثلة-جاهزة-حسب-النوع.md               أمثلة APL-Examples متصنّفة (ويب، بيانات، صور...)
   site/status.json + badge-*.json             حالة المكتبات للشارات في README
 
@@ -80,10 +81,26 @@ input{width:100%;background:var(--card);border:1px solid #12301f;color:var(--ink
 code{font-family:ui-monospace,Consolas,monospace;background:#06110c;padding:2px 8px;border-radius:6px}
 button{background:var(--acc);color:#04130c;border:0;border-radius:8px;padding:2px 12px;font:inherit;cursor:pointer}
 .bad{color:var(--bad)}.dim{color:var(--dim)}
+.count{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-start;margin:0 0 16px}
+.catalog{margin:0;color:var(--dim);flex:0 0 auto}
+.catalog b{display:block;font-size:1.6rem;line-height:1.35;color:var(--ink)}
+.tested{background:var(--card);border:1px solid #1f5540;border-radius:12px;padding:10px 14px;flex:1 1 420px;max-width:600px}
+.tested h2{margin:0;font-size:.95rem;color:var(--acc);font-weight:700}
+.tested .note{margin:4px 0 8px;font-size:.82rem;color:var(--dim)}
+.tested dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;font-size:.9rem}
+.tested dt{color:var(--dim)}.tested dd{margin:0}
+.tested dd code{padding:1px 6px;direction:ltr;display:inline-block;unicode-bidi:isolate}
 </style>
 <nav><a href="index.html">التوثيق</a><a href="المكتبات-الأشهر.html">أشهر المكتبات بالأمثلة</a></nav>
 <main><h1>مكتبات APL</h1>
-<p class="dim" id="meta">جاري التحميل...</p>
+<div class="count">
+<p class="catalog" id="meta">جاري التحميل...</p>
+<section class="tested" id="tested" hidden>
+<h2>اللي اتجرّب فعلاً</h2>
+<p class="note" id="tested-note"></p>
+<dl id="tested-rows"></dl>
+</section>
+</div>
 <input id="q" type="search" placeholder="اكتب اسم مكتبة (مثل requests أو numpy)..." autofocus>
 <div id="out"></div><p><button id="more" hidden>اعرض أكتر</button></p></main>
 <script>
@@ -110,11 +127,70 @@ function search(){var s=norm(q.value);cur=s?libs.filter(function(l){return norm(
 out.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');
   if(c&&navigator.clipboard){navigator.clipboard.writeText(c);e.target.textContent='اتنسخ';}});
 more.addEventListener('click',function(){render(false);});q.addEventListener('input',search);
+function fmt(v){if(v===undefined||v===null||v==='')return null;return typeof v==='number'?v.toLocaleString('en-US'):String(v);}
+function cnt(v){var n=fmt(v);return n===null?null:n+' مكتبة';}
+function listed(v,unit){
+  if(!v||!v.length)return 'مفيش';
+  return v.length+' '+unit+' ('+v.slice(0,6).join('، ')+(v.length>6?' …':'')+')';
+}
+function noteInto(el,text){
+  el.textContent='';
+  var parts=String(text).split(/([0-9][0-9A-Za-z:._\/+-]*)/);
+  for(var i=0;i<parts.length;i++){
+    if(!parts[i])continue;
+    if(/^[0-9]/.test(parts[i])){
+      var b=document.createElement('bdi');b.dir='ltr';b.textContent=parts[i];el.appendChild(b);
+    }else{
+      el.appendChild(document.createTextNode(parts[i]));
+    }
+  }
+}
+function addRow(label,value,asCode){
+  if(value===null||value===undefined||value==='')return false;
+  var dl=document.getElementById('tested-rows');
+  var dt=document.createElement('dt');dt.textContent=label;
+  var dd=document.createElement('dd');
+  if(asCode){var c=document.createElement('code');c.textContent=value;dd.appendChild(c);}else{dd.textContent=value;}
+  dl.appendChild(dt);dl.appendChild(dd);return true;
+}
+function testedBlock(st,size){
+  if(!st)return;
+  var dl=document.getElementById('tested-rows'),note=document.getElementById('tested-note');
+  dl.innerHTML='';var any=false;
+  var n=fmt(st.tested_catalog);
+  if(n!==null){
+    var sub='';
+    if(typeof st.tested_catalog==='number'&&typeof size==='number'&&st.tested_catalog!==size){
+      sub=' من أصل '+size.toLocaleString('en-US')+' في الكتالوج الحالي';
+    }
+    any=addRow('اللي اتجرّب',n+' مكتبة'+sub)||any;
+  }
+  any=addRow('الـSHA المختبَر',fmt(st.tested_sha||st.apl_sha),true)||any;
+  any=addRow('نوع التغطية',fmt(st.coverage_mode),true)||any;
+  any=addRow('حزم متنقّلة من',fmt(st.carried_from),true)||any;
+  any=addRow('اتسطّبت جديدة',cnt(st.installed_fresh))||any;
+  any=addRow('اتعاد استخدامها',cnt(st.reused))||any;
+  var imp=st.import_ok;
+  if(typeof imp==='boolean'){imp=imp?'أيوه':'لأ';}
+  any=addRow('الاستيراد نجح',cnt(imp)||fmt(imp))||any;
+  var ep=fmt(st.examples_pass),et=fmt(st.examples_total);
+  if(ep!==null&&et!==null){any=addRow('الأمثلة',ep+' من '+et)||any;}
+  else if(ep!==null){any=addRow('أمثلة عدّت',ep)||any;}
+  any=addRow('مكسورة',Array.isArray(st.broken)?listed(st.broken,'مكتبة'):null)||any;
+  any=addRow('تعارضات',Array.isArray(st.conflicts)?listed(st.conflicts,'تعارض'):null)||any;
+  any=addRow('وقت التحقق',fmt(st.verified_at))||any;
+  any=addRow('تاريخ اللقطة',fmt(st.date))||any;
+  noteInto(note,fmt(st.note)||'دي نتيجة الاختبار اللي اتنفّذ على اللقطة دي، مش عدد المكتبات اللي في الكتالوج الحالي.');
+  document.getElementById('tested').hidden=!any;
+}
 Promise.all([fetch('libraries-index.json').then(function(r){return r.json();}),
  fetch('status.json').then(function(r){return r.json();}).catch(function(){return null;})]).then(function(r){
   libs=r[0];var st=r[1];
   if(st&&st.broken){st.broken.forEach(function(n){broken[n]=1;});}
-  meta.textContent=libs.length+' مكتبة'+(st&&st.date?' · آخر اختبار ليلي: '+st.date+' · مكسورة: '+(st.broken||[]).length:' · حالة الاختبار لسه مش منشورة');
+  var big=document.createElement('b');big.textContent=libs.length.toLocaleString('en-US');
+  meta.textContent='';meta.appendChild(big);
+  meta.appendChild(document.createTextNode('مكتبة في الكتالوج الحالي'+(st?'':' · حالة الاختبار لسه مش منشورة')));
+  testedBlock(st,libs.length);
   search();});
 })();
 </script></html>
