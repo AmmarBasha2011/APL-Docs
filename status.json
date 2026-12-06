@@ -1,18 +1,20 @@
 {
- "date": "2026-12-04",
- "apl_sha": "954ec1a",
- "catalog": 1787,
- "installed": 1782,
- "broken": [
-  "clandestined",
-  "evdev",
-  "prody",
-  "pyjks",
-  "sfepy"
- ],
- "examples_pass": 2008,
+ "date": "2026-12-05",
+ "tested_sha": "2923239",
+ "tested_catalog": 3082,
+ "coverage_mode": "delta",
+ "carried_from": "/home/sandbox/nightly-apl/nightly-2026-12-04/env (1787 libraries, nightly-2026-12-04)",
+ "installed_fresh": 1295,
+ "reused": 1787,
+ "libraries_present": 3081,
+ "import_ok": 2751,
+ "examples_pass": 1939,
  "examples_total": 2008,
+ "broken": [],
  "conflicts": [
-  "beanie"
- ]
+  "apl-beanie"
+ ],
+ "verified_at": "2026-12-06T03:11:11+0200",
+ "apl_sha": "2923239",
+ "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-04/env (1787 libraries, nightly-2026-12-04); 1295 libraries installed fresh tonight; the older libraries' installs were not re-exercised. Tested scope is 3082 libraries at 2923239, not the live catalog."
 }
