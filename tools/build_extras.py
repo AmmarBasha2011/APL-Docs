@@ -137,7 +137,7 @@ function listed(v,unit){
 }
 function noteInto(el,text){
   el.textContent='';
-  var parts=String(text).split(/([0-9][0-9A-Za-z:._\/+-]*)/);
+  var parts=String(text).split(/([0-9][0-9A-Za-z:._/+-]*)/);
   for(var i=0;i<parts.length;i++){
     if(!parts[i])continue;
     if(/^[0-9]/.test(parts[i])){
@@ -158,9 +158,9 @@ function addRow(label,value,asCode){
 function addCarried(label,v){
   if(v===null)return false;
   var s=String(v),count=null;
-  var m=s.match(/\s*\(([^)]*)\)\s*$/);
+  var m=s.match(/\\s*\\(([^)]*)\\)\\s*$/);
   if(m){
-    var n=m[1].match(/\d[\d,]*/);
+    var n=m[1].match(/\\d[\\d,]*/);
     if(n){count=n[0].replace(/,/g,'');}
     s=s.slice(0,m.index).trim();
   }
