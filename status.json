@@ -4,9 +4,9 @@
  "tested_catalog": 4073,
  "coverage_mode": "delta",
  "carried_from": "/home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05)",
- "installed_fresh": 235,
+ "installed_fresh": 618,
  "reused": 3081,
- "libraries_present": 3316,
+ "libraries_present": 3699,
  "import_ok": null,
  "examples_pass": 2008,
  "examples_total": 2008,
@@ -14,9 +14,9 @@
  "conflicts": [
   "apl-beanie"
  ],
- "verified_at": "2026-12-07T01:06:16+0200",
+ "verified_at": "2026-12-07T01:55:52+0200",
  "apl_sha": "f6a9f63",
  "coverage": "partial",
- "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 235 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 3316 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
- "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta is full-sized. The example sweep was measured with nothing else running, on the carried environment as it stood during the sweep (prewarm 3212 libraries), before tonight's new libraries finished installing. At report time 3316 of the 4073 catalog libraries were present: 3081 carried over, 235 installed fresh tonight, 761 still installing. Import check, suite and hashes were not run tonight because the install was still in flight."
+ "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 618 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 3699 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
+ "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta is full-sized. The example sweep was measured with nothing else running, on the carried environment as it stood during the sweep (prewarm 3212 libraries), before tonight's new libraries finished installing. At report time 3699 of the 4073 catalog libraries were present: 3081 carried over, 618 installed fresh tonight, 378 still installing. Import check, suite and hashes were not run tonight because the install was still in flight."
 }
