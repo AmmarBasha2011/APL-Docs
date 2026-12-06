@@ -15,6 +15,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -24,8 +25,30 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install markdown
+      # الصفحات التلاتة (بحث الكلمات، صفحات المكتبات، صحة الكتالوج) بتتبني بأدوات APL
+      # نفسها، وبتقرا كلمات كل مكتبة من ريبوهاتها (قراءة بس).
+      - uses: actions/checkout@v4
+        with:
+          repository: AmmarBasha2011/APL
+          ref: main
+          path: apl
+      - name: حالة الفحص الليلي
+        run: curl -fsS https://raw.githubusercontent.com/AmmarBasha2011/APL-Docs/status/status.json -o status.json || echo '{}' > status.json
+      - name: الموقع
+        run: python tools/build_site.py
+      - name: الصفحات التلاتة
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"
+        run: |
+          python apl/tools/build_pages_site.py --out site --catalog apl/data/libraries.json --status status.json
+          python - <<'P'
+          import pathlib
+          total = sum(p.stat().st_size for p in pathlib.Path("site").rglob("*") if p.is_file())
+          print(f"site: {total / 1e6:.0f} MB")
+          assert total < 900e6, "الموقع عدى حد GitHub Pages (1 GB)"
+          P
       - run: python tools/build_extras.py
-      - run: python tools/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

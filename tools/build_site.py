@@ -148,7 +148,7 @@ def render(src, title, pages, search=True, buttons=True):
     body = markdown.markdown(src, extensions=["fenced_code", "tables", "toc"])
     body = re.sub(r'href="(?:docs/)?([^"/#:]+)\.md(#[^"]*)?"', r'href="\1.html\2"', body)
     body, n = add_buttons(body, buttons)
-    nav = "".join('<a href="%s.html">%s</a>' % (p, p) for p in pages) + '<a href="libraries.html">بحث المكتبات</a>'
+    nav = "".join('<a href="%s.html">%s</a>' % (p, p) for p in pages) + '<a href="libraries.html">بحث المكتبات</a>' + '<a href="search/">بحث الكلمات</a>' + '<a href="lib/">صفحات المكتبات</a>' + '<a href="health/">صحة الكتالوج</a>'
     search_box = ('<span class="search"><input id="q" type="search" placeholder="دوّر في التوثيق…" '
                   'aria-label="بحث في التوثيق"><span class="results" id="results"></span></span>'
                   '<script>%s</script>' % SEARCH_JS) if search else ""
