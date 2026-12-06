@@ -6,7 +6,7 @@
  "carried_from": "/home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05)",
  "installed_fresh": 219,
  "reused": 3094,
- "libraries_present": 3313,
+ "libraries_present": 3315,
  "import_ok": null,
  "examples_pass": 2008,
  "examples_total": 2008,
@@ -14,7 +14,9 @@
  "conflicts": [
   "apl-beanie"
  ],
- "verified_at": "2026-12-07T01:05:53+0200",
+ "verified_at": "2026-12-07T01:06:05+0200",
  "apl_sha": "f6a9f63",
- "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 219 libraries installed fresh tonight; the older libraries' installs were not re-exercised. Tested scope is 4073 libraries at f6a9f63, not the live catalog."
+ "coverage": "partial",
+ "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 219 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 3315 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
+ "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta is a full-sized install. At report time 3313 libraries were present, 219 installed fresh tonight, 3094 reused from the carried environment and 764 still installing. The example sweep was measured on the carried environment before the new libraries were installed, so it covers the 3313-library baseline, not the full catalog."
 }
