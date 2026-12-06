@@ -1,20 +1,20 @@
 {
- "date": "2026-12-05",
- "tested_sha": "2923239",
- "tested_catalog": 3082,
+ "date": "2026-12-06",
+ "tested_sha": "f6a9f63",
+ "tested_catalog": 4073,
  "coverage_mode": "delta",
- "carried_from": "/home/sandbox/nightly-apl/nightly-2026-12-04/env (1787 libraries, nightly-2026-12-04)",
- "installed_fresh": 1295,
- "reused": 1787,
- "libraries_present": 3081,
- "import_ok": 2754,
- "examples_pass": 1939,
+ "carried_from": "/home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05)",
+ "installed_fresh": 219,
+ "reused": 3094,
+ "libraries_present": 3313,
+ "import_ok": null,
+ "examples_pass": 2008,
  "examples_total": 2008,
  "broken": [],
  "conflicts": [
   "apl-beanie"
  ],
- "verified_at": "2026-12-06T03:16:07+0200",
- "apl_sha": "2923239",
- "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-04/env (1787 libraries, nightly-2026-12-04); 1295 libraries installed fresh tonight; the older libraries' installs were not re-exercised. Tested scope is 3082 libraries at 2923239, not the live catalog."
+ "verified_at": "2026-12-07T01:05:53+0200",
+ "apl_sha": "f6a9f63",
+ "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 219 libraries installed fresh tonight; the older libraries' installs were not re-exercised. Tested scope is 4073 libraries at f6a9f63, not the live catalog."
 }
