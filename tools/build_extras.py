@@ -86,7 +86,8 @@ button{background:var(--acc);color:#04130c;border:0;border-radius:8px;padding:2p
 .catalog b{display:block;font-size:1.6rem;line-height:1.35;color:var(--ink)}
 .tested{background:var(--card);border:1px solid #1f5540;border-radius:12px;padding:10px 14px;flex:1 1 420px;max-width:600px}
 .tested h2{margin:0;font-size:.95rem;color:var(--acc);font-weight:700}
-.tested .note{margin:4px 0 8px;font-size:.82rem;color:var(--dim)}
+.tested .lead{margin:2px 0 8px;font-size:.88rem;color:var(--ink)}
+.tested .note{margin:10px 0 0;padding-top:8px;border-top:1px solid #12301f;font-size:.78rem;color:var(--dim)}
 .tested dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;font-size:.9rem}
 .tested dt{color:var(--dim)}.tested dd{margin:0}
 .tested dd code{padding:1px 6px;direction:ltr;display:inline-block;unicode-bidi:isolate}
@@ -97,8 +98,9 @@ button{background:var(--acc);color:#04130c;border:0;border-radius:8px;padding:2p
 <p class="catalog" id="meta">جاري التحميل...</p>
 <section class="tested" id="tested" hidden>
 <h2>اللي اتجرّب فعلاً</h2>
-<p class="note" id="tested-note"></p>
+<p class="lead" id="tested-lead"></p>
 <dl id="tested-rows"></dl>
+<p class="note" id="tested-note"></p>
 </section>
 </div>
 <input id="q" type="search" placeholder="اكتب اسم مكتبة (مثل requests أو numpy)..." autofocus>
@@ -153,6 +155,25 @@ function addRow(label,value,asCode){
   if(asCode){var c=document.createElement('code');c.textContent=value;dd.appendChild(c);}else{dd.textContent=value;}
   dl.appendChild(dt);dl.appendChild(dd);return true;
 }
+function addCarried(label,v){
+  if(v===null)return false;
+  var s=String(v),count=null;
+  var m=s.match(/\s*\(([^)]*)\)\s*$/);
+  if(m){
+    var n=m[1].match(/\d[\d,]*/);
+    if(n){count=n[0].replace(/,/g,'');}
+    s=s.slice(0,m.index).trim();
+  }
+  var parts=s.split('/').filter(function(p){return p!=='';});
+  if(parts.length>2){s=parts.slice(-2).join('/');}
+  if(!s)return false;
+  var dl=document.getElementById('tested-rows');
+  var dt=document.createElement('dt');dt.textContent=label;
+  var dd=document.createElement('dd');
+  var c=document.createElement('code');c.textContent=s;dd.appendChild(c);
+  if(count!==null){dd.appendChild(document.createTextNode(' ('+Number(count).toLocaleString('en-US')+' مكتبة)'));}
+  dl.appendChild(dt);dl.appendChild(dd);return true;
+}
 function testedBlock(st,size){
   if(!st)return;
   var dl=document.getElementById('tested-rows'),note=document.getElementById('tested-note');
@@ -167,12 +188,15 @@ function testedBlock(st,size){
   }
   any=addRow('الـSHA المختبَر',fmt(st.tested_sha||st.apl_sha),true)||any;
   any=addRow('نوع التغطية',fmt(st.coverage_mode),true)||any;
-  any=addRow('حزم متنقّلة من',fmt(st.carried_from),true)||any;
+  any=addCarried('حزم متنقّلة من',fmt(st.carried_from))||any;
   any=addRow('اتسطّبت جديدة',cnt(st.installed_fresh))||any;
   any=addRow('اتعاد استخدامها',cnt(st.reused))||any;
   var imp=st.import_ok;
   if(typeof imp==='boolean'){imp=imp?'أيوه':'لأ';}
   any=addRow('الاستيراد نجح',cnt(imp)||fmt(imp))||any;
+  if(typeof st.import_ok==='number'&&typeof st.tested_catalog==='number'&&st.tested_catalog>st.import_ok){
+    any=addRow('مش متستوردة',cnt(st.tested_catalog-st.import_ok))||any;
+  }
   var ep=fmt(st.examples_pass),et=fmt(st.examples_total);
   if(ep!==null&&et!==null){any=addRow('الأمثلة',ep+' من '+et)||any;}
   else if(ep!==null){any=addRow('أمثلة عدّت',ep)||any;}
@@ -180,7 +204,18 @@ function testedBlock(st,size){
   any=addRow('تعارضات',Array.isArray(st.conflicts)?listed(st.conflicts,'تعارض'):null)||any;
   any=addRow('وقت التحقق',fmt(st.verified_at))||any;
   any=addRow('تاريخ اللقطة',fmt(st.date))||any;
-  noteInto(note,fmt(st.note)||'دي نتيجة الاختبار اللي اتنفّذ على اللقطة دي، مش عدد المكتبات اللي في الكتالوج الحالي.');
+  var lead=document.getElementById('tested-lead');
+  var t=fmt(st.tested_catalog),sha=fmt(st.tested_sha||st.apl_sha),line;
+  if(t!==null){
+    line='الاختبار ده شغّل '+t+' مكتبة'+(sha!==null?' عند '+sha:'')+
+      ((st.coverage_mode==='delta'||(typeof st.reused==='number'&&st.reused>0))?'، والتسطيبات القديمة ماتجرّبتش تاني':'')+'.';
+  }else{
+    line='دي لقطة اختبار واحدة، مش عدد المكتبات اللي في الكتالوج الحالي.';
+  }
+  noteInto(lead,line);
+  var receipt=fmt(st.note);
+  note.hidden=receipt===null;
+  if(receipt!==null){noteInto(note,receipt);}
   document.getElementById('tested').hidden=!any;
 }
 Promise.all([fetch('libraries-index.json').then(function(r){return r.json();}),
