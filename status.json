@@ -7,14 +7,14 @@
  "installed_fresh": 1295,
  "reused": 1787,
  "libraries_present": 3081,
- "import_ok": 2751,
+ "import_ok": 2754,
  "examples_pass": 1939,
  "examples_total": 2008,
  "broken": [],
  "conflicts": [
   "apl-beanie"
  ],
- "verified_at": "2026-12-06T03:11:11+0200",
+ "verified_at": "2026-12-06T03:16:07+0200",
  "apl_sha": "2923239",
  "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-04/env (1787 libraries, nightly-2026-12-04); 1295 libraries installed fresh tonight; the older libraries' installs were not re-exercised. Tested scope is 3082 libraries at 2923239, not the live catalog."
 }
