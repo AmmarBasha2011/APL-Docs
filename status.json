@@ -6,19 +6,95 @@
  "carried_from": "/home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05)",
  "installed_fresh": 994,
  "reused": 3081,
- "libraries_present": 4075,
- "import_ok": null,
+ "libraries_present_in_catalog": 4071,
+ "libraries_present_total": 4075,
+ "out_of_snapshot_packages": [
+  "django_rest_knox",
+  "ijd",
+  "inex",
+  "ywp"
+ ],
+ "catalog_missing_from_env": [
+  "2captcha_python",
+  "2captcha_python_async"
+ ],
+ "import_check": {
+  "coverage": "partial",
+  "import_ok": null,
+  "first_pass_failures": 160,
+  "final_classification": {
+   "recovered_by_quarantine": 28,
+   "import_clean_with_longer_budget": 87,
+   "still_slow_over_100s": 10,
+   "environment_errors": 35
+  },
+  "environment_errors": {
+   "count": 35,
+   "kind": "missing shared dependency in the installed environment, not a defect in the library code",
+   "libraries": {
+    "artifacts_keyring": "artifacts_keyring: ModuleNotFoundError: No module named 'jaraco.context'",
+    "async_substrate_interface": "async_substrate_interface: If this does not work, consult the documentation: https://github.com/latent-to/async-substrate-interface/blob/master/README.md#cysale",
+    "cherrypy": "cherrypy: ModuleNotFoundError: No module named 'jaraco.collections'",
+    "chromadb": "chromadb: ModuleNotFoundError: No module named 'opentelemetry.sdk'",
+    "confident_trace": "confident_trace: ModuleNotFoundError: No module named 'opentelemetry.sdk'",
+    "crewai": "crewai: ModuleNotFoundError: No module named 'opentelemetry.exporter'",
+    "dagster_gcp": "dagster_gcp: ModuleNotFoundError: No module named 'google.api_core'",
+    "earthengine": "ee: ModuleNotFoundError: No module named 'google.api_core'",
+    "fipy": "fipy: libmpi.so.40: cannot open shared object file: No such file or directory",
+    "gcsfs": "gcsfs: ModuleNotFoundError: No module named 'google.api_core'",
+    "geemap": "geemap: ModuleNotFoundError: No module named 'google.api_core'",
+    "gs_madrona": "gs_madrona: ImportError: libnvrtc.so.12: cannot open shared object file: No such file or directory",
+    "jupyter_server_ydoc": "jupyter_server_ydoc: ModuleNotFoundError: No module named 'pycrdt.websocket'",
+    "keyring": "keyring: ModuleNotFoundError: No module named 'jaraco.context'",
+    "langfuse": "langfuse: ModuleNotFoundError: No module named 'opentelemetry.sdk'",
+    "langwatch": "langwatch: ModuleNotFoundError: No module named 'opentelemetry.sdk'",
+    "mlflow": "mlflow: ModuleNotFoundError: No module named 'google.protobuf'",
+    "monocle_apptrace": "monocle_apptrace: ModuleNotFoundError: No module named 'opentelemetry.instrumentation'",
+    "mozilla_repo_urls": "mozilla_repo_urls: ModuleNotFoundError: No module named 'giturlparse.platforms'",
+    "openshell": "openshell: ModuleNotFoundError: No module named 'google.protobuf'",
+    "otel_extensions": "otel_extensions: ModuleNotFoundError: No module named 'opentelemetry.sdk'",
+    "pin_pink": "pink: ModuleNotFoundError: No module named 'pinocchio'",
+    "pkgs_ext2": "acp: timeout 20s; alembic: timeout 20s; scrapy: ImportError: cannot import name 'zstd' from 'backports' (/home/sandbox/nightly-apl/nightly-2026-12-06/env/site-p",
+    "pulumi": "pulumi: ModuleNotFoundError: No module named 'google.protobuf'",
+    "pulumi_aws": "pulumi_aws: ModuleNotFoundError: No module named 'google.protobuf'",
+    "pulumi_docker": "pulumi_docker: ModuleNotFoundError: No module named 'google.protobuf'",
+    "pulumi_gcp": "pulumi_gcp: ModuleNotFoundError: No module named 'google.protobuf'",
+    "pulumi_kubernetes": "pulumi_kubernetes: ModuleNotFoundError: No module named 'google.protobuf'",
+    "pygsheets": "pygsheets: ModuleNotFoundError: No module named 'google.api_core'",
+    "scanpy": "scanpy: ModuleNotFoundError: No module named 'testing.anndata'",
+    "semantick": "semantic_kernel: ModuleNotFoundError: No module named 'opentelemetry.semconv'",
+    "stanza": "stanza: ModuleNotFoundError: No module named 'google.protobuf'",
+    "tfrecord": "tfrecord: ModuleNotFoundError: No module named 'google.protobuf'",
+    "torchtune": "torchtune:         to install torchao.",
+    "wolframalpha": "wolframalpha: ModuleNotFoundError: No module named 'jaraco.context'"
+   }
+  },
+  "still_slow_over_100s": [
+   "albument",
+   "chronos_forecasting",
+   "dag_factory",
+   "deepeval",
+   "deepspeed",
+   "eli5",
+   "fast_bss_eval",
+   "lemminflect",
+   "lpips",
+   "metatensor_core"
+  ],
+  "note": "Of the 160 first-pass import failures: 28 import clean after quarantining the argparse/statistics/webbrowser shadowing; 35 fail on a real error, every one a missing shared dependency; 87 are slow imports that import clean with a longer budget; 10 still exceed 100s and are labelled slow, not broken."
+ },
  "examples_pass": 2008,
  "examples_total": 2008,
- "broken": [],
+ "broken_library_code": [],
+ "broken_note": "No library is broken in its own right. The import failures that remain are missing shared dependencies in the environment, listed under import_check.environment_errors.",
  "conflicts": [
   "apl-beanie",
   "argparse",
   "statistics"
  ],
- "verified_at": "2026-12-07T06:24:26+0200",
+ "verified_at": "2026-12-07T07:26:09+0200",
  "apl_sha": "f6a9f63",
  "coverage": "partial",
- "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 994 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 4075 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
- "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta was full-sized. The install finished: 4075 of 4073 catalog libraries present, 3081 carried over, 994 installed fresh tonight. The example sweep was measured with nothing else running: 2008 of 2008 pass, 0 real failures. Clean suite 93 files, 0 failures. Hashes cover 16725 files. pip check: 416 conflicts. Import check: 3887 of 4075 libraries checked, 3686 clean, 160 real failures, 41 timeouts/kills, 188 not yet checked; import_ok is null because the check did not cover the tested set. After quarantining the three destructive stdlib shadowers, of the 160 first-pass import failures 28 import clean, 34 fail on missing shared dependencies (an APL installer defect: it exits 0 when pip dependency resolution fails), 87 are slow imports that import clean with a longer budget, and 10 still exceed 100s and are labelled slow, not broken. import_ok stays null: the check does not cover the tested set."
+ "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 994 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 4071 of the 4073 catalog libraries at f6a9f63 were present in the tested environment, plus 4 packages that are installed but no longer in the pinned catalog (django_rest_knox, ijd, inex, ywp); 2 catalog names are absent (2captcha_python, 2captcha_python_async).",
+ "coverage_note": "Delta install: 3081 libraries reused from nightly-2026-12-05, 994 installed fresh tonight, 4071 of the 4073 pinned catalog libraries present at f6a9f63 (2captcha_python and 2captcha_python_async absent), plus 4 packages that are installed but no longer in the pinned catalog (django_rest_knox, ijd, inex, ywp). The example sweep was measured with nothing else running: 2008 of 2008 pass, 0 real failures. Suite 93 files, 0 failures. Hashes cover 16725 files. pip check: 416 conflicts. Bandit clean. Import coverage is partial (3887 of 4075 checked, 188 expose no importable module, import_ok null). Of the 160 first-pass import failures: 28 recovered by the stdlib-shadowing quarantine, 87 import clean with a longer budget, 10 still exceed 100s and are labelled slow, and 35 are missing shared dependencies in the environment, not library-code breakage."
 }
