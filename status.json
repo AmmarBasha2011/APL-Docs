@@ -16,7 +16,7 @@
   "argparse",
   "statistics"
  ],
- "verified_at": "2026-12-07T05:17:51+0200",
+ "verified_at": "2026-12-07T05:32:58+0200",
  "apl_sha": "f6a9f63",
  "coverage": "partial",
  "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 994 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 4075 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
