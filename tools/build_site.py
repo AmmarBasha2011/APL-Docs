@@ -33,7 +33,7 @@ code{font-family:ui-monospace,Consolas,monospace}
 p code,li code,td code{background:var(--card);padding:1px 6px;border-radius:5px}
 .try{display:inline-block;margin:0 0 6px;padding:3px 14px;border-radius:8px;
 background:var(--acc);color:#04130c;text-decoration:none;font-weight:700;font-size:.9rem}
-table{border-collapse:collapse;width:100%}td,th{border:1px solid #12301f;padding:6px 10px}
+table{border-collapse:collapse;width:100%;table-layout:fixed}td,th{border:1px solid #12301f;padding:6px 10px;word-break:break-word;overflow-wrap:anywhere}
 .search{position:relative;margin:0 0 0 auto}
 .search input{background:var(--card);border:1px solid #12301f;color:var(--ink);
 border-radius:8px;padding:6px 12px;font:inherit;min-width:220px}
