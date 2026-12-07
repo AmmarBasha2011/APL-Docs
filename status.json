@@ -7,16 +7,16 @@
  "installed_fresh": 994,
  "reused": 3081,
  "libraries_present": 4075,
- "import_ok": 23,
+ "import_ok": null,
  "examples_pass": 2008,
  "examples_total": 2008,
  "broken": [],
  "conflicts": [
   "apl-beanie"
  ],
- "verified_at": "2026-12-07T03:16:20+0200",
+ "verified_at": "2026-12-07T03:16:27+0200",
  "apl_sha": "f6a9f63",
  "coverage": "partial",
  "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 994 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 4075 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
- "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta was full-sized. The install finished: 4075 of 4073 catalog libraries present, 3081 carried over, 994 installed fresh tonight. The example sweep was measured with nothing else running on the carried environment as it stood during the sweep (prewarm 3212 libraries): 2008 of 2008 pass, 0 real failures. The clean suite passed 93 of 93 files, hashes cover 16725 files, pip check reports 416 conflicts. The import check over the new libraries is partial: 30 of 4075 libraries checked at report time."
+ "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta was full-sized. The install finished: 4075 of 4073 catalog libraries present, 3081 carried over, 994 installed fresh tonight. The example sweep was measured with nothing else running on the carried environment as it stood during the sweep (prewarm 3212 libraries): 2008 of 2008 pass, 0 real failures. The clean suite passed 93 of 93 files, hashes cover 16725 files, pip check reports 416 conflicts. The import check over the new libraries is partial: 30 of 4075 libraries checked at report time, 23 clean, 2 real failures so far; the status field import_ok is null rather than a partial count."
 }
