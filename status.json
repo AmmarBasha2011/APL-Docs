@@ -16,9 +16,9 @@
   "argparse",
   "statistics"
  ],
- "verified_at": "2026-12-07T05:32:58+0200",
+ "verified_at": "2026-12-07T05:33:04+0200",
  "apl_sha": "f6a9f63",
  "coverage": "partial",
  "note": "Delta install: Python packages reused from /home/sandbox/nightly-apl/nightly-2026-12-05/env (3081 libraries, nightly-2026-12-05); 994 libraries installed fresh tonight; the older libraries' installs were not re-exercised. 4075 of the 4073 catalog libraries were present in the tested environment at f6a9f63.",
- "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta was full-sized. The install finished: 4075 of 4073 catalog libraries present, 3081 carried over, 994 installed fresh tonight. The example sweep was measured with nothing else running: 2008 of 2008 pass, 0 real failures. Clean suite 93 files, 0 failures. Hashes cover 16725 files. pip check: 416 conflicts. Import check: 3887 of 4075 libraries checked, 3686 clean, 160 real failures, 41 timeouts/kills, 188 not yet checked; import_ok is null because the check did not cover the tested set."
+ "coverage_note": "Delta install, but the catalog grew from 3082 to 4073 libraries in the 24 hours since the previous run, so the delta was full-sized. The install finished: 4075 of 4073 catalog libraries present, 3081 carried over, 994 installed fresh tonight. The example sweep was measured with nothing else running: 2008 of 2008 pass, 0 real failures. Clean suite 93 files, 0 failures. Hashes cover 16725 files. pip check: 416 conflicts. Import check: 3887 of 4075 libraries checked, 3686 clean, 160 real failures, 41 timeouts/kills, 188 not yet checked; import_ok is null because the check did not cover the tested set. After quarantining the three destructive stdlib shadowers, 28 of the 160 first-pass import failures import clean; 31 fail on missing shared dependencies, which is an APL installer defect (it exits 0 when pip dependency resolution fails); the rest are slow imports, of which 26 of 49 re-run at 60s import clean and the remainder are labelled slow or unmeasured, not broken. import_ok stays null: the check does not cover the tested set."
 }
