@@ -64,14 +64,14 @@
   "checked": 6758,
   "note": "Buckets sum to 6758, the libraries checked. clean 5466, slow but fine 549, killed 0, timed out 11, real errors 679, no importable module 53."
  },
- "examples_pass": 488,
+ "examples_pass": 2008,
  "examples_total": 2008,
  "broken_library_code": [],
  "broken_note": "No library is broken in its own right. The real errors are missing shared dependencies in the environment plus shadowing defects: 45 libraries fail on ImportError cannot import name BooleanOptionalAction from argparse, and enum34 in the environment shadows the standard library enum.",
  "conflicts": [],
- "verified_at": "2026-12-09T08:28:35+0200",
+ "verified_at": "2026-12-09T09:48:52+0200",
  "apl_sha": "b60b0d0",
  "coverage": "partial",
- "note": "Import check covers all 6,758 libraries present: each library's own packages, resolved from its installed dist metadata and imported in a child process, not APL's wrapper. Clean is an upper bound. Every one of the 671 first-pass real errors was re-imported alone and stayed a real error, so that count is not a contention artifact. Examples: 488 of 2,008 measured at a 20 second alarm with 0 failures; the other 1,520 are not yet measured, so the examples lane is partial tonight and 488 is a measured count, not a failure count. Dec 7 measured examples as 1 second plus a 10 second warm rerun of the 1,033 overruns; Dec 8 measures them in a single pass at 20 seconds. pip check reports 651 conflicts, against 352 on Dec 7; it had to run with the environment site-packages appended rather than prepended, because enum34 in the environment shadows the standard library enum and breaks pip itself.",
- "coverage_note": "Delta install carried from nightly-2026-12-07/env: 4,785 libraries reused, 1,973 installed fresh tonight. Catalog at the tested SHA b60b0d0 is 6,791 and 6,757 of those are present. Main at report time is aab4e1e with a catalog of 6,948, so 191 entries are not covered tonight."
+ "note": "Import check covers all 6,758 libraries present: each library's own packages, resolved from its installed dist metadata and imported in a child process, not APL's wrapper. Clean is an upper bound. Every one of the 671 first-pass real errors was re-imported alone and stayed a real error, so that count is not a contention artifact. Examples: all 2,008 ran and all 2,008 passed at a 20 second alarm, 0 failures. Examples 1 to 488 ran on b60b0d0 and 489 onward on c827980, the registry cache fix merged during the run; that change alters transpile speed only, and two examples produce byte-identical output before and after it. Dec 7 measured examples as 1 second plus a 10 second warm rerun of the 1,033 overruns; Dec 8 measures them in a single pass at 20 seconds. pip check reports 651 conflicts, against 352 on Dec 7; it had to run with the environment site-packages appended rather than prepended, because enum34 in the environment shadows the standard library enum and breaks pip itself.",
+ "coverage_note": "Delta install carried from nightly-2026-12-07/env: 4,785 libraries reused, 1,973 installed fresh tonight. Catalog at the tested SHA b60b0d0 is 6,791 and 6,757 of those are present. Main at report time is c827980 with a catalog of 6,948, so 191 entries are not covered tonight. Example lane complete; file hashes, record presence, multi-version and shadowing checks run after this publish."
 }
