@@ -4,10 +4,10 @@
  "tested_catalog": 7593,
  "coverage_mode": "delta",
  "carried_from": "2026-12-10",
- "installed_fresh": 0,
+ "installed_fresh": 22,
  "reused": 7017,
- "libraries_present_in_catalog": 7017,
- "libraries_present_total": 7018,
+ "libraries_present_in_catalog": 7039,
+ "libraries_present_total": 7040,
  "out_of_snapshot_packages": [
   "django_rest_knox"
  ],
@@ -39,28 +39,6 @@
   "renovosolutions_aws_cdk_aws_sso",
   "saltext_vault",
   "treverhines_rbf",
-  "mypy_extensions",
-  "httplib2",
-  "pathspec",
-  "adf_lib",
-  "aegra_cli",
-  "aiocron",
-  "airflow_common",
-  "airflow_ha",
-  "airflow_pydantic",
-  "amazon_dax_client",
-  "amplifier_core",
-  "amqtt",
-  "apischema",
-  "approvaltests",
-  "arraylake",
-  "aspy_yaml",
-  "assemblyline",
-  "assemblyline_core",
-  "assemblyline_v4_service",
-  "asyncstdlib_fw",
-  "atomate2",
-  "ax_platform",
   "azdev",
   "bandit_sarif_formatter",
   "basemap",
@@ -594,7 +572,7 @@
   "import_ok": null,
   "buckets": {},
   "checked": 0,
-  "libraries_in_env": 7018,
+  "libraries_in_env": 7040,
   "note": "Import census not run tonight. No library is counted clean or broken on this page."
  },
  "examples_pass": null,
@@ -604,16 +582,16 @@
  "conflicts": [
   {
    "name": "bandit",
-   "detail": "11 findings on 12a7caf with the repo's .bandit.yaml, identical to last night's 11 on the same SHA; the same-config baseline at 3f62ef4 is 10, so nothing new landed today"
+   "detail": "11 findings on 12a7caf with the repo's .bandit.yaml, identical to the previous night's 11 on the same SHA; same-config baseline at 3f62ef4 is 10, so nothing new landed"
   },
   {
    "name": "delta install",
-   "detail": "27 attempted, 0 installed: 15 no matching distribution on PyPI, 12 wheel build failures, 0 timeouts. The shard was still running when this page was written"
+   "detail": "49 attempts recorded at 2026-12-13 23:13:06: 22 completed installs, 27 failures (15 no matching distribution on PyPI, 12 wheel build failures, 0 timeouts, 0 other). The shard was still running."
   }
  ],
- "verified_at": "2026-12-13T23:09:31+0200",
+ "verified_at": "2026-12-13T23:13:13+0200",
  "apl_sha": "12a7caf",
  "coverage": "partial",
- "note": "Checks that ran tonight at 12a7caf: bandit 11 findings (identical to the same-SHA baseline, 10 at 3f62ef4), stale dist-info census (8,464 names, 338 with more than one version), durability proof that a detached install keeps running across calls. Not run: example sweep, import census, stdlib shadowing detector, pip check (it timed out at 70s under install load; last night's count was 743 on the same env), suite (HEAD unchanged since last night's 86/86).",
- "coverage_note": "Delta run from the Dec 10 env (7,017 libraries) carried forward into a Dec 13 env. 577 catalog entries were missing at the start; 27 were attempted and none installed, so 576 are still missing and listed here. The shard is still running detached with a two hour budget, at roughly 3 libraries a minute, and every row so far is a missing-dependency install failure rather than a timeout."
+ "note": "Measured tonight at 12a7caf: delta install 49 attempts (22 completed, 27 failed), bandit 11 findings (same as the same-SHA baseline, 10 at 3f62ef4), stale dist-info census (8,464 names, 338 with more than one version). Not measured tonight: example sweep, import census, stdlib shadowing detector, pip check (timed out at 70s under install load), suite (inherited 86/86 from the previous night on this SHA, not re-run).",
+ "coverage_note": "Delta window from the Dec 10 env (7,017 libraries) copied into a Dec 13 env. 577 entries were missing at the start; 49 attempts were recorded by 2026-12-13 23:13:06, 22 of them completed installs and 27 failed, leaving 554 catalog entries missing and listed here. Counts are as of that time; the shard was still running with a two hour budget and its record is reports/install-2026-12-13-shard0.jsonl."
 }
