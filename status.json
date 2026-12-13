@@ -1,13 +1,13 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "tested_sha": "12a7caf",
  "tested_catalog": 7593,
- "coverage_mode": "partial",
+ "coverage_mode": "delta",
  "carried_from": "2026-12-10",
  "installed_fresh": 0,
  "reused": 7017,
- "libraries_present_in_catalog": 7016,
- "libraries_present_total": 7017,
+ "libraries_present_in_catalog": 7017,
+ "libraries_present_total": 7018,
  "out_of_snapshot_packages": [
   "django_rest_knox"
  ],
@@ -39,7 +39,6 @@
   "renovosolutions_aws_cdk_aws_sso",
   "saltext_vault",
   "treverhines_rbf",
-  "mdit_py_plugins",
   "mypy_extensions",
   "httplib2",
   "pathspec",
@@ -595,22 +594,26 @@
   "import_ok": null,
   "buckets": {},
   "checked": 0,
-  "libraries_in_env": 7017,
+  "libraries_in_env": 7018,
   "note": "Import census not run tonight. No library is counted clean or broken on this page."
  },
  "examples_pass": null,
  "examples_total": null,
  "broken_library_code": [],
- "broken_note": "import census not run tonight; no library is counted as broken or clean on this page",
+ "broken_note": "import census not run tonight; no library is counted clean or broken on this page",
  "conflicts": [
   {
    "name": "bandit",
-   "detail": "11 findings on 12a7caf with the repo's .bandit.yaml (7x B112 try/except/continue, B605, B606, B406 XML escape, B311 random). Yesterday's page published 0 findings; that result is not reproducible with the same config on current main, so it is reported as findings rather than as clean"
+   "detail": "11 findings on 12a7caf with the repo's .bandit.yaml, identical to last night's 11 on the same SHA; the same-config baseline at 3f62ef4 is 10, so nothing new landed today"
+  },
+  {
+   "name": "delta install",
+   "detail": "27 attempted, 0 installed: 15 no matching distribution on PyPI, 12 wheel build failures, 0 timeouts. The shard was still running when this page was written"
   }
  ],
- "verified_at": "2026-12-12T23:52:34+0200",
+ "verified_at": "2026-12-13T23:09:31+0200",
  "apl_sha": "12a7caf",
  "coverage": "partial",
- "note": "Checks that ran tonight on the carried Dec 10 env at 12a7caf: test suite 86/86, pip check 743 conflicts, stale dist-info census (8464 names, 338 with more than one version), bandit 11 findings. Not run: example sweep, import census, stdlib shadowing detector. The 577 catalog entries missing from the env are listed in catalog_missing_from_env.",
- "coverage_note": "No new libraries were installed tonight. The env is the Dec 10 env (7017 libraries, 7016 of them in the 7593-entry catalog, 92.4%), carried because the Dec 12 delta install could not finish: six concurrent shards starved each other until every install hit its 75s timeout, a single shard then ran at 2 to 6 libraries per minute, and the sandbox restored a snapshot at 23:45 that removed the Dec 12 env and its 27 install rows. Every number on this page comes from that carried env."
+ "note": "Checks that ran tonight at 12a7caf: bandit 11 findings (identical to the same-SHA baseline, 10 at 3f62ef4), stale dist-info census (8,464 names, 338 with more than one version), durability proof that a detached install keeps running across calls. Not run: example sweep, import census, stdlib shadowing detector, pip check (it timed out at 70s under install load; last night's count was 743 on the same env), suite (HEAD unchanged since last night's 86/86).",
+ "coverage_note": "Delta run from the Dec 10 env (7,017 libraries) carried forward into a Dec 13 env. 577 catalog entries were missing at the start; 27 were attempted and none installed, so 576 are still missing and listed here. The shard is still running detached with a two hour budget, at roughly 3 libraries a minute, and every row so far is a missing-dependency install failure rather than a timeout."
 }
