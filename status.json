@@ -1,13 +1,13 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "tested_sha": "12a7caf",
  "tested_catalog": 7593,
  "coverage_mode": "delta",
  "carried_from": "2026-12-10",
- "installed_fresh": 22,
+ "installed_fresh": 0,
  "reused": 7017,
- "libraries_present_in_catalog": 7039,
- "libraries_present_total": 7040,
+ "libraries_present_in_catalog": 7016,
+ "libraries_present_total": 7017,
  "out_of_snapshot_packages": [
   "django_rest_knox"
  ],
@@ -39,6 +39,29 @@
   "renovosolutions_aws_cdk_aws_sso",
   "saltext_vault",
   "treverhines_rbf",
+  "mdit_py_plugins",
+  "mypy_extensions",
+  "httplib2",
+  "pathspec",
+  "adf_lib",
+  "aegra_cli",
+  "aiocron",
+  "airflow_common",
+  "airflow_ha",
+  "airflow_pydantic",
+  "amazon_dax_client",
+  "amplifier_core",
+  "amqtt",
+  "apischema",
+  "approvaltests",
+  "arraylake",
+  "aspy_yaml",
+  "assemblyline",
+  "assemblyline_core",
+  "assemblyline_v4_service",
+  "asyncstdlib_fw",
+  "atomate2",
+  "ax_platform",
   "azdev",
   "bandit_sarif_formatter",
   "basemap",
@@ -572,26 +595,26 @@
   "import_ok": null,
   "buckets": {},
   "checked": 0,
-  "libraries_in_env": 7040,
-  "note": "Import census not run tonight. No library is counted clean or broken on this page."
+  "libraries_in_env": 7017,
+  "note": "Import census not run tonight: the example sweep held the box. No library is counted clean or broken on this page."
  },
- "examples_pass": null,
- "examples_total": null,
+ "examples_pass": 2008,
+ "examples_total": 2008,
  "broken_library_code": [],
- "broken_note": "import census not run tonight; no library is counted clean or broken on this page",
+ "broken_note": "import census not run tonight: the sweep held the box for the whole window",
  "conflicts": [
   {
-   "name": "bandit",
-   "detail": "11 findings on 12a7caf with the repo's .bandit.yaml, identical to the previous night's 11 on the same SHA; same-config baseline at 3f62ef4 is 10, so nothing new landed"
+   "name": "manifest",
+   "detail": "pinned manifest written before the sweep at 23:01 Cairo: 7017 libraries, 7189 requirements, 480 unresolved, 77 seconds"
   },
   {
-   "name": "delta install",
-   "detail": "49 attempts recorded at 2026-12-13 23:13:06: 22 completed installs, 27 failures (15 no matching distribution on PyPI, 12 wheel build failures, 0 timeouts, 0 other). The shard was still running."
+   "name": "wheelhouse",
+   "detail": "not resumed tonight: the Dec 14 restore removed the 9.0 GB wheelhouse and its progress file, and the sweep kept the box. It restarts from zero next window"
   }
  ],
- "verified_at": "2026-12-13T23:13:13+0200",
+ "verified_at": "2026-12-14T23:27:53+0200",
  "apl_sha": "12a7caf",
  "coverage": "partial",
- "note": "Measured tonight at 12a7caf: delta install 49 attempts (22 completed, 27 failed), bandit 11 findings (same as the same-SHA baseline, 10 at 3f62ef4), stale dist-info census (8,464 names, 338 with more than one version). Not measured tonight: example sweep, import census, stdlib shadowing detector, pip check (timed out at 70s under install load), suite (inherited 86/86 from the previous night on this SHA, not re-run).",
- "coverage_note": "Delta window from the Dec 10 env (7,017 libraries) copied into a Dec 13 env. 577 entries were missing at the start; 49 attempts were recorded by 2026-12-13 23:13:06, 22 of them completed installs and 27 failed, leaving 554 catalog entries missing and listed here. Counts are as of that time; the shard was still running with a two hour budget and its record is reports/install-2026-12-13-shard0.jsonl."
+ "note": "Manifest written before the sweep: yes, at 23:01 Cairo in 77 seconds. Wheelhouse written before the sweep: no, and not resumed tonight, because the Dec 14 restore deleted the 9.0 GB wheelhouse and its progress file and the sweep was the priority. Example sweep 2,008/2,008 with 229 warm-rerun rescues. Not measured tonight: import census, shadowing detector, pip check, suite (inherited 86/86), bandit (last 11 at this SHA), dist-info census.",
+ "coverage_note": "No libraries were installed tonight. The sandbox restored a snapshot on Dec 14 and removed nightly-2026-12-13, every Dec 13/Dec 14 report, the wheelhouse and the helper scripts, so the window rebuilt the manifest tooling, wrote the pinned manifest (7017 libraries) and ran the full example sweep on the Dec 10 env: 2008 of 2008 examples pass, 1779 at the 1s budget and 229 fixed by the 10s warm rerun, none failing there. 577 catalog entries remain missing from the env and are listed here."
 }
