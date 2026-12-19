@@ -2,21 +2,33 @@
   "night": "2026-12-18",
   "pinned_sha": "56b531e",
   "manifest": null,
-  "rows": "reports/sweep-2026-12-18.jsonl",
-  "rows_written": 1433,
-  "ok": 1431,
-  "timeout": 2,
-  "other_errors": 0,
-  "first_unfinished_index": 1449,
   "examples_total": 2008,
+  "examples_with_a_row": 2008,
+  "ok_first_pass": 2005,
+  "timeouts_first_pass": 3,
+  "rescued_on_rerun": 3,
+  "covered_ok": 2008,
+  "budget": "10s for the sweep, 60s warm-up rows, 120s rerun",
+  "rows_files": [
+    "reports/sweep-2026-12-18.jsonl",
+    "reports/warmup-2026-12-18.jsonl",
+    "reports/gaps-2026-12-18.jsonl",
+    "reports/rerun-2026-12-18.jsonl"
+  ],
+  "timeout_rows": [
+    "167-rational.apl",
+    "627-lz77.apl",
+    "1450-simplify-unix-path.apl"
+  ],
   "windows": [
-    "02:15 window: 610 rows (cold start, 16 warm-up rows at 60s separately)",
-    "03:20 window: continued after a sandbox rollback that wiped local files; rows restored from branch sweep-2026-12-18"
+    "02:15 window: 610 rows",
+    "03:20 window: +823 rows, survived a sandbox rollback by restoring from the branch",
+    "04:00 window: finished the set, reran the 3 timeouts at 120s"
   ],
   "stages": {
-    "example_sweep": "partial 1433 of 2008",
+    "example_sweep": "complete 2008 of 2008 at 56b531e",
     "manifest": "not run",
-    "census": "not run",
+    "import_census": "not run",
     "shadowing": "not run",
     "pip_check": "not run",
     "dist_info_census": "not run",
@@ -25,5 +37,5 @@
     "delta_installs": "not run",
     "fresh_install": "not run"
   },
-  "note": "night pinned at 56b531e, main never fetched this night"
+  "note": "Same SHA as the 2026-12-16 gate; main was never fetched this night, so this sweep adds no new SHA coverage."
 }
