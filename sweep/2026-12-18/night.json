@@ -3,20 +3,27 @@
   "pinned_sha": "56b531e",
   "manifest": null,
   "rows": "reports/sweep-2026-12-18.jsonl",
-  "rows_written": 610,
-  "ok": 609,
-  "timeout": 1,
-  "first_unfinished_index": 626,
+  "rows_written": 1433,
+  "ok": 1431,
+  "timeout": 2,
+  "other_errors": 0,
+  "first_unfinished_index": 1449,
   "examples_total": 2008,
+  "windows": [
+    "02:15 window: 610 rows (cold start, 16 warm-up rows at 60s separately)",
+    "03:20 window: continued after a sandbox rollback that wiped local files; rows restored from branch sweep-2026-12-18"
+  ],
   "stages": {
-    "example_sweep": "partial 610 of 2008",
+    "example_sweep": "partial 1433 of 2008",
     "manifest": "not run",
     "census": "not run",
+    "shadowing": "not run",
     "pip_check": "not run",
+    "dist_info_census": "not run",
     "suite": "not run",
     "bandit": "not run",
     "delta_installs": "not run",
     "fresh_install": "not run"
   },
-  "note": "02:15 window on 2026-12-19; 23:00 attempt on 2026-12-18 found the box dead. Cold box: first 16 rows at 60s budget, 10 timed out before the cache warmed."
+  "note": "night pinned at 56b531e, main never fetched this night"
 }
