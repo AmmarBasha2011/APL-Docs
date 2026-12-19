@@ -1,0 +1,22 @@
+{
+  "night": "2026-12-18",
+  "pinned_sha": "56b531e",
+  "manifest": null,
+  "rows": "reports/sweep-2026-12-18.jsonl",
+  "rows_written": 610,
+  "ok": 609,
+  "timeout": 1,
+  "first_unfinished_index": 626,
+  "examples_total": 2008,
+  "stages": {
+    "example_sweep": "partial 610 of 2008",
+    "manifest": "not run",
+    "census": "not run",
+    "pip_check": "not run",
+    "suite": "not run",
+    "bandit": "not run",
+    "delta_installs": "not run",
+    "fresh_install": "not run"
+  },
+  "note": "02:15 window on 2026-12-19; 23:00 attempt on 2026-12-18 found the box dead. Cold box: first 16 rows at 60s budget, 10 timed out before the cache warmed."
+}
