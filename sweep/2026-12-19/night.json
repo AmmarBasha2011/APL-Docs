@@ -1,0 +1,29 @@
+{
+  "night": "2026-12-19",
+  "pinned_sha": "4f6474e",
+  "pinned_sha_subject": "data: add 9 published libraries (8,002 -> 8,011) (#751)",
+  "manifest": null,
+  "examples_total": 2008,
+  "rows_attempted": 21,
+  "sweep_rows": 20,
+  "sweep_ok": 0,
+  "warmup_rows": 1,
+  "first_unfinished_index": 23,
+  "state": "box alive but thrashing on cold storage: every sweep row hit the 10s budget and the single warm-up row that completed took 60.2s and still failed",
+  "windows": [
+    "02:15 window 2026-12-20: box came up 02:38, cold; 20 sweep rows at 10s all timeouts, warm-up unable to finish"
+  ],
+  "stages": {
+    "example_sweep": "20 rows attempted, 0 ok (cold-start timeouts)",
+    "manifest": "not run",
+    "import_census": "not run",
+    "shadowing": "not run",
+    "pip_check": "not run",
+    "dist_info_census": "not run",
+    "suite": "not run",
+    "bandit": "not run",
+    "delta_installs": "not run",
+    "fresh_install": "not run"
+  },
+  "note": "night pinned at 4f6474e, catalog 8,011 per the commit subject; the SHA was fetched this window, unlike night 2026-12-18"
+}
