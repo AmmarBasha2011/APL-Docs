@@ -1,3 +1,2 @@
-{"file": "1001-combination-sum-two.apl", "ok": true, "seconds": 47.399, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: لا حل ‬\n"}
-{"file": "1002-combinations-k.apl", "ok": true, "seconds": 1.417, "output": "‫ ناجح: أربعة واثنان ‬\n‫ ناجح: واحد ‬\n‫ ناجح: ستة وثلاثة ‬\n‫ ناجح: صفر ‬\n"}
-{"file": "1003-gray-subsets-order.apl", "ok": true, "seconds": 1.907, "output": "‫ ناجح: ثماني مجموعات ‬\n‫ ناجح: فرق عنصر واحد ‬\n"}
+{"file": "2001-shift-right-by-1-bits.apl", "ok": true, "seconds": 45.827, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "2002-max-sum-of-window-size-2.apl", "ok": true, "seconds": 1.115, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
