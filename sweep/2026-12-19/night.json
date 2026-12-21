@@ -4,20 +4,17 @@
   "pinned_sha_subject": "data: add 9 published libraries (8,002 -> 8,011) (#751)",
   "manifest": null,
   "examples_total": 2008,
-  "sweep_rows": 1565,
-  "sweep_ok": 1529,
-  "sweep_timeouts": 36,
-  "first_unfinished_index": 1568,
-  "state": "1529 of 1565 swept rows pass; 36 timeouts are cold-start rows from before the box warmed, queued for a 120s rerun",
-  "windows": [
-    "02:15 2026-12-20: 480 ok of 500 after warm-up",
-    "03:25 2026-12-21: box dead",
-    "02:15 2026-12-21: box dead",
-    "03:25 2026-12-21: +117 rows after a rollback restore",
-    "04:05 2026-12-21: +882 rows after a rollback restore, box warm and fast"
-  ],
+  "examples_with_a_row": 2005,
+  "sweep_rows": 2005,
+  "sweep_ok": 1968,
+  "sweep_timeouts": 37,
+  "rerun_rows": 37,
+  "rerun_rescued": 37,
+  "still_failing": 0,
+  "covered_ok": 2005,
+  "budget": "10s sweep, 90s warm-up rows, 120s rerun",
   "stages": {
-    "example_sweep": "partial 1565 of 2008 rows (1529 ok)",
+    "example_sweep": "complete 2005 of 2008 at 4f6474e (1968+37 pass)",
     "manifest": "not run",
     "import_census": "not run",
     "shadowing": "not run",
@@ -28,5 +25,5 @@
     "delta_installs": "not run",
     "fresh_install": "not run"
   },
-  "note": "night pinned at 4f6474e, catalog 8,011 per the commit subject"
+  "note": "catalog 8,011 per the commit subject; census and the other stages were not run, so the page is coverage partial"
 }
