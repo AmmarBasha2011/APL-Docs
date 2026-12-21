@@ -4,17 +4,19 @@
   "pinned_sha_subject": "data: add 9 published libraries (8,002 -> 8,011) (#751)",
   "manifest": null,
   "examples_total": 2008,
-  "sweep_rows": 500,
-  "sweep_ok": 480,
-  "sweep_timeouts": 20,
-  "warmup_rows": 4,
-  "first_unfinished_index": 503,
-  "state": "480 of 500 swept rows pass; the 20 timeouts are the cold-start rows from 02:40 to 02:47 that hit the 10s budget before the box warmed",
+  "sweep_rows": 617,
+  "sweep_ok": 582,
+  "sweep_timeouts": 35,
+  "first_unfinished_index": 620,
+  "state": "582 of 617 swept rows pass; 35 timeouts are cold-start rows recorded before the box warmed, queued for a 120s rerun",
   "windows": [
-    "02:15 window 2026-12-20: box up 02:38, cold and thrashing; 20 rows all timed out; after a 90s warm-up the box ran at about 0.9 s/example and swept 480 rows"
+    "02:15 window 2026-12-20: 480 ok of 500 rows after a 90s warm-up",
+    "03:25 window 2026-12-21: box dead, nothing",
+    "02:15 window 2026-12-21: box dead, nothing",
+    "03:25 follow-on 2026-12-21: box came up 03:44 after a rollback; rows restored from branch, warmed, swept to 617"
   ],
   "stages": {
-    "example_sweep": "partial 500 of 2008 rows (480 ok)",
+    "example_sweep": "partial 617 of 2008 rows (582 ok)",
     "manifest": "not run",
     "import_census": "not run",
     "shadowing": "not run",
