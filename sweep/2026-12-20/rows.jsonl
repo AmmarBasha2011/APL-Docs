@@ -1106,3 +1106,24 @@
 {"file": "1106-long-pressed-name.apl", "ok": true, "seconds": 1.301, "output": "‫ ناجح: ضغط ‬\n‫ ناجح: ناقص ‬\n‫ ناجح: حرف ‬\n"}
 {"file": "1107-di-string-match.apl", "ok": true, "seconds": 1.243, "output": "‫ ناجح: أربعة ‬\n‫ ناجح: صاعد ‬\n‫ ناجح: هابط ثم صاعد ‬\n"}
 {"file": "1108-shortest-completing-word.apl", "ok": true, "seconds": 1.775, "output": "‫ ناجح: steps ‬\n‫ ناجح: pest ‬\n‫ ناجح: ca ‬\n"}
+{"file": "1109-camelcase-matching.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.182, "output": ""}
+{"file": "1110-number-of-segments.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.407, "output": ""}
+{"file": "1111-count-binary-substrings.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.124, "output": ""}
+{"file": "1112-repeated-dna-sequences.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.06, "output": ""}
+{"file": "1113-base-seven.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.167, "output": ""}
+{"file": "1114-add-large-strings.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.177, "output": ""}
+{"file": "1115-repeated-string-match.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.016, "output": ""}
+{"file": "1116-next-closest-time.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 11.077, "output": ""}
+{"file": "1117-sentence-similarity-pairs.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.056, "output": ""}
+{"file": "1118-sort-vowels-in-string.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.016, "output": ""}
+{"file": "1119-max-nesting-depth.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.981, "output": ""}
+{"file": "1120-remove-outer-parentheses.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.475, "output": ""}
+{"file": "1121-heron-area.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.022, "output": ""}
+{"file": "1122-rectangle-overlap.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.113, "output": ""}
+{"file": "1123-polygon-centroid.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.071, "output": ""}
+{"file": "1124-angle-type-vectors.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.046, "output": ""}
+{"file": "1125-rotate-point-quarter.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.146, "output": ""}
+{"file": "1126-reflect-point.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.285, "output": ""}
+{"file": "1127-collinear-three-points.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.118, "output": ""}
+{"file": "1128-max-points-on-line.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.204, "output": ""}
+{"file": "1129-valid-square-points.apl", "ok": false, "error": "Timeout: timeout 10 second", "seconds": 10.19, "output": ""}
