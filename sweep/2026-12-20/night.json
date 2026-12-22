@@ -5,15 +5,15 @@
   "manifest": null,
   "store_libraries": 7017,
   "stages": {
-    "pip_check": "clean: \"No broken requirements found\" over the interpreter env (269 dist-info), run with PYTHONPATH cleared; the 7017-library store is NOT covered because those are library folders, not installed distributions",
-    "import_census": "7017 of 7017 libraries import ok, 0 failed (file-based import of each entry module, 15s per-library alarm; import_ok is an upper bound only)",
-    "suite": "started, did not finish within 95s, no result",
-    "bandit": "blocked: no module named bandit in the env, no number produced",
+    "import_census": "COMPLETE 7017 of 7017 libraries import ok, 0 failed (file-based import of each entry module, 15s alarm; import_ok is an upper bound)",
+    "pip_check": "clean, \"No broken requirements found\", over the interpreter env 269 distributions only; the 7,017-library store is not covered because those are library folders, not installed distributions. Required PYTHONPATH to be cleared (harness sets /pkg/:/root/ and pip crashes on /root)",
+    "bandit": "12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline",
+    "suite": "started, did not finish inside 95s, no result",
     "shadowing": "not run",
     "dist_info_census": "not run",
     "delta_installs": "not run",
     "fresh_install": "not run",
-    "example_sweep": "not run tonight (never-run stages took priority)"
+    "example_sweep": "partial 475 of 2008 rows at a5db6a7, 475 ok"
   },
-  "note": "night pinned at a5db6a7, fetched this window"
+  "note": "night pinned at a5db6a7; census and bandit ran for the first time in any night"
 }
