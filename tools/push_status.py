@@ -33,6 +33,13 @@ Rules it enforces:
     python tools/push_status.py --night 2026-12-19 --diff-live
     python tools/push_status.py --night 2026-12-20 --publish
 
+--publish commits status.json on the status branch, pushes it, then dispatches
+the docs-site workflow (workflow_dispatch) so the page is rebuilt in the same
+run rather than waiting for the next push to main or the 03:17 UTC build. The
+push needs repository write rights and the dispatch needs GITHUB_TOKEN or
+GH_TOKEN with actions:write; without them the script says exactly which half
+did not happen.
+
 Old records are accepted too: the 2026-12-18 record names its totals
 ok_first_pass / timeouts_first_pass / rescued_on_rerun where 12-19 onward say
 sweep_ok / sweep_timeouts / rerun_rescued.
@@ -304,6 +311,20 @@ def infer_total(record, override=None):
 
 # --------------------------------------------------------------- status build
 
+def normalize_stage_text(name, text):
+    """Fix one wording trap in the record's own stage lines.
+
+    The 2026-12-20 record says "7017 of 7017 libraries import ok" for the import
+    census. What it measured is stored entry modules imported by file path, not
+    7,017 libraries that work, so the published line says that. The record's
+    original wording is kept verbatim under source.stages_verbatim.
+    """
+    if name == "import_census" and isinstance(text, str):
+        return re.sub(r"(\d[\d,]*) of (\d[\d,]*) libraries import ok",
+                      r"\1 of \2 stored entry modules imported by file path", text)
+    return text
+
+
 def stage_list(record):
     stages = record.get("stages") or {}
     not_run = [k for k, v in stages.items()
@@ -318,7 +339,9 @@ def build_status(repo, night, cache=None, total_override=None):
     comp = data["computed"]
     census = data["census"]
     sha = record.get("pinned_sha")
-    stages, not_run = stage_list(record)
+    raw_stages, _ = stage_list(record)
+    stages = {k: normalize_stage_text(k, v) for k, v in raw_stages.items()}
+    not_run = [k for k, v in raw_stages.items() if str(v).strip().lower().startswith("not run")]
     older = older_complete(repo, night, cache)
 
     total, total_source = infer_total(record, total_override)
@@ -456,6 +479,7 @@ def build_status(repo, night, cache=None, total_override=None):
             "commit": data["commit"].get("commit"),
             "commit_subject": data["commit"].get("subject"),
             "record_note": record.get("note"),
+            "stages_verbatim": raw_stages,
         },
     }
     if census:
@@ -556,6 +580,42 @@ def short(v, n=160):
     return s if len(s) <= n else s[:n - 1] + "\u2026"
 
 
+# ------------------------------------------------------------------- dispatch
+
+def repo_slug(repo):
+    url = git(repo, "remote", "get-url", "origin", check=False).stdout.strip()
+    m = re.search(r"github\.com[:/]+([^/]+)/([^/]+?)(?:\.git)?$", url)
+    return (m.group(1), m.group(2)) if m else (None, None)
+
+
+def dispatch(repo, workflow, ref, token=None):
+    """Ask GitHub to rebuild the site now, instead of waiting for the 03:17 build.
+
+    A status.json commit alone does not refresh the page: the docs-site workflow
+    runs on a push to main or on its schedule. This dispatches it with
+    workflow_dispatch, which needs a token with actions:write.
+    """
+    token = token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    owner, name = repo_slug(repo)
+    if not token:
+        return False, ("status.json is published, but the site was not rebuilt: no GITHUB_TOKEN or "
+                       "GH_TOKEN here to dispatch the workflow. The page refreshes on the next push "
+                       "to main or the 03:17 UTC build, or run it now with `gh workflow run %s`."
+                       % workflow)
+    if not owner:
+        return False, "could not read owner/repo from the origin URL"
+    req = urllib.request.Request(
+        "https://api.github.com/repos/%s/%s/actions/workflows/%s/dispatches" % (owner, name, workflow),
+        data=json.dumps({"ref": ref}).encode("utf-8"), method="POST",
+        headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
+                 "User-Agent": "apl-push-status"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return True, "dispatched %s on %s (HTTP %s)" % (workflow, ref, r.status)
+    except Exception as exc:
+        return False, "dispatch of %s failed: %s" % (workflow, exc)
+
+
 # -------------------------------------------------------------------- publish
 
 def publish(repo, doc, branch, push=True):
@@ -598,6 +658,9 @@ def main(argv=None):
     ap.add_argument("--publish", action="store_true", help="commit status.json on the status branch and push")
     ap.add_argument("--branch", default="status", help="publish branch (default: status)")
     ap.add_argument("--no-push", action="store_true", help="with --publish, commit locally only")
+    ap.add_argument("--workflow", default="pages.yml", help="workflow to dispatch after publishing")
+    ap.add_argument("--dispatch-ref", default="main", help="ref to dispatch the workflow on (default: main)")
+    ap.add_argument("--no-dispatch", action="store_true", help="with --publish, do not dispatch the site build")
     args = ap.parse_args(argv)
 
     repo = os.path.abspath(args.repo)
@@ -644,6 +707,9 @@ def main(argv=None):
     if args.publish:
         sha = publish(repo, doc, args.branch, push=not args.no_push)
         print("committed %s on %s%s" % (sha, args.branch, "" if not args.no_push else " (not pushed)"))
+        if not args.no_push and not args.no_dispatch:
+            ok, message = dispatch(repo, args.workflow, args.dispatch_ref)
+            print(("dispatched: " if ok else "NOT dispatched: ") + message)
     return 0
 
 
