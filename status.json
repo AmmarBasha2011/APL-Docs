@@ -35,7 +35,7 @@
  "coverage_note": "Example sweep at a5db6a7 is PARTIAL: 1129 of 2008 rows ran, 1108 of those pass, 21 timeouts are queued for a 120s rerun that has not run. The other 879 examples were not swept this night, so nothing is claimed about them here. Import census at a5db6a7: 7,017 of 7,017 stored entry modules imported by file path (not a functional test). Scope: the stored library entry modules only, imported by file path, with a 15s alarm each; it is not the whole catalogue and it is not normal use of a library, and import_ok is an upper bound. pip check at a5db6a7: clean, \"No broken requirements found\", over the interpreter env 269 distributions only. Scope: the interpreter's installed distributions only; the library store is folders, not distributions, so this check cannot see it. bandit: 12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline. suite: started, did not finish inside 95s, no result. Not run this night: shadowing, dist_info_census, delta_installs, fresh_install. Night 2026-12-19 at 4f6474e is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto a5db6a7.",
  "swept_not_done": true,
  "stages": {
-  "import_census": "COMPLETE 7017 of 7017 libraries import ok, 0 failed (file-based import of each entry module, 15s alarm; import_ok is an upper bound)",
+  "import_census": "COMPLETE 7017 of 7017 stored entry modules imported by file path, 0 failed (file-based import of each entry module, 15s alarm; import_ok is an upper bound)",
   "pip_check": "clean, \"No broken requirements found\", over the interpreter env 269 distributions only; the 7,017-library store is not covered because those are library folders, not installed distributions. Required PYTHONPATH to be cleared (harness sets /pkg/:/root/ and pip crashes on /root)",
   "bandit": "12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline",
   "suite": "started, did not finish inside 95s, no result",
@@ -159,6 +159,17 @@
   "record": "sweep/2026-12-20/night.json",
   "commit": "947550f1e2223c19634850ff1902fd79ed9f3c03",
   "commit_subject": "2026-12-20 night.json",
-  "record_note": "night pinned at a5db6a7; census and bandit ran for the first time in any night"
+  "record_note": "night pinned at a5db6a7; census and bandit ran for the first time in any night",
+  "stages_verbatim": {
+   "import_census": "COMPLETE 7017 of 7017 libraries import ok, 0 failed (file-based import of each entry module, 15s alarm; import_ok is an upper bound)",
+   "pip_check": "clean, \"No broken requirements found\", over the interpreter env 269 distributions only; the 7,017-library store is not covered because those are library folders, not installed distributions. Required PYTHONPATH to be cleared (harness sets /pkg/:/root/ and pip crashes on /root)",
+   "bandit": "12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline",
+   "suite": "started, did not finish inside 95s, no result",
+   "shadowing": "not run",
+   "dist_info_census": "not run",
+   "delta_installs": "not run",
+   "fresh_install": "not run",
+   "example_sweep": "partial 1129 of 2008 rows at a5db6a7, 1108 ok, 21 timeouts queued for a 120s rerun"
+  }
  }
 }
