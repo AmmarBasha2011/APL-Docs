@@ -13,9 +13,11 @@
     "dist_info_census": "not run",
     "delta_installs": "not run",
     "fresh_install": "not run",
-    "example_sweep": "partial 1108 of 2008 rows at a5db6a7, 1108 ok"
+    "example_sweep": "partial 1129 of 2008 rows at a5db6a7, 1108 ok, 21 timeouts queued for a 120s rerun"
   },
   "note": "night pinned at a5db6a7; census and bandit ran for the first time in any night",
-  "sweep_rows": 1108,
-  "sweep_ok": 1108
+  "sweep_rows": 1129,
+  "sweep_ok": 1108,
+  "sweep_timeouts": 21,
+  "windows_note": "04:00 window: box came up rolled back at 04:15, thrashed on cold storage (a 90s-budget warm-up example still timed out at 90.4s), only about 20 rows added"
 }
