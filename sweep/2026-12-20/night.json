@@ -13,7 +13,9 @@
     "dist_info_census": "not run",
     "delta_installs": "not run",
     "fresh_install": "not run",
-    "example_sweep": "partial 475 of 2008 rows at a5db6a7, 475 ok"
+    "example_sweep": "partial 1108 of 2008 rows at a5db6a7, 1108 ok"
   },
-  "note": "night pinned at a5db6a7; census and bandit ran for the first time in any night"
+  "note": "night pinned at a5db6a7; census and bandit ran for the first time in any night",
+  "sweep_rows": 1108,
+  "sweep_ok": 1108
 }
