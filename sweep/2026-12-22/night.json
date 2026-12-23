@@ -1,0 +1,19 @@
+{
+ "night": "2026-12-22",
+ "status": "skipped",
+ "reason": "never opened: the 02:15 window of 2026-12-23 was spent relabelling and publishing the 2026-12-21 record and never opened a night of its own",
+ "pinned_sha": null,
+ "examples_total": 2008,
+ "stages": {
+  "example_sweep": "not run",
+  "import_census": "not run",
+  "pip_check": "not run",
+  "bandit": "not run",
+  "suite": "not run",
+  "shadowing": "not run",
+  "dist_info_crawl": "not run",
+  "delta_installs": "not run",
+  "fresh_install": "not run"
+ },
+ "note": "Recorded as skipped so the sequence reads 2026-12-21, 2026-12-22 skipped, 2026-12-23. Not to be absorbed, relabelled or back-filled."
+}
