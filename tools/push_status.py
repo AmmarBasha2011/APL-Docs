@@ -400,7 +400,13 @@ def build_status(repo, night, cache=None, total_override=None):
                 % (fmt(comp["sweep_rows"]), fmt(total), sha, fmt(comp["sweep_ok"]), len(comp["timeouts"]),
                    (total - comp["sweep_rows"]) if total else 0))
 
-    note = "Night %s at %s: %s. %s." % (night, sha, "done" if night_done else "swept, not done",
+    if night_done:
+        label = "done"
+    elif sweep_complete:
+        label = "swept, not done"
+    else:
+        label = "partial sweep"
+    note = "Night %s at %s: %s. %s." % (night, sha, label,
                                         body[0].upper() + body[1:])
     if census:
         note += (" The first import census ran at the same SHA: %s of %s stored entry modules imported by file "
@@ -449,7 +455,7 @@ def build_status(repo, night, cache=None, total_override=None):
         "coverage": "partial",
         "note": note,
         "coverage_note": coverage_note,
-        "swept_not_done": not night_done,
+        "swept_not_done": bool(sweep_complete and not night_done),
         "stages": stages,
         "stages_not_run": not_run,
         "sweep": {
