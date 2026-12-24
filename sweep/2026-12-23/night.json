@@ -1,0 +1,20 @@
+{
+ "night": "2026-12-23",
+ "pinned_sha": "3ad3efd",
+ "pinned_sha_subject": "data: pending merge rows (6) refreshed by the flip",
+ "manifest": null,
+ "store_libraries": 7017,
+ "examples_total": 2008,
+ "stages": {
+  "suite": "106 pass, 2 fail of 108 in 71.8s at 3ad3efd. First completed run ever: it had never produced a number because cases that read stdin blocked forever when run without stdin redirected; with < /dev/null it finishes in 72s. Failures: \"parallel\" and \"multiprocessing \u0628\u064a\u0634\u062a\u063a\u0644 \u0645\u0646 \u063a\u064a\u0631 PicklingError\", both with a multiprocessing forkserver traceback in the child.",
+  "bandit": "11 findings at 3ad3efd with .bandit.yaml (B112 x7, B606, B605, B311, B406), bandit 1.9.4. Below the 12 baseline at a5db6a7, so the ratchet passes.",
+  "import_census": "partial: 2681 of 7017 stored entry modules checked, 2681 ok, 0 failed. The box slowed to about 4 libraries a second, so a full census needs a window of its own at that rate.",
+  "pip_check": "not run tonight; last measurement 2026-12-21 was clean over the interpreter env only (269 distributions), the store is not covered by pip check",
+  "example_sweep": "not started",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "not run",
+  "fresh_install": "not run"
+ },
+ "note": "opened in the 02:15 window of 2026-12-24"
+}
