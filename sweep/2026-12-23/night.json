@@ -16,7 +16,8 @@
   "delta_installs": "not run",
   "fresh_install": "not run",
   "suite_after_fix": "after fixing APL itself, 0 FAIL, harness prints 26/26 passed, 1 SKIP (\"مساعد (no .out)\"), same < /dev/null run at branch fix/multiprocessing-fork-start (290992e).",
-  "suite_redirect": "every suite invocation must redirect stdin: tests/run_tests.py < /dev/null"
+  "suite_redirect": "every suite invocation must redirect stdin: tests/run_tests.py < /dev/null",
+  "perf_gate": "the gate itself was fixed and merged the same night (PR #834, 5d08b0b): arms interleave inside each round (baseline, HEAD, baseline, HEAD), the baseline is the merge-base with the PR base branch instead of the pinned b62bbd7 that had aged 379 commits behind main, and the gate prints the commit it measured against. Threshold untouched at 20%, no skip widened."
  },
  "note": "opened in the 02:15 window of 2026-12-24",
  "suite_diagnosis": "branch 1 of three: APL's runner was wrong, not the test. Python 3.14 defaults the start method to forkserver on Linux; the forkserver child re-imports __main__ through runpy.run_path, and an .apl main is not Python, so it died with \"SyntaxError: invalid syntax\" on the first استورد line, surfacing as the PicklingError-shaped failure. Fix: core/runner/execution.py execute_file now sets multiprocessing.set_start_method('fork') for non-.py entry paths (RuntimeError/ValueError swallowed when a method is already set).",
@@ -26,7 +27,17 @@
    "branch": "fix/multiprocessing-fork-start",
    "commit": "290992e",
    "pr": 832,
-   "subject": "runner: fork the pool for .apl mains"
+   "subject": "runner: fork the pool for .apl mains",
+   "rebased_head": "844f0c7",
+   "merged_as": "ad8a161",
+   "gate": "measured by the fixed perf gate against merge-base 5d08b0b, passed"
+  },
+  {
+   "repo": "AmmarBasha2011/APL",
+   "branch": "fix/perf-gate-honest-baseline",
+   "pr": 834,
+   "subject": "perf gate: interleave the arms and compare against the merge-base",
+   "merged_as": "5d08b0b"
   }
  ]
 }
