@@ -8,7 +8,7 @@
  "interpreter": "CPython 3.14.11 (python-build-standalone 20261215), rebuilt this window: the box lost env/python in a rebuild and only had system python 3.10",
  "stages": {
   "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد, no .out) at 7429454, run with < /dev/null as the runbook now requires. This is the first night on main after the forkserver fix (PR #832) and the suite is green without any per-run workaround.",
-  "bandit": "13 findings at 7429454 with `-r . -c .bandit.yaml -x ./tests,./.git,./editors/vscode,./node_modules` (B112 x8, B311 x2, B606, B605, B406), bandit 1.9.4. The same invocation at 3ad3efd also gives 13 with the same distribution, so nothing changed in the code; the 11 recorded for 3ad3efd last night does not reproduce with this invocation, which means the ratchet is comparing numbers measured different ways. Against the recorded 11 tonight's 13 is above the baseline, but the like-for-like comparison (same invocation, both commits) shows no regression.",
+  "bandit": "13 findings at 7429454, bandit 1.9.4, canonical invocation `-r . -c .bandit.yaml -x ./tests,./.git,./editors/vscode,node_modules -f json`. Same command at 3ad3efd: also 13, same distribution (B112 x8, B311 x2, B606, B605, B406), so nothing changed in the code.",
   "example_sweep": "blocked, not started. night_sweep.py cannot get past startup with the full library set: a trivial program that loads in 0.07s with an empty APL_LIBRARIES and in 3.7s with 3,000 libraries does not finish in 25s with 3,500, and the full 7,017 does not finish in 110s with only 0.2s of user CPU, which is a wait and not work. Bisected to the alphabetical range 3,000-3,500. The set has no FIFOs or sockets at either level, so the likely cause is a network fetch that a library in that range triggers and the box cannot complete.",
   "import_census": "not run",
   "pip_check": "not run",
@@ -17,5 +17,30 @@
   "delta_installs": "not run",
   "fresh_install": "not run"
  },
- "note": "opened in the 02:15 window of 2026-12-25; no sweep rows, so nothing is publishable"
+ "note": "opened in the 02:15 window of 2026-12-25; no sweep rows, so nothing is publishable",
+ "bandit_rebaseline": {
+  "canonical_command": "bandit -r . -c .bandit.yaml -x ./tests,./.git,./editors/vscode,./node_modules -f json",
+  "measured_at": "7429454",
+  "measured_on": "2026-12-25",
+  "bandit_version": "1.9.4",
+  "findings": 13,
+  "distribution": {
+   "B112": 8,
+   "B311": 2,
+   "B606": 1,
+   "B605": 1,
+   "B406": 1
+  },
+  "superseded": {
+   "numbers": [
+    "10 at 3f62ef4",
+    "11 at 12a7caf",
+    "12 at a5db6a7",
+    "11 at 3ad3efd"
+   ],
+   "why": "the 11 recorded for 3ad3efd does not reproduce with the canonical command (that commit measures 13), so those numbers came from a different invocation and are not comparable; one baseline is carried from now on, at 13"
+  },
+  "ratchet": "above 13 fails the night; .bandit.yaml skips are never widened",
+  "recorded_in": "SWEEP-TOOLS.md on branch sweep-tools (78a2be5)"
+ }
 }
