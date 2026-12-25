@@ -26,3 +26,27 @@ result at all, which looks like a hang rather than a failure. Always:
 
 "No output from the suite" is a defect in how it was launched, never a slow
 test. A full run takes about 72 seconds once stdin is closed.
+
+## Bandit ratchet
+
+One canonical measurement, so the number can fail a ratchet. This is the
+invocation the repo's bandit workflow uses, so it is the one that counts:
+
+    env -u PYTHONPATH HOME=/home/sandbox PYTHONNOUSERSITE=1 ../env/python/bin/python3 \
+      -m bandit -r . -c .bandit.yaml -x ./tests,./.git,./editors/vscode,./node_modules \
+      -f json -o reports/bandit-<night>.json
+
+Do not add -ll or -lll: it drops every low-severity finding (B112, B108) and
+silently changes the number without changing the code.
+
+Baseline: **13 findings at 7429454** (measured 2026-12-25, bandit 1.9.4) -
+B112 x8, B311 x2, B606, B605, B406. The same command at 3ad3efd the same night
+also gives 13 with the same distribution.
+
+Superseded: the numbers carried before 2026-12-25 (10 at 3f62ef4, 11 at
+12a7caf, 12 at a5db6a7, 11 at 3ad3efd). The 11 recorded for 3ad3efd does not
+reproduce with the canonical command - that commit measures 13 - so those
+numbers came from a different invocation and cannot be compared with this one.
+Carry one baseline, not two.
+
+Ratchet: above 13 fails the night. Do not widen .bandit.yaml skips; fix code.
