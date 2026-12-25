@@ -1,0 +1,21 @@
+{
+ "night": "2026-12-24",
+ "pinned_sha": "7429454",
+ "pinned_sha_subject": "data: pending merge rows (2) refreshed by the flip",
+ "manifest": null,
+ "store_libraries": 7017,
+ "examples_total": 2009,
+ "interpreter": "CPython 3.14.11 (python-build-standalone 20261215), rebuilt this window: the box lost env/python in a rebuild and only had system python 3.10",
+ "stages": {
+  "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد, no .out) at 7429454, run with < /dev/null as the runbook now requires. This is the first night on main after the forkserver fix (PR #832) and the suite is green without any per-run workaround.",
+  "bandit": "13 findings at 7429454 with `-r . -c .bandit.yaml -x ./tests,./.git,./editors/vscode,./node_modules` (B112 x8, B311 x2, B606, B605, B406), bandit 1.9.4. The same invocation at 3ad3efd also gives 13 with the same distribution, so nothing changed in the code; the 11 recorded for 3ad3efd last night does not reproduce with this invocation, which means the ratchet is comparing numbers measured different ways. Against the recorded 11 tonight's 13 is above the baseline, but the like-for-like comparison (same invocation, both commits) shows no regression.",
+  "example_sweep": "blocked, not started. night_sweep.py cannot get past startup with the full library set: a trivial program that loads in 0.07s with an empty APL_LIBRARIES and in 3.7s with 3,000 libraries does not finish in 25s with 3,500, and the full 7,017 does not finish in 110s with only 0.2s of user CPU, which is a wait and not work. Bisected to the alphabetical range 3,000-3,500. The set has no FIFOs or sockets at either level, so the likely cause is a network fetch that a library in that range triggers and the box cannot complete.",
+  "import_census": "not run",
+  "pip_check": "not run",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "not run",
+  "fresh_install": "not run"
+ },
+ "note": "opened in the 02:15 window of 2026-12-25; no sweep rows, so nothing is publishable"
+}
