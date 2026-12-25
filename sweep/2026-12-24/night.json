@@ -9,7 +9,7 @@
  "stages": {
   "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد, no .out) at 7429454, run with < /dev/null as the runbook now requires. This is the first night on main after the forkserver fix (PR #832) and the suite is green without any per-run workaround.",
   "bandit": "13 findings at 7429454, bandit 1.9.4, canonical invocation `-r . -c .bandit.yaml -x ./tests,./.git,./editors/vscode,node_modules -f json`. Same command at 3ad3efd: also 13, same distribution (B112 x8, B311 x2, B606, B605, B406), so nothing changed in the code.",
-  "example_sweep": "blocked, not started. night_sweep.py cannot get past startup with the full library set: a trivial program that loads in 0.07s with an empty APL_LIBRARIES and in 3.7s with 3,000 libraries does not finish in 25s with 3,500, and the full 7,017 does not finish in 110s with only 0.2s of user CPU, which is a wait and not work. Bisected to the alphabetical range 3,000-3,500. The set has no FIFOs or sockets at either level, so the likely cause is a network fetch that a library in that range triggers and the box cannot complete.",
+  "example_sweep": "blocked, zero rows. The cause is the box's filesystem, not one library and not a network fetch. core/libraries/registry.py installed_modules() stats every catalog entry and then reads each package's apl-library.json; this store has 7,017 of them, and on this box reading them is the whole cost. Measured: 0.07s with an empty library set, 0.5s with 200 libraries, 3.7s at 3,000 (first measurement) and 15s for the same 3,000 minutes later, so the filesystem's speed varies more than 4x inside one window; reading all 7,017 apl-library.json files with cat did not finish in 60 seconds, and the full load did not finish in 110 seconds with 0.2s of user CPU. Individual libraries load in about 150ms, so no single package is pathological. night_sweep.py pays this scan once per process and a bash call is capped near 120 seconds, so the sweep cannot start tonight.",
   "import_census": "not run",
   "pip_check": "not run",
   "shadowing": "not run",
@@ -42,5 +42,18 @@
   },
   "ratchet": "above 13 fails the night; .bandit.yaml skips are never widened",
   "recorded_in": "SWEEP-TOOLS.md on branch sweep-tools (78a2be5)"
+ },
+ "sweep_blocker": {
+  "kind": "filesystem scan cost, not a library",
+  "evidence": [
+   "empty set 0.07s",
+   "200 libs 0.5s",
+   "3,000 libs 3.7s then 15s later in the same window",
+   "7,017 apl-library.json reads did not finish in 60s",
+   "full load did not finish in 110s with 0.2s user CPU",
+   "single-library farms load in about 150ms, so no single package blocks"
+  ],
+  "cost_model": "installed_modules() stats every catalog module and reads every package config; cost is linear in the 7,017 installed packages and depends on filesystem speed",
+  "next_step": "give the registry a fast path: when the store ships registry.json/index.json, use it and skip the per-package config reads, or cache the module list to one file the sweep can reuse. Until then the sweep needs a box whose filesystem reads 7,017 small files in seconds, which this one does not do reliably."
  }
 }
