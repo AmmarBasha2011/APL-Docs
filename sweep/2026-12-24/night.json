@@ -55,5 +55,27 @@
   ],
   "cost_model": "installed_modules() stats every catalog module and reads every package config; cost is linear in the 7,017 installed packages and depends on filesystem speed",
   "next_step": "give the registry a fast path: when the store ships registry.json/index.json, use it and skip the per-package config reads, or cache the module list to one file the sweep can reuse. Until then the sweep needs a box whose filesystem reads 7,017 small files in seconds, which this one does not do reliably."
+ },
+ "store_loss": {
+  "what": "the library store at nightly-2026-12-10/env/libraries (7,017 packages) disappeared from the box between 03:11 and 03:41 on 2026-12-25 during a rollback, and came back only intermittently afterwards",
+  "effect": "the example sweep was impossible for that reason and not for a code fault: with the store missing, every load finds zero libraries",
+  "not_lost": "the older stores survive: 2026-12-06 4,075 packages, 2026-12-07 4,785, 2026-12-08 6,758, 2026-12-09 6,921, so a near-full store exists and can be measured against tonight",
+  "rebuild": {
+   "catalog": "APL/data/libraries.json, 7,715 entries",
+   "command": "python3 install_batch.py, which runs `apl.py مكتبة تحميل <name>` per catalog entry with a 75s timeout and appends to reports/install.jsonl",
+   "resumable": "install.jsonl is the done-set, so a rebuild continues where it stopped instead of restarting",
+   "policy": "rebuild in slices, record the installed count at the end of each window, and let it climb night by night",
+   "lesson": "a store that a rollback can take and that cannot be rebuilt is a single point of failure; the install command and order are recorded here so a rebuilt box reproduces the store deterministically"
+  }
+ },
+ "library_index_measurement": {
+  "pr": 843,
+  "store": "nightly-2026-12-09/env/libraries",
+  "packages": 6921,
+  "window": "good",
+  "full_scan_ms": 880,
+  "indexed_ms": 615,
+  "same_list": true,
+  "note": "the full-store figure #843 was waiting for; the 2026-12-10 store was unreadable when it was taken, so the 2026-12-09 store stood in at 6,921 of 7,017"
  }
 }
