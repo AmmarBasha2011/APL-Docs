@@ -2,37 +2,38 @@
  "night": "2026-12-26",
  "status": "swept, not done",
  "mode": "nightly full test",
- "tested_sha": "a0ead46",
- "tested_sha_subject": "tests: the lazy check only applies to a store bigger than the startup budget",
+ "tested_sha": "dc66012",
+ "tested_sha_subject": "libraries: import a library when its name is used, not every one at startup (#882)",
  "source_env": "nightly-2026-12-10/env (CPython 3.14.11), libraries store nightly-2026-12-10/env/libraries",
  "store_libraries": 7017,
  "examples_total": 2008,
  "examples_pass": 2008,
  "examples_failed": 0,
  "sweep_rows": 2008,
- "sweep_ok": 2006,
- "sweep_timeouts": 2,
- "seconds_per_row": 1.56,
- "sweep_seconds_total": 3132.1,
+ "sweep_ok": 2005,
+ "sweep_timeouts": 3,
+ "seconds_per_row": 1.572,
+ "sweep_seconds_total": 3157.2,
  "rerun": {
   "budget_seconds": 120,
-  "attempted": 2,
+  "attempted": 3,
   "rescued": [
-   "419-ical-rrule-lite.apl",
-   "617-hyperloglog.apl"
+   "490-natural-sort.apl",
+   "521-hex-color.apl",
+   "630-kmeans.apl"
   ],
   "still_failing": [],
   "detail": {
-   "419-ical-rrule-lite.apl": 11.73,
-   "617-hyperloglog.apl": 3.412
+   "490-natural-sort.apl": 9.269,
+   "521-hex-color.apl": 2.654,
+   "630-kmeans.apl": 2.853
   }
  },
  "pip_check": "No broken requirements found.",
  "stages": {
-  "example_sweep": "COMPLETE 2008 of 2008 rows at a0ead46, 2006 ok, 2 timed out at the 10s per-row budget",
-  "rerun_fails": "2 of 2 rescued at a 120s budget (419-ical-rrule-lite.apl 11.73s, 617-hyperloglog.apl 3.412s), 0 still failing",
+  "example_sweep": "COMPLETE 2008 of 2008 rows at dc66012 (main), 2005 ok, 3 timed out at the 10s per-row budget",
+  "rerun_fails": "3 of 3 rescued at a 120s budget (490-natural-sort.apl 9.269s, 521-hex-color.apl 2.654s, 630-kmeans.apl 2.853s), 0 still failing",
   "import_census": "not run",
-  "pip_check": "see pip_check field",
   "bandit": "not run",
   "suite": "not run",
   "shadowing": "not run",
@@ -40,10 +41,20 @@
   "delta_installs": "not run",
   "fresh_install": "not run"
  },
- "note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on the PR #882 branch tree a0ead46 (lazy library map), not on main: #882 merged afterwards as dc66012, and a main-tree sweep of all 2,008 rows follows; this page will be republished with that SHA and those numbers. The 2 rows that timed out at the 10s budget passed on a solo 120s rerun.",
- "pinned_sha": "a0ead46",
- "rerun_rescued": 2,
+ "note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on main at dc66012, the merge of #882 (lazy library map: importing inline_replacer fell from 50.01s to 0.84s). All 2,008 example rows ran; the 3 that timed out at the 10s budget passed on a solo 120s rerun. The earlier branch-tree sweep at a0ead46 is kept separately in branch_tree_sweep.",
+ "pinned_sha": "dc66012",
+ "rerun_rescued": 3,
  "still_failing": 0,
  "coverage_mode": "delta",
- "covered_ok": 2008
+ "covered_ok": 2008,
+ "tree": "main",
+ "branch_tree_sweep": {
+  "pinned_sha": "a0ead46",
+  "sweep_rows": 2008,
+  "sweep_ok": 2006,
+  "timeouts": 2,
+  "rescued": 2,
+  "seconds_per_row": 1.56,
+  "note": "Same night, PR branch tree before the merge: 2,008 rows, 2,006 ok, 2 rescued on a 120s rerun."
+ }
 }
