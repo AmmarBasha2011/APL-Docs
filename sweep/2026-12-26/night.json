@@ -41,13 +41,13 @@
   "delta_installs": "not run",
   "fresh_install": "not run"
  },
- "note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on main at dc66012, the merge of #882 (lazy library map: importing inline_replacer fell from 50.01s to 0.84s). All 2,008 example rows ran; the 3 that timed out at the 10s budget passed on a solo 120s rerun. The earlier branch-tree sweep at a0ead46 is kept separately in branch_tree_sweep.",
+ "note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept at dc66012, which was main when the sweep started (the merge of #882, lazy library map: importing inline_replacer fell from 50.01s to 0.84s). Main moved on after the sweep began (#886, #888, #891, #884), so these numbers describe dc66012 and not a later head. All 2,008 example rows ran; the 3 that timed out at the 10s budget passed on a solo 120s rerun. The earlier branch-tree sweep at a0ead46 is kept separately in branch_tree_sweep.",
  "pinned_sha": "dc66012",
  "rerun_rescued": 3,
  "still_failing": 0,
  "coverage_mode": "delta",
  "covered_ok": 2008,
- "tree": "main",
+ "tree": "dc66012, main at sweep start",
  "branch_tree_sweep": {
   "pinned_sha": "a0ead46",
   "sweep_rows": 2008,
@@ -56,5 +56,7 @@
   "rescued": 2,
   "seconds_per_row": 1.56,
   "note": "Same night, PR branch tree before the merge: 2,008 rows, 2,006 ok, 2 rescued on a 120s rerun."
- }
+ },
+ "main_head_at_publish": "d4c7a21",
+ "note_on_head": "dc66012 was main from 14:18Z until 14:35Z; #886, #888, #891 and #884 landed after the sweep started, so this record is pinned to dc66012 and claims nothing about a later head."
 }
