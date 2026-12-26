@@ -59,3 +59,23 @@ Read the fields back, not the page load: `date`, `tested_sha`, `examples_pass`,
 GitHub's side ("No artifacts named 'github-pages' were found for this workflow
 run") even when the build succeeded; that needs a re-run of the failed deploy,
 and the branch keeps the correct file meanwhile.
+
+This is no longer a manual step. `--publish` reads the live page back after it
+dispatches and fails loudly (exit 1) when the live `date` or `tested_sha` is
+missing, is the string `None`, or does not match the document it just published;
+that covers a deploy that succeeds while still serving the previous artifact.
+`--check-live` runs the same comparison without publishing, and `--verify-timeout`
+sets how long it waits for the rebuild (default 300s).
+
+Every publish also appends a line to `reports/publish-status.jsonl` and commits
+it: night, the status-branch commit, the live date and SHA read back, and
+pass or FAIL with the reasons. The page must never be the only copy, so a page
+that did not update is visible in the repository instead of looking like a night
+that did not run.
+
+## The night record's SHA key
+
+`SHA_KEYS` in `tools/push_status.py` names the tested-SHA field once. The
+record's key is `pinned_sha`; the reader also accepts the older `tested_sha` and
+prints a warning naming the key it found, because a silently missing field once
+put "Night 2026-12-26 at None" on the live page. Write `pinned_sha`.

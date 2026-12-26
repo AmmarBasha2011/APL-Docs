@@ -50,6 +50,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.request
 
 LIVE_URL = "https://ammarbasha2011.github.io/APL-Docs/status.json"
@@ -85,6 +86,30 @@ def git(repo, *args, check=True):
     if check and p.returncode != 0:
         raise SystemExit("git %s failed: %s" % (" ".join(args), p.stderr.strip()))
     return p
+
+
+# One name for the tested SHA, shared by the writer and the reader.
+#
+# The writer of the night record and this reader used different keys once
+# (tested_sha on the way in, pinned_sha on the way out) and the page said
+# "Night 2026-12-26 at None" for hours. The key is named once here; the reader
+# still accepts the older spelling but says so, because a field that is simply
+# absent must never be silent.
+SHA_KEYS = ("pinned_sha", "tested_sha")
+
+
+def night_sha(record):
+    """The night's tested SHA, with a warning when the record spells it differently."""
+    for key in SHA_KEYS:
+        value = record.get(key)
+        if value:
+            if key != SHA_KEYS[0]:
+                print("WARNING: night record names the SHA as %r; reading %r (preferred key is %r)"
+                      % (key, key, SHA_KEYS[0]), file=sys.stderr)
+            return value
+    print("WARNING: night record has no SHA under any of %s; the page will carry no SHA"
+          % ", ".join(SHA_KEYS), file=sys.stderr)
+    return None
 
 
 def branches(repo):
@@ -280,13 +305,13 @@ def older_complete(repo, night, cache):
             rec = data["record"]
             return {
                 "night": other,
-                "tested_sha": rec.get("pinned_sha"),
+                "tested_sha": night_sha(rec),
                 "examples_pass": rec.get("covered_ok"),
                 "examples_total": rec.get("examples_total"),
                 "branch": data["branch"],
                 "record_path": data["record_path"],
                 "note": "Complete example sweep, published separately: it was measured at "
-                        "%s, so its counts are not mixed into %s." % (rec.get("pinned_sha"), night),
+                        "%s, so its counts are not mixed into %s." % (night_sha(rec), night),
             }
     return None
 
@@ -338,7 +363,7 @@ def build_status(repo, night, cache=None, total_override=None):
     record = data["record"]
     comp = data["computed"]
     census = data["census"]
-    sha = record.get("pinned_sha")
+    sha = night_sha(record)
     raw_stages, _ = stage_list(record)
     stages = {k: normalize_stage_text(k, v) for k, v in raw_stages.items()}
     not_run = [k for k, v in raw_stages.items() if str(v).strip().lower().startswith("not run")]
@@ -501,7 +526,7 @@ def build_status(repo, night, cache=None, total_override=None):
 
 def build_coverage_note(data, comp, census, stages, not_run, older, sweep_complete, pending, passed, total):
     rec = data["record"]
-    sha = rec.get("pinned_sha")
+    sha = night_sha(rec)
     parts = []
     if sweep_complete:
         parts.append("Example sweep at %s: %d of %d examples pass (%d inside the 10s sweep, %d rescued by a "
@@ -649,6 +674,91 @@ def publish(repo, doc, branch, push=True):
         git(repo, "worktree", "remove", "--force", work, check=False)
 
 
+# ------------------------------------------------------------- live page check
+
+def live_problems(live, doc):
+    """Everything wrong with what a reader actually gets, compared to what was published."""
+    problems = []
+    for field in ("date", "tested_sha"):
+        value = live.get(field)
+        if value is None or str(value).strip() in ("", "None", "null"):
+            problems.append("live %s is empty (%r)" % (field, value))
+    if live.get("date") != doc["date"]:
+        problems.append("live date is %r, this run published %r" % (live.get("date"), doc["date"]))
+    if live.get("tested_sha") != doc["tested_sha"]:
+        problems.append("live SHA is %r, this run published %r"
+                        % (live.get("tested_sha"), doc["tested_sha"]))
+    for field in ("examples_pass", "examples_total"):
+        if live.get(field) != doc[field]:
+            problems.append("live %s is %r, this run published %r" % (field, live.get(field), doc[field]))
+    # The note is baked into status.json by this same script, so a different note
+    # means the page is still serving an earlier artifact even when date and SHA agree.
+    if doc.get("note") and live.get("note") != doc.get("note"):
+        problems.append("live note differs from the published one: the page is serving an earlier artifact")
+    text = json.dumps(live, ensure_ascii=False)
+    if " at None" in text or '"tested_sha": null' in text or "'tested_sha': None" in text:
+        problems.append("the live document still contains a None SHA")
+    return problems
+
+
+def verify_live(doc, url=LIVE_URL, wait_seconds=300, poll=15):
+    """Read the live page and compare it with the document just published.
+
+    The page is the product; the file on the status branch is not. A page that
+    says "Night 2026-12-26 at None" looks like data and is worse than a page
+    that did not update, so this is a hard check on what a reader gets, not on
+    the file that was written. It also catches a deploy that succeeds while
+    serving the previous artifact.
+    """
+    deadline = time.time() + wait_seconds
+    live, problems = None, ["the live page was never read"]
+    while True:
+        try:
+            with urllib.request.urlopen("%s?cb=%d" % (url, int(time.time() * 1000)), timeout=60) as r:
+                live = json.loads(r.read().decode("utf-8"))
+            problems = live_problems(live, doc)
+        except Exception as exc:
+            problems = ["live page unreadable: %s" % exc]
+        if not problems:
+            return True, live, []
+        if time.time() >= deadline:
+            return False, live, problems
+        time.sleep(poll)
+
+
+def record_publish(repo, night, status_commit, live, ok, problems, path=None, push=True):
+    """Append one line to the publish record and commit it, so a page that did not
+    update is visible somewhere other than the page itself."""
+    path = path or os.path.join(repo, "reports", "publish-status.jsonl")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    entry = {
+        "published_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "night": night,
+        "status_branch_commit": status_commit,
+        "live_date": (live or {}).get("date"),
+        "live_sha": (live or {}).get("tested_sha"),
+        "live_examples_pass": (live or {}).get("examples_pass"),
+        "live_examples_total": (live or {}).get("examples_total"),
+        "live_check": "pass" if ok else "FAIL",
+        "problems": problems,
+    }
+    with open(path, "a", encoding="utf-8") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    print("publish record: %s (%s)" % (path, entry["live_check"]))
+    if not push:
+        return entry
+    rel = os.path.relpath(path, repo)
+    git(repo, "add", rel, check=False)
+    msg = "publish %s: live page %s" % (night, "matches" if ok else "DOES NOT match")
+    git(repo, "-c", "user.name=APL nightly", "-c", "user.email=nightly@users.noreply.github.com",
+        "commit", "-m", msg, check=False)
+    p = git(repo, "push", "origin", "HEAD", check=False)
+    if p.returncode != 0:
+        print("WARNING: publish record written locally but not pushed: %s" % p.stderr.strip(),
+              file=sys.stderr)
+    return entry
+
+
 # ------------------------------------------------------------------------ main
 
 def main(argv=None):
@@ -667,6 +777,14 @@ def main(argv=None):
     ap.add_argument("--workflow", default="pages.yml", help="workflow to dispatch after publishing")
     ap.add_argument("--dispatch-ref", default="main", help="ref to dispatch the workflow on (default: main)")
     ap.add_argument("--no-dispatch", action="store_true", help="with --publish, do not dispatch the site build")
+    ap.add_argument("--no-verify", action="store_true",
+                    help="with --publish, do not read the live page back after dispatching")
+    ap.add_argument("--verify-timeout", type=int, default=300,
+                    help="seconds to wait for the live page to match the published document (default 300)")
+    ap.add_argument("--record", help="publish record path (default <repo>/reports/publish-status.jsonl)")
+    ap.add_argument("--no-record", action="store_true", help="do not write or commit a publish record")
+    ap.add_argument("--check-live", action="store_true",
+                    help="read the live page and compare it with the built document, then exit 0 or 1")
     args = ap.parse_args(argv)
 
     repo = os.path.abspath(args.repo)
@@ -710,12 +828,46 @@ def main(argv=None):
                 f.write(text)
             print("wrote %s" % args.out)
 
+    if args.check_live:
+        ok, live, problems = verify_live(doc, wait_seconds=args.verify_timeout)
+        if ok:
+            print("live page: %s at %s, examples %s of %s - matches the record"
+                  % (live.get("date"), live.get("tested_sha"),
+                     live.get("examples_pass"), live.get("examples_total")))
+        else:
+            for problem in problems:
+                print("LIVE PAGE WRONG: %s" % problem, file=sys.stderr)
+        if not args.no_record:
+            record_publish(repo, night, None, live, ok, problems, path=args.record,
+                           push=not args.no_push)
+        return 0 if ok else 1
+
     if args.publish:
         sha = publish(repo, doc, args.branch, push=not args.no_push)
         print("committed %s on %s%s" % (sha, args.branch, "" if not args.no_push else " (not pushed)"))
+        dispatched = False
         if not args.no_push and not args.no_dispatch:
             ok, message = dispatch(repo, args.workflow, args.dispatch_ref)
+            dispatched = ok
             print(("dispatched: " if ok else "NOT dispatched: ") + message)
+        live, live_ok, problems = None, True, []
+        if not args.no_verify and not args.no_push:
+            live_ok, live, problems = verify_live(doc, wait_seconds=args.verify_timeout)
+            if live_ok:
+                print("live page: %s at %s, examples %s of %s - matches this publish"
+                      % (live.get("date"), live.get("tested_sha"),
+                         live.get("examples_pass"), live.get("examples_total")))
+            else:
+                for problem in problems:
+                    print("LIVE PAGE WRONG: %s" % problem, file=sys.stderr)
+                if live:
+                    print("live page: %s at %s - the page does NOT match this publish"
+                          % (live.get("date"), live.get("tested_sha")), file=sys.stderr)
+        if not args.no_record:
+            record_publish(repo, night, sha, live, live_ok, problems, path=args.record,
+                           push=not args.no_push)
+        if not live_ok:
+            return 1
     return 0
 
 
