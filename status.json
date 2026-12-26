@@ -23,7 +23,7 @@
  "broken_library_code": [],
  "broken_note": "",
  "conflicts": [],
- "verified_at": "2026-12-26T17:24:56+02:00",
+ "verified_at": "2026-12-26T17:29:02+02:00",
  "apl_sha": "dc66012",
  "coverage": "partial",
  "note": "Night 2026-12-26 at dc66012: swept, not done. 2,008 of 2,008 examples pass at dc66012 (2,005 inside the 10s sweep, 3 rescued by a solo 120s rerun). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-19 at 4f6474e, 2,008 of 2,008 examples passed.",
@@ -143,9 +143,9 @@
  "source": {
   "branch": "origin/sweep-2026-12-26",
   "record": "sweep/2026-12-26/night.json",
-  "commit": "cad553d216f8d36ea297d9b35c0ba0894e8a9628",
+  "commit": "2e40742e3fee976d813bb6123152348334d8d04d",
   "commit_subject": "2026-12-26 night.json",
-  "record_note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on main at dc66012, the merge of #882 (lazy library map: importing inline_replacer fell from 50.01s to 0.84s). All 2,008 example rows ran; the 3 that timed out at the 10s budget passed on a solo 120s rerun. The earlier branch-tree sweep at a0ead46 is kept separately in branch_tree_sweep.",
+  "record_note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept at dc66012, which was main when the sweep started (the merge of #882, lazy library map: importing inline_replacer fell from 50.01s to 0.84s). Main moved on after the sweep began (#886, #888, #891, #884), so these numbers describe dc66012 and not a later head. All 2,008 example rows ran; the 3 that timed out at the 10s budget passed on a solo 120s rerun. The earlier branch-tree sweep at a0ead46 is kept separately in branch_tree_sweep.",
   "stages_verbatim": {
    "example_sweep": "COMPLETE 2008 of 2008 rows at dc66012 (main), 2005 ok, 3 timed out at the 10s per-row budget",
    "rerun_fails": "3 of 3 rescued at a 120s budget (490-natural-sort.apl 9.269s, 521-hex-color.apl 2.654s, 630-kmeans.apl 2.853s), 0 still failing",
