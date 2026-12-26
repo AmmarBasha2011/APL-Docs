@@ -44,5 +44,6 @@
  "pinned_sha": "a0ead46",
  "rerun_rescued": 2,
  "still_failing": [],
- "coverage_mode": "delta"
+ "coverage_mode": "delta",
+ "covered_ok": 2008
 }
