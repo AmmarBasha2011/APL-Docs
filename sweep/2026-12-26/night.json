@@ -1,0 +1,44 @@
+{
+ "night": "2026-12-26",
+ "status": "swept, not done",
+ "mode": "nightly full test",
+ "tested_sha": "a0ead46",
+ "tested_sha_subject": "tests: the lazy check only applies to a store bigger than the startup budget",
+ "source_env": "nightly-2026-12-10/env (CPython 3.14.11), libraries store nightly-2026-12-10/env/libraries",
+ "store_libraries": 7017,
+ "examples_total": 2008,
+ "examples_pass": 2008,
+ "examples_failed": 0,
+ "sweep_rows": 2008,
+ "sweep_ok": 2006,
+ "sweep_timeouts": 2,
+ "seconds_per_row": 1.56,
+ "sweep_seconds_total": 3132.1,
+ "rerun": {
+  "budget_seconds": 120,
+  "attempted": 2,
+  "rescued": [
+   "419-ical-rrule-lite.apl",
+   "617-hyperloglog.apl"
+  ],
+  "still_failing": [],
+  "detail": {
+   "419-ical-rrule-lite.apl": 11.73,
+   "617-hyperloglog.apl": 3.412
+  }
+ },
+ "pip_check": "No broken requirements found.",
+ "stages": {
+  "example_sweep": "COMPLETE 2008 of 2008 rows at a0ead46, 2006 ok, 2 timed out at the 10s per-row budget",
+  "rerun_fails": "2 of 2 rescued at a 120s budget (419-ical-rrule-lite.apl 11.73s, 617-hyperloglog.apl 3.412s), 0 still failing",
+  "import_census": "not run",
+  "pip_check": "see pip_check field",
+  "bandit": "not run",
+  "suite": "not run",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "not run",
+  "fresh_install": "not run"
+ },
+ "note": "Night key 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on the PR #882 branch tree (fix/lazy-libraries, a0ead46), not on main: the fix was not merged during the night, so this night's numbers describe the branch tree, and a main-tree sweep follows the merge."
+}
