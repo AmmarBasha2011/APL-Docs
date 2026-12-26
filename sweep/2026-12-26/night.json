@@ -40,5 +40,9 @@
   "delta_installs": "not run",
   "fresh_install": "not run"
  },
- "note": "Night key 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on the PR #882 branch tree (fix/lazy-libraries, a0ead46), not on main: the fix was not merged during the night, so this night's numbers describe the branch tree, and a main-tree sweep follows the merge."
+ "note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on the PR #882 branch tree a0ead46 (lazy library map), not on main: #882 merged afterwards as dc66012, and a main-tree sweep of all 2,008 rows follows; this page will be republished with that SHA and those numbers. The 2 rows that timed out at the 10s budget passed on a solo 120s rerun.",
+ "pinned_sha": "a0ead46",
+ "rerun_rescued": 2,
+ "still_failing": [],
+ "coverage_mode": "delta"
 }
