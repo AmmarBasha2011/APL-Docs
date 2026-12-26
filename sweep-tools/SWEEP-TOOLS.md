@@ -47,3 +47,31 @@ issue in the same commit that records the night, naming where it landed.
   already the checkpoint, but a re-run of the same slice re-runs rows already in
   it. Skipping files already present is a small patch that is written and not
   committed, for the same reason.
+
+## The startup cost, measured 2026-12-26
+
+`core/runner/inline_replacer.py` builds its library map at import from
+`ENTRIES`, calling `loaded(entry)` for every installed library. On this store
+(7,017 packages) that loop took **about 70 seconds**: a probe that printed each
+entry name and loaded it reached 5,201 entries in 70s, and every one of those
+libraries loads in ~0.02s on its own. So the stall is not one bad library, it is
+7,017 of them in a row, in every process that transpiles anything.
+
+That is why every row of the sweep timed out today at 10s and again at 90s: the
+first transpile in a fresh process pays the whole 70 seconds before the example
+runs.
+
+Design that follows from it:
+
+- one process per slice (`night_sweep_worker.py`), because a process per row
+  would pay 70s per row;
+- the slice child is started in its own session and killed with its process
+  group at a wall-clock budget (`STARTUP_BUDGET` + count x (ALARM + GRACE)),
+  because SIGALRM cannot preempt the hang;
+- rows are appended as they finish and skipped on re-run, so a killed slice
+  costs the row it died on.
+
+Open, and the next thing to measure: why the same import cost a few seconds on
+2026-12-23 (108 rows in 71.8s in one process) and ~70s today. Candidates are the
+store growing to 7,017 and the box being slower after the rebuild. Until that is
+answered, a slice inside one bash call (about 110s) fits roughly 40 rows.
