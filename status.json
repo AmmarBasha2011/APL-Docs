@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "tested_sha": "a0ead46",
+ "tested_sha": "dc66012",
  "tested_catalog": null,
  "coverage_mode": "delta",
  "carried_from": null,
@@ -23,17 +23,16 @@
  "broken_library_code": [],
  "broken_note": "",
  "conflicts": [],
- "verified_at": "2026-12-26T16:43:24+02:00",
- "apl_sha": "a0ead46",
+ "verified_at": "2026-12-26T17:24:56+02:00",
+ "apl_sha": "dc66012",
  "coverage": "partial",
- "note": "Night 2026-12-26 at a0ead46: swept, not done. 2,008 of 2,008 examples pass at a0ead46 (2,006 inside the 10s sweep, 2 rescued by a solo 120s rerun). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-19 at 4f6474e, 2,008 of 2,008 examples passed.",
- "coverage_note": "Example sweep at a0ead46: 2008 of 2008 examples pass (2006 inside the 10s sweep, 2 rescued by a solo 120s rerun, 0 rows recovered from a gap). Import census: not run this night. pip check at a0ead46: see pip_check field. Scope: the interpreter's installed distributions only; the library store is folders, not distributions, so this check cannot see it. suite: not run. Not run this night: import_census, bandit, suite, shadowing, dist_info_census, delta_installs, fresh_install. Night 2026-12-19 at 4f6474e is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto a0ead46.",
+ "note": "Night 2026-12-26 at dc66012: swept, not done. 2,008 of 2,008 examples pass at dc66012 (2,005 inside the 10s sweep, 3 rescued by a solo 120s rerun). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-19 at 4f6474e, 2,008 of 2,008 examples passed.",
+ "coverage_note": "Example sweep at dc66012: 2008 of 2008 examples pass (2005 inside the 10s sweep, 3 rescued by a solo 120s rerun, 0 rows recovered from a gap). Import census: not run this night. suite: not run. Not run this night: import_census, bandit, suite, shadowing, dist_info_census, delta_installs, fresh_install. Night 2026-12-19 at 4f6474e is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto dc66012.",
  "swept_not_done": true,
  "stages": {
-  "example_sweep": "COMPLETE 2008 of 2008 rows at a0ead46, 2006 ok, 2 timed out at the 10s per-row budget",
-  "rerun_fails": "2 of 2 rescued at a 120s budget (419-ical-rrule-lite.apl 11.73s, 617-hyperloglog.apl 3.412s), 0 still failing",
+  "example_sweep": "COMPLETE 2008 of 2008 rows at dc66012 (main), 2005 ok, 3 timed out at the 10s per-row budget",
+  "rerun_fails": "3 of 3 rescued at a 120s budget (490-natural-sort.apl 9.269s, 521-hex-color.apl 2.654s, 630-kmeans.apl 2.853s), 0 still failing",
   "import_census": "not run",
-  "pip_check": "see pip_check field",
   "bandit": "not run",
   "suite": "not run",
   "shadowing": "not run",
@@ -64,7 +63,7 @@
    },
    "rerun": {
     "path": "sweep/2026-12-26/rerun.jsonl",
-    "count": 2
+    "count": 3
    },
    "gaps": {
     "path": null,
@@ -77,18 +76,19 @@
   },
   "budget": "",
   "sweep_rows": 2008,
-  "sweep_ok": 2006,
-  "timeouts_pending": 2,
+  "sweep_ok": 2005,
+  "timeouts_pending": 3,
   "timeout_examples": [
-   "419-ical-rrule-lite.apl",
-   "617-hyperloglog.apl"
+   "490-natural-sort.apl",
+   "521-hex-color.apl",
+   "630-kmeans.apl"
   ],
-  "rerun_rescued": 2,
+  "rerun_rescued": 3,
   "gap_rows_recovered": 0,
   "warmup_rows": 0,
-  "within_1s": 437,
+  "within_1s": 430,
   "within_10s": 2005,
-  "over_10s": 1,
+  "over_10s": 0,
   "complete": true,
   "still_failing": 0,
   "examples_total_source": "record field examples_total",
@@ -101,20 +101,20 @@
    },
    {
     "name": "sweep_ok",
-    "record": 2006,
-    "rows": 2006,
+    "record": 2005,
+    "rows": 2005,
     "ok": true
    },
    {
     "name": "sweep_timeouts",
-    "record": 2,
-    "rows": 2,
+    "record": 3,
+    "rows": 3,
     "ok": true
    },
    {
     "name": "rerun_rescued",
-    "record": 2,
-    "rows": 2,
+    "record": 3,
+    "rows": 3,
     "ok": true
    },
    {
@@ -143,14 +143,13 @@
  "source": {
   "branch": "origin/sweep-2026-12-26",
   "record": "sweep/2026-12-26/night.json",
-  "commit": "c53eeb6562d18008dddba346dfc0c8d84de1b837",
+  "commit": "cad553d216f8d36ea297d9b35c0ba0894e8a9628",
   "commit_subject": "2026-12-26 night.json",
-  "record_note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on the PR #882 branch tree a0ead46 (lazy library map), not on main: #882 merged afterwards as dc66012, and a main-tree sweep of all 2,008 rows follows; this page will be republished with that SHA and those numbers. The 2 rows that timed out at the 10s budget passed on a solo 120s rerun.",
+  "record_note": "Night 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on main at dc66012, the merge of #882 (lazy library map: importing inline_replacer fell from 50.01s to 0.84s). All 2,008 example rows ran; the 3 that timed out at the 10s budget passed on a solo 120s rerun. The earlier branch-tree sweep at a0ead46 is kept separately in branch_tree_sweep.",
   "stages_verbatim": {
-   "example_sweep": "COMPLETE 2008 of 2008 rows at a0ead46, 2006 ok, 2 timed out at the 10s per-row budget",
-   "rerun_fails": "2 of 2 rescued at a 120s budget (419-ical-rrule-lite.apl 11.73s, 617-hyperloglog.apl 3.412s), 0 still failing",
+   "example_sweep": "COMPLETE 2008 of 2008 rows at dc66012 (main), 2005 ok, 3 timed out at the 10s per-row budget",
+   "rerun_fails": "3 of 3 rescued at a 120s budget (490-natural-sort.apl 9.269s, 521-hex-color.apl 2.654s, 630-kmeans.apl 2.853s), 0 still failing",
    "import_census": "not run",
-   "pip_check": "see pip_check field",
    "bandit": "not run",
    "suite": "not run",
    "shadowing": "not run",
