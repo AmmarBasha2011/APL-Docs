@@ -1,7 +1,10 @@
 import contextlib, io, json, os, signal, sys, time
 from pathlib import Path
 T0=time.time(); base=Path.home()/'nightly-apl'; ENV=base/'nightly-2026-12-10/env'
-os.environ.update(APL_HOME=str(ENV),APL_LIBRARIES=str(ENV/'libraries'),APL_NO_CACHE='1')
+os.environ.update(APL_HOME=str(ENV),APL_LIBRARIES=str(ENV/'libraries'))
+# APL_NO_CACHE is not forced on: the library index is part of the product now,
+# and forcing it off made startup read 7,017 configs twice. Pass
+# APL_NO_CACHE=1 from the caller when the slow path itself is what is tested.
 sys.path.insert(0,str(base/'APL'))
 from core.runner.execution import Compilation, execute
 rows_file,start,count=sys.argv[1],int(sys.argv[2]),int(sys.argv[3])
