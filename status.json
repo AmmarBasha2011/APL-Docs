@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "tested_sha": "a5db6a7",
+ "date": "2026-12-26",
+ "tested_sha": null,
  "tested_catalog": null,
  "coverage_mode": "delta",
  "carried_from": null,
@@ -11,151 +11,113 @@
  "out_of_snapshot_packages": [],
  "catalog_missing_from_env": [],
  "import_check": {
-  "coverage": "complete",
-  "import_ok": 7017,
-  "buckets": {
-   "ok": 7017,
-   "failed": 0
-  },
-  "checked": 7017,
-  "libraries_in_env": null,
-  "summary": "7,017 of 7,017 stored entry modules imported by file path (not a functional test)",
-  "note": "Import census at a5db6a7: 7,017 of 7,017 stored entry modules imported by file path (not a functional test). Scope: the stored library entry modules only, imported by file path, 15s alarm each; it is not the whole catalogue and not normal use of a library, and import_ok is an upper bound.",
-  "census_files": "sweep/2026-12-21/census.jsonl"
+  "coverage": "not run",
+  "import_ok": null,
+  "buckets": {},
+  "checked": 0,
+  "libraries_in_env": 7017,
+  "note": "Import census not run this night: no library is counted clean or broken on this page."
  },
- "examples_pass": 1108,
+ "examples_pass": 2008,
  "examples_total": 2008,
  "broken_library_code": [],
- "broken_note": "No library is reported broken. The census imported all 7,017 stored entry modules by file path without a failure, which is not a functional test. The 21 example timeouts are pending a rerun, not failures.",
+ "broken_note": "No library is reported broken. 2 example timeouts are pending a 120s rerun, so they are neither passes nor failures on this page.",
  "conflicts": [],
- "verified_at": "2026-12-23T02:39:54+02:00",
- "apl_sha": "a5db6a7",
+ "verified_at": "2026-12-26T16:14:59+02:00",
+ "apl_sha": null,
  "coverage": "partial",
- "note": "Night 2026-12-21 at a5db6a7: partial sweep. The sweep is partial: 1,129 of 2,008 example rows ran at a5db6a7, 1,108 of those pass, and 21 timeouts are still queued for a 120s rerun, so 879 examples were not swept. The first import census ran at the same SHA: 7,017 of 7,017 stored entry modules imported by file path (not a functional test), and an interpreter-only pip check is clean over 269 distributions. Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-19 at 4f6474e, 2,008 of 2,008 examples passed.",
- "coverage_note": "Example sweep at a5db6a7 is PARTIAL: 1129 of 2008 rows ran, 1108 of those pass, 21 timeouts are queued for a 120s rerun that has not run. The other 879 examples were not swept this night, so nothing is claimed about them here. Import census at a5db6a7: 7,017 of 7,017 stored entry modules imported by file path (not a functional test). Scope: the stored library entry modules only, imported by file path, with a 15s alarm each; it is not the whole catalogue and it is not normal use of a library, and import_ok is an upper bound. pip check at a5db6a7: clean, \"No broken requirements found\", over the interpreter env 269 distributions only. Scope: the interpreter's installed distributions only; the library store is folders, not distributions, so this check cannot see it. bandit: 12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline. suite: started, did not finish inside 95s, no result. Not run this night: shadowing, dist_info_census, delta_installs, fresh_install. Night 2026-12-19 at 4f6474e is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto a5db6a7.",
+ "note": "Night 2026-12-26 at None: partial sweep. The sweep is partial: 2,008 of 2,008 example rows ran at None, 2,006 of those pass, and 2 timeouts are still queued for a 120s rerun, so 0 examples were not swept. Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-19 at 4f6474e, 2,008 of 2,008 examples passed.",
+ "coverage_note": "Example sweep at None is PARTIAL: 2008 of 2008 rows ran, 2006 of those pass, 2 timeouts are queued for a 120s rerun that has not run. The other 0 examples were not swept this night, so nothing is claimed about them here. Import census: not run this night. pip check at None: see pip_check field. Scope: the interpreter's installed distributions only; the library store is folders, not distributions, so this check cannot see it. suite: not run. Not run this night: import_census, bandit, suite, shadowing, dist_info_census, delta_installs, fresh_install. Night 2026-12-19 at 4f6474e is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto None.",
  "swept_not_done": false,
  "stages": {
-  "import_census": "COMPLETE 7017 of 7017 stored entry modules imported by file path, 0 failed (file-based import of each entry module, 15s alarm; import_ok is an upper bound)",
-  "pip_check": "clean, \"No broken requirements found\", over the interpreter env 269 distributions only; the 7,017-library store is not covered because those are library folders, not installed distributions. Required PYTHONPATH to be cleared (harness sets /pkg/:/root/ and pip crashes on /root)",
-  "bandit": "12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline",
-  "suite": "started, did not finish inside 95s, no result",
+  "example_sweep": "COMPLETE 2008 of 2008 rows at a0ead46, 2006 ok, 2 timed out at the 10s per-row budget",
+  "rerun_fails": "2 of 2 rescued at a 120s budget (419-ical-rrule-lite.apl 11.73s, 617-hyperloglog.apl 3.412s), 0 still failing",
+  "import_census": "not run",
+  "pip_check": "see pip_check field",
+  "bandit": "not run",
+  "suite": "not run",
   "shadowing": "not run",
   "dist_info_census": "not run",
   "delta_installs": "not run",
-  "fresh_install": "not run",
-  "example_sweep": "partial 1129 of 2008 rows at a5db6a7, 1108 ok, 21 timeouts queued for a 120s rerun"
+  "fresh_install": "not run"
  },
  "stages_not_run": [
+  "import_census",
+  "bandit",
+  "suite",
   "shadowing",
   "dist_info_census",
   "delta_installs",
   "fresh_install"
  ],
  "sweep": {
-  "branch": "origin/sweep-2026-12-21",
-  "record": "sweep/2026-12-21/night.json",
+  "branch": "origin/sweep-2026-12-26",
+  "record": "sweep/2026-12-26/night.json",
   "rows_files": {
    "rows": {
-    "path": "sweep/2026-12-21/rows.jsonl",
-    "count": 1129
+    "path": "sweep/2026-12-26/rows.jsonl",
+    "count": 2008
    },
    "warmup": {
     "path": null,
     "count": 0
    },
    "rerun": {
-    "path": null,
-    "count": 0
+    "path": "sweep/2026-12-26/rerun.jsonl",
+    "count": 2
    },
    "gaps": {
     "path": null,
     "count": 0
    },
    "census": {
-    "path": "sweep/2026-12-21/census.jsonl",
-    "count": 11568
+    "path": null,
+    "count": 0
    }
   },
   "budget": "",
-  "sweep_rows": 1129,
-  "sweep_ok": 1108,
-  "timeouts_pending": 21,
+  "sweep_rows": 2008,
+  "sweep_ok": 2006,
+  "timeouts_pending": 2,
   "timeout_examples": [
-   "1109-camelcase-matching.apl",
-   "1110-number-of-segments.apl",
-   "1111-count-binary-substrings.apl",
-   "1112-repeated-dna-sequences.apl",
-   "1113-base-seven.apl",
-   "1114-add-large-strings.apl",
-   "1115-repeated-string-match.apl",
-   "1116-next-closest-time.apl",
-   "1117-sentence-similarity-pairs.apl",
-   "1118-sort-vowels-in-string.apl",
-   "1119-max-nesting-depth.apl",
-   "1120-remove-outer-parentheses.apl",
-   "1121-heron-area.apl",
-   "1122-rectangle-overlap.apl",
-   "1123-polygon-centroid.apl",
-   "1124-angle-type-vectors.apl",
-   "1125-rotate-point-quarter.apl",
-   "1126-reflect-point.apl",
-   "1127-collinear-three-points.apl",
-   "1128-max-points-on-line.apl",
-   "1129-valid-square-points.apl"
+   "419-ical-rrule-lite.apl",
+   "617-hyperloglog.apl"
   ],
-  "rerun_rescued": 0,
+  "rerun_rescued": 2,
   "gap_rows_recovered": 0,
   "warmup_rows": 0,
-  "within_1s": 206,
-  "within_10s": 1108,
-  "over_10s": 0,
+  "within_1s": 437,
+  "within_10s": 2005,
+  "over_10s": 1,
   "complete": false,
-  "still_failing": 21,
+  "still_failing": null,
   "examples_total_source": "record field examples_total",
   "checks": [
    {
     "name": "sweep_rows",
-    "record": 1129,
-    "rows": 1129,
+    "record": 2008,
+    "rows": 2008,
     "ok": true
    },
    {
     "name": "sweep_ok",
-    "record": 1108,
-    "rows": 1108,
+    "record": 2006,
+    "rows": 2006,
     "ok": true
    },
    {
     "name": "sweep_timeouts",
-    "record": 21,
-    "rows": 21,
-    "ok": true
-   },
-   {
-    "name": "covered_ok",
-    "record": 1108,
-    "rows": 1108,
+    "record": 2,
+    "rows": 2,
     "ok": true
    },
    {
     "name": "examples_total",
     "record": 2008,
-    "rows": 1129,
-    "ok": false
-   },
-   {
-    "name": "census_libraries",
-    "record": 7017,
-    "rows": 7017,
+    "rows": 2008,
     "ok": true
    }
-  ],
-  "census": {
-   "rows": 11568,
-   "libraries": 7017,
-   "ok": 7017,
-   "failed": []
-  }
+  ]
  },
  "older_complete_sweep": {
   "night": "2026-12-19",
@@ -164,24 +126,25 @@
   "examples_total": 2008,
   "branch": "origin/sweep-2026-12-19",
   "record_path": "sweep/2026-12-19/night.json",
-  "note": "Complete example sweep, published separately: it was measured at 4f6474e, so its counts are not mixed into 2026-12-21."
+  "note": "Complete example sweep, published separately: it was measured at 4f6474e, so its counts are not mixed into 2026-12-26."
  },
  "source": {
-  "branch": "origin/sweep-2026-12-21",
-  "record": "sweep/2026-12-21/night.json",
-  "commit": "e6f034eb9a6448ad2d92bfd3314b78691fa20406",
-  "commit_subject": "night 2026-12-21: relabel the a5db6a7 record from 2026-12-20",
-  "record_note": "night pinned at a5db6a7; census and bandit ran for the first time in any night",
+  "branch": "origin/sweep-2026-12-26",
+  "record": "sweep/2026-12-26/night.json",
+  "commit": "49e163c57970f1c9342900935bdef98ba4056023",
+  "commit_subject": "2026-12-26 night.json",
+  "record_note": "Night key 2026-12-26 = the 02:15 Cairo window of 2026-12-27 minus one day. Swept on the PR #882 branch tree (fix/lazy-libraries, a0ead46), not on main: the fix was not merged during the night, so this night's numbers describe the branch tree, and a main-tree sweep follows the merge.",
   "stages_verbatim": {
-   "import_census": "COMPLETE 7017 of 7017 libraries import ok, 0 failed (file-based import of each entry module, 15s alarm; import_ok is an upper bound)",
-   "pip_check": "clean, \"No broken requirements found\", over the interpreter env 269 distributions only; the 7,017-library store is not covered because those are library folders, not installed distributions. Required PYTHONPATH to be cleared (harness sets /pkg/:/root/ and pip crashes on /root)",
-   "bandit": "12 findings at a5db6a7 with .bandit.yaml (B112 x7, B606, B605, B311, B406, B101), bandit 1.9.4 installed this window; baselines 11 at 12a7caf and 10 at 3f62ef4, so one more than the last baseline",
-   "suite": "started, did not finish inside 95s, no result",
+   "example_sweep": "COMPLETE 2008 of 2008 rows at a0ead46, 2006 ok, 2 timed out at the 10s per-row budget",
+   "rerun_fails": "2 of 2 rescued at a 120s budget (419-ical-rrule-lite.apl 11.73s, 617-hyperloglog.apl 3.412s), 0 still failing",
+   "import_census": "not run",
+   "pip_check": "see pip_check field",
+   "bandit": "not run",
+   "suite": "not run",
    "shadowing": "not run",
    "dist_info_census": "not run",
    "delta_installs": "not run",
-   "fresh_install": "not run",
-   "example_sweep": "partial 1129 of 2008 rows at a5db6a7, 1108 ok, 21 timeouts queued for a 120s rerun"
+   "fresh_install": "not run"
   }
  }
 }
