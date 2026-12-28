@@ -10,7 +10,7 @@ Shell commands, JSON and snippets that need files, input or a local project
 file get no button, because the browser can't run them.
 Needs the `markdown` package: pip install markdown
 """
-import base64, html, os, re, sys
+import base64, html, json, os, re, sys
 import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,6 +43,59 @@ border:1px solid #12301f;border-radius:10px;max-height:60vh;overflow:auto;z-inde
 .search .results a b{display:block;font-size:.85rem;color:var(--dim)}
 .search .results a:hover{background:#0f261a}
 """
+
+CATALOG_URL = "https://raw.githubusercontent.com/AmmarBasha2011/APL/main/data/libraries.json"
+EXAMPLES_URL = "https://raw.githubusercontent.com/AmmarBasha2011/APL-Examples/main/index.json"
+CATALOG_PATHS = [os.path.join(ROOT, "apl", "data", "libraries.json"),
+                 os.path.join(ROOT, os.pardir, "APL", "data", "libraries.json")]
+EXAMPLES_PATHS = [os.path.join(ROOT, "apl-examples", "index.json"),
+                  os.path.join(ROOT, os.pardir, "APL-Examples", "index.json")]
+
+
+def _read_json(path):
+    try:
+        with open(path, encoding="utf-8") as handle:
+            return json.load(handle)
+    except (OSError, ValueError):
+        return None
+
+
+def _fetch_json(url):
+    import urllib.request
+    try:
+        with urllib.request.urlopen(url, timeout=20) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except Exception:  # noqa: BLE001 - الشعار بيتشال لو الرقم مش معروف
+        return None
+
+
+def counts():
+    """أرقام الصفحات اللي بتتغير كل يوم، من مصادرها مش مكتوبة بالإيد.
+
+    المكتبات من كتالوج APL (data/libraries.json)، والأمثلة من index.json بتاع
+    APL-Examples. البناء بيجيبهم من الشيك أوت أو من الشبكة، ولو الاتنين فشلوا
+    الشعار بيتشال من الصفحة بدل ما يتكتب رقم قديم.
+    """
+    catalog = next((d for d in (_read_json(p) for p in CATALOG_PATHS) if d), None) or _fetch_json(CATALOG_URL)
+    examples = next((d for d in (_read_json(p) for p in EXAMPLES_PATHS) if d), None) or _fetch_json(EXAMPLES_URL)
+    found = {"{{عدد-المكتبات}}": len(catalog) if isinstance(catalog, list) else None,
+             "{{عدد-الأمثلة}}": len(examples) if isinstance(examples, list) else None}
+    for token, value in found.items():
+        if value is None:
+            print("تنبيه: %s مش معروف، بيتشال من الصفحة" % token, file=sys.stderr)
+    return found
+
+
+def fill_counts(text, found):
+    for token, value in found.items():
+        # الشعار لوحده في نص أو في عنوان: لو الرقم مش معروف بيتشال ومعاه أقواسه
+        if value is None:
+            text = text.replace("(%s)" % token, "")
+            text = text.replace(token, "")
+        else:
+            text = text.replace(token, str(value))
+    return text
+
 
 def try_link(code):
     raw = base64.urlsafe_b64encode(code.encode("utf-8")).decode().rstrip("=")
@@ -167,13 +220,14 @@ def main():
     total = 0
     index = []
     jobs = [("index", os.path.join(ROOT, "README.md"))] + [(n, os.path.join(ROOT, "docs", n + ".md")) for n in all_names]
+    found = counts()
     for name, path in jobs:
-        src = open(path, encoding="utf-8").read()
+        src = fill_counts(open(path, encoding="utf-8").read(), found)
         title = (re.match(r"#\s*(.+)", src) or [None, name])[1]
         page, n = render(src, title, names, buttons=not name.startswith("lib-"))
         open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8").write(page)
         index.extend(sections(name, markdown.markdown(
-            open(path, encoding="utf-8").read(), extensions=["fenced_code", "tables", "toc"]), title))
+            src, extensions=["fenced_code", "tables", "toc"]), title))
         total += n
         print("%s.html: %d try buttons" % (name, n))
     with open(os.path.join(OUT, "search-index.json"), "w", encoding="utf-8") as handle:
