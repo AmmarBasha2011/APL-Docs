@@ -58,5 +58,15 @@
   "note": "Same night, PR branch tree before the merge: 2,008 rows, 2,006 ok, 2 rescued on a 120s rerun."
  },
  "main_head_at_publish": "d4c7a21",
- "note_on_head": "dc66012 was main from 14:18Z until 14:35Z; #886, #888, #891 and #884 landed after the sweep started, so this record is pinned to dc66012 and claims nothing about a later head."
+ "note_on_head": "dc66012 was main from 14:18Z until 14:35Z; #886, #888, #891 and #884 landed after the sweep started, so this record is pinned to dc66012 and claims nothing about a later head.",
+ "windows": [
+  {
+   "window": "2026-12-27 02:15 (Cairo)",
+   "status": "did not open - sandbox terminated x3",
+   "starts_failed": 3,
+   "note": "Two attempts in the 02:15 window and one retry at 03:12 all failed with 'Sandbox has already terminated'; the 23:00 probe before it also failed. Night 2026-12-26 itself is published at dc66012 (2,008 of 2,008).",
+   "retry": "03:12 same night: dead again",
+   "recorded_at": "2026-12-28 02:30 Cairo, in the 2026-12-28 02:15 window"
+  }
+ ]
 }
