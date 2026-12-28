@@ -50,3 +50,37 @@ numbers came from a different invocation and cannot be compared with this one.
 Carry one baseline, not two.
 
 Ratchet: above 13 fails the night. Do not widen .bandit.yaml skips; fix code.
+
+## A cold box records timeouts that are not timeouts (measured 2026-12-28)
+
+After a rebuild or a long pause, the first run that uses the transpile index pays
+to build it: over 60 seconds, long enough to be killed by a 120-second call and
+long enough to be recorded as a row timeout. The second run takes about 5
+seconds. Warm the box with one throwaway run before any timed measurement, and
+never read a first-run timeout on a freshly started box as a slow program.
+
+Measured at 154f053 with 7,017 installed libraries: first run of
+`tests/cases/01_basics.apl` killed at 60s, the next run 5.06s with the index,
+10.8s with APL_NO_CACHE=1.
+
+## The catalog is ahead of the store (2026-12-28)
+
+The repository catalog holds 8,456 libraries (after #917, wave 3) while the
+installed store `nightly-2026-12-10/env/libraries` holds 7,017. Every number a
+sweep reports is measured against the 7,017 that are installed, so 1,439
+catalog entries are neither installed nor exercised. A sweep that says "2,008 of
+2,008" says nothing about those 1,439. Install them (the delta-install stage)
+before claiming the catalog is verified.
+
+## Bandit's baseline moves when a PR adds a finding (2026-12-28)
+
+Night 2026-12-27 measured 14 findings at 154f053 against the 13 baseline set at
+7429454. The extra one is `core/runner/inline_replacer.py:129`, the deliberate
+`except Exception: continue` in `_warn_about_broken_libraries` that #882 added:
+its job is to keep one broken library from stopping the whole run. It needs a
+`nosec` with that reason written next to it, not a re-baseline.
+
+The gate lesson is separate and bigger: a PR can land a new bandit finding
+because nothing compares the PR's count against the baseline at merge time. The
+count is only checked by a nightly that runs hours later, and a night that goes
+from 13 to 14 is then a failed night for a reason nobody chose.
