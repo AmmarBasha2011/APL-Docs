@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة whisper_ctranslate2
 
 مكتبة whisper_ctranslate2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `whisper_ctranslate2`.

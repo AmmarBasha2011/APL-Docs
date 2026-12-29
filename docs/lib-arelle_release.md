@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arelle_release
 
 مكتبة arelle للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arelle`.

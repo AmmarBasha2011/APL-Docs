@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة claude_code_sdk
 
 مكتبة claude_code_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `claude_code_sdk`.

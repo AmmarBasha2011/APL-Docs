@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langchain_tests
 
 مكتبة langchain_tests للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_tests`.

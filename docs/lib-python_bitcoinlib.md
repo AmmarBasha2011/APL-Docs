@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_bitcoinlib
 
 مكتبة bitcoin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bitcoin`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jupyterhub
 
 مكتبة jupyterhub للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jupyterhub`.

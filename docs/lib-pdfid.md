@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pdfid
 
 مكتبة pdfid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdfid`.

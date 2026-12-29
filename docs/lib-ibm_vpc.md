@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ibm_vpc
 
 مكتبة ibm_vpc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ibm_vpc`.

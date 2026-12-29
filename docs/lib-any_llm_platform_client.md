@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة any_llm_platform_client
 
 مكتبة any_llm_platform_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `any_llm_platform_client`.

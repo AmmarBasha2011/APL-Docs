@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nucliadb_utils
 
 مكتبة nucliadb_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nucliadb_utils`.

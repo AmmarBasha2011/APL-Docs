@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة more_click
 
 مكتبة more_click للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `more_click`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aiohttp_xmlrpc
 
 مكتبة aiohttp_xmlrpc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiohttp_xmlrpc`.

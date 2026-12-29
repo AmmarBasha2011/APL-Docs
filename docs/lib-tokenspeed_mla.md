@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tokenspeed_mla
 
 مكتبة tokenspeed_mla للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tokenspeed_mla`.

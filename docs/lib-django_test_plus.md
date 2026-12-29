@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_test_plus
 
 مكتبة test_plus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `test_plus`.

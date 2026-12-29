@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة subagents_pydantic_ai
 
 مكتبة subagents_pydantic_ai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `subagents_pydantic_ai`.

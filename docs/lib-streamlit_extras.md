@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة streamlit_extras
 
 مكتبة streamlit_extras للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `streamlit_extras`.

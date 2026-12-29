@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة contentful_management
 
 مكتبة contentful_management للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `contentful_management`.

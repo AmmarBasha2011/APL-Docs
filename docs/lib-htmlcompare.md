@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة htmlcompare
 
 مكتبة htmlcompare للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `htmlcompare`.

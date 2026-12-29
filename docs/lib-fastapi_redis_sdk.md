@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fastapi_redis_sdk
 
 مكتبة redis_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redis_fastapi`.

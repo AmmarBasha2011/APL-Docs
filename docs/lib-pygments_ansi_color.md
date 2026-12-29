@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pygments_ansi_color
 
 مكتبة pygments_ansi_color للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pygments_ansi_color`.

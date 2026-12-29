@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة type_lens
 
 مكتبة type_lens للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `type_lens`.

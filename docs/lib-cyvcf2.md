@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cyvcf2
 
 مكتبة cyvcf2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cyvcf2`.

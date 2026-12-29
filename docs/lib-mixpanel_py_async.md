@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mixpanel_py_async
 
 مكتبة mixpanel_async للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mixpanel_async`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sqlalchemy_declarative_extensions
 
 مكتبة sqlalchemy_declarative_extensions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_declarative_extensions`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prometheus_async
 
 مكتبة prometheus_async للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prometheus_async`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyimg4
 
 مكتبة pyimg4 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyimg4`.

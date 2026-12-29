@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة diskcache_community
 
 مكتبة diskcache_community للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diskcache_community`.

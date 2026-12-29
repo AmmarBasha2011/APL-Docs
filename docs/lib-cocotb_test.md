@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cocotb_test
 
 مكتبة cocotb_test للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cocotb_test`.

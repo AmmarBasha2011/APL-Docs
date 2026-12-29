@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة solcast
 
 مكتبة solcast للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `solcast`.

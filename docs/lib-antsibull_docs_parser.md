@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة antsibull_docs_parser
 
 مكتبة antsibull_docs_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `antsibull_docs_parser`.

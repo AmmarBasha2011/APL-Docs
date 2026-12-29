@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة govuk_bank_holidays
 
 مكتبة govuk_bank_holidays للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `govuk_bank_holidays`.

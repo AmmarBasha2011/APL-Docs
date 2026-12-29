@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة logging_tree
 
 مكتبة logging_tree للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `logging_tree`.

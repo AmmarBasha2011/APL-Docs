@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة esp_idf_sbom
 
 مكتبة esp_idf_sbom للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `esp_idf_sbom`.

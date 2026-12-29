@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة otio_aaf_adapter
 
 مكتبة otio_aaf_adapter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `otio_aaf_adapter`.

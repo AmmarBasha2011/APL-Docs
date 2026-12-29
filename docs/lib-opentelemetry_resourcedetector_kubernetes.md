@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة opentelemetry_resourcedetector_kubernetes
 
 مكتبة opentelemetry_resourcedetector_kubernetes للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opentelemetry_resourcedetector_kubernetes`.

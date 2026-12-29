@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة amplitude_experiment
 
 مكتبة amplitude_experiment للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `amplitude_experiment`.

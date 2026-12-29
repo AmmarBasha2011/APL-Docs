@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aws_lambda_builders
 
 مكتبة aws_lambda_builders للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aws_lambda_builders`.

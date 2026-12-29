@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ezsnmp_data_logger
 
 مكتبة ezsnmp_data_logger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ezsnmp_data_logger`.

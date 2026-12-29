@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pint_pandas
 
 مكتبة pint_pandas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pint_pandas`.

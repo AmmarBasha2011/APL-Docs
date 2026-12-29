@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة infini_gram
 
 مكتبة infini_gram للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `infini_gram`.

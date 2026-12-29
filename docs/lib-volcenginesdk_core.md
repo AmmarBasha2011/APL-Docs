@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة volcenginesdk_core
 
 مكتبة volcenginesdkcore للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `volcenginesdkcore`.

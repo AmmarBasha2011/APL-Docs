@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة commit_check
 
 مكتبة commit_check للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `commit_check`.

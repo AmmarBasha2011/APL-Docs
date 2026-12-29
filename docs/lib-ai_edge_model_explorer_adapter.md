@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ai_edge_model_explorer_adapter
 
 مكتبة ai_edge_model_explorer_adapter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ai_edge_model_explorer_adapter`.

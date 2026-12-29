@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة segmentation_models_pytorch
 
 مكتبة segmentation_models_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `segmentation_models_pytorch`.

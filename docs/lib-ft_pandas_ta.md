@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ft_pandas_ta
 
 مكتبة pandas_ta للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pandas_ta`.

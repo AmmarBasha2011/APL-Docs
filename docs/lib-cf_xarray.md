@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cf_xarray
 
 مكتبة cf_xarray للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cf_xarray`.

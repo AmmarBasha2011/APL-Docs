@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tatsu_lts
 
 مكتبة tatsu للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tatsu`.

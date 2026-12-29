@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة trec_car_tools
 
 مكتبة trec_car للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `trec_car`.

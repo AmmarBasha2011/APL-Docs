@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة certbot_dns_cpanel
 
 مكتبة certbot_dns_cpanel للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `certbot_dns_cpanel`.

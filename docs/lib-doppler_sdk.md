@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة doppler_sdk
 
 مكتبة dopplersdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dopplersdk`.

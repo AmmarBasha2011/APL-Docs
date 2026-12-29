@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lovely_numpy
 
 مكتبة lovely_numpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lovely_numpy`.

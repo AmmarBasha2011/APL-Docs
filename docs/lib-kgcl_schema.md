@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kgcl_schema
 
 مكتبة kgcl_schema للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kgcl_schema`.

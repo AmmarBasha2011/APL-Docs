@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mo_dots
 
 مكتبة mo_dots للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mo_dots`.

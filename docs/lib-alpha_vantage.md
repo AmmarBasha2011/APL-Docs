@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة alpha_vantage
 
 مكتبة alpha_vantage للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alpha_vantage`.

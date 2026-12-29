@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة panda3d_gltf
 
 مكتبة gltf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gltf`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة twitter_ads
 
 مكتبة twitter_ads للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `twitter_ads`.

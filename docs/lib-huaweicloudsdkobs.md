@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة huaweicloudsdkobs
 
 مكتبة huaweicloudsdkobs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `huaweicloudsdkobs`.

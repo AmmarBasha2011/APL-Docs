@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytest_durations
 
 مكتبة pytest_durations للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_durations`.

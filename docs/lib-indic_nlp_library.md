@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة indic_nlp_library
 
 مكتبة indicnlp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `indicnlp`.

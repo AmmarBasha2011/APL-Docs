@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_json_config
 
 مكتبة python_json_config للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `python_json_config`.

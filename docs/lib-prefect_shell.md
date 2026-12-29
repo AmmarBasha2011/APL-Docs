@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prefect_shell
 
 مكتبة prefect_shell للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prefect_shell`.

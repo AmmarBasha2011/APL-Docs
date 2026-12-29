@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة casbin_async_sqlalchemy_adapter
 
 مكتبة casbin_async_sqlalchemy_adapter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `casbin_async_sqlalchemy_adapter`.

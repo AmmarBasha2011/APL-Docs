@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة docstr_coverage
 
 مكتبة docstr_coverage للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docstr_coverage`.

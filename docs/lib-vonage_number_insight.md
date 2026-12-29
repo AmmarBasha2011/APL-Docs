@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة vonage_number_insight
 
 مكتبة vonage_number_insight للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vonage_number_insight`.

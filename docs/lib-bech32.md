@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bech32
 
 مكتبة bech32 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bech32`.

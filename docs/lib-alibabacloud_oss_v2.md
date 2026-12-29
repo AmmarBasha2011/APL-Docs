@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة alibabacloud_oss_v2
 
 مكتبة alibabacloud_oss_v2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_oss_v2`.

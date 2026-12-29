@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_logstash_async
 
 مكتبة logstash_async للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `logstash_async`.

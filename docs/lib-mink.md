@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mink
 
 مكتبة mink للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mink`.

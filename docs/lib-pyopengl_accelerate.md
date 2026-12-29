@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyopengl_accelerate
 
 مكتبة OpenGL_accelerate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `OpenGL_accelerate`.

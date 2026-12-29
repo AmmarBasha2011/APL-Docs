@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة business_rules
 
 مكتبة business_rules للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `business_rules`.

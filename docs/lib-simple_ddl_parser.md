@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة simple_ddl_parser
 
 مكتبة simple_ddl_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simple_ddl_parser`.

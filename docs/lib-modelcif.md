@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة modelcif
 
 مكتبة modelcif للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `modelcif`.

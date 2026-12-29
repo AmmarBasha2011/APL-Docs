@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة casparser_isin
 
 مكتبة casparser_isin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `casparser_isin`.

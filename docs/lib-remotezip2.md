@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة remotezip2
 
 مكتبة remotezip2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `remotezip2`.

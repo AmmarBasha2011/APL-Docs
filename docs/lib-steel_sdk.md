@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة steel_sdk
 
 مكتبة steel للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `steel`.

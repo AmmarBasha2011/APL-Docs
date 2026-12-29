@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة py_expression_eval
 
 مكتبة py_expression_eval للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py_expression_eval`.

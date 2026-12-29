@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mollie_api_python
 
 مكتبة mollie للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mollie`.

@@ -1,4 +1,4 @@
-Last updated: 2026-12-30
+Last updated: 2026-12-28
 
 # APL-Docs — التوثيق الرسمي للغة APL
 

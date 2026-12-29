@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ols_client
 
 مكتبة ols_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ols_client`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة clickhouse_migrations
 
 مكتبة clickhouse_migrations للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clickhouse_migrations`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyap2
 
 مكتبة pyap للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyap`.

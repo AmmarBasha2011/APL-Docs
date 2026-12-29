@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة onnxruntime_extensions
 
 مكتبة onnxruntime_extensions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `onnxruntime_extensions`.

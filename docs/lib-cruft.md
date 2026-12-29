@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cruft
 
 مكتبة cruft للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cruft`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jupyter_packaging
 
 مكتبة jupyter_packaging للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jupyter_packaging`.

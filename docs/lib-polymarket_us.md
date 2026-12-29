@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة polymarket_us
 
 مكتبة polymarket_us للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `polymarket_us`.

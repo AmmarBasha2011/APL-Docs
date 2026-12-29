@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyexcel_xlsx
 
 مكتبة pyexcel_xlsx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyexcel_xlsx`.

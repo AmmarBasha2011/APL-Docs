@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة amazon_braket_sdk
 
 مكتبة braket للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `braket`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة combo_lock
 
 مكتبة combo_lock للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `combo_lock`.

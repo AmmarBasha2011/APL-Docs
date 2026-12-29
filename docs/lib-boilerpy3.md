@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة boilerpy3
 
 مكتبة boilerpy3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `boilerpy3`.

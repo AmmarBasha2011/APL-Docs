@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة allure_behave
 
 مكتبة allure_behave للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `allure_behave`.

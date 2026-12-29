@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة alibabacloud_credentials_api
 
 مكتبة alibabacloud_credentials_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_credentials_api`.

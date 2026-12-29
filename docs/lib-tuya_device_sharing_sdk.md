@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tuya_device_sharing_sdk
 
 مكتبة tuya_sharing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tuya_sharing`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة asyncore_wsgi
 
 مكتبة asyncore_wsgi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asyncore_wsgi`.

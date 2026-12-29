@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة metatensor_core
 
 مكتبة metatensor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `metatensor`.

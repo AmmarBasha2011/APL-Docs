@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة scaleway_core
 
 مكتبة scaleway_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scaleway_core`.

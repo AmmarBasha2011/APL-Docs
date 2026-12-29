@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة openviking_sdk
 
 مكتبة openviking_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openviking_sdk`.

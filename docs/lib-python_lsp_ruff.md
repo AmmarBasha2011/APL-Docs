@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_lsp_ruff
 
 مكتبة pylsp_ruff للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pylsp_ruff`.

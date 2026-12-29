@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mne_bids
 
 مكتبة mne_bids للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mne_bids`.

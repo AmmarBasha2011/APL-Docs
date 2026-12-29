@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة t61codec
 
 مكتبة t61codec للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `t61codec`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة stable_ts
 
 مكتبة stable_whisper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stable_whisper`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xdrlib3
 
 مكتبة xdrlib3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xdrlib3`.

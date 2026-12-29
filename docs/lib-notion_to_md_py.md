@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة notion_to_md_py
 
 مكتبة notion_to_md للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `notion_to_md`.

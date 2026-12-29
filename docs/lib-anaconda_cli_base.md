@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة anaconda_cli_base
 
 مكتبة anaconda_cli_base للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `anaconda_cli_base`.

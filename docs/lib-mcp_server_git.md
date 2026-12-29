@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mcp_server_git
 
 مكتبة mcp_server_git للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_server_git`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rdflib_turbo
 
 مكتبة rdflib_turbo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rdflib_turbo`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gymnasium_robotics
 
 مكتبة gymnasium_robotics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gymnasium_robotics`.

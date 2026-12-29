@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة anls_star
 
 مكتبة anls_star للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `anls_star`.

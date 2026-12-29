@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cu2qu
 
 مكتبة cu2qu للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cu2qu`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة launchdarkly_server_sdk_ai
 
 مكتبة ldai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ldai`.

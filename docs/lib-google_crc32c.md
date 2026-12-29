@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة google_crc32c
 
 مكتبة google_crc32c للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google_crc32c`.

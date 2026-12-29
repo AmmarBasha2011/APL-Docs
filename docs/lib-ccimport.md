@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ccimport
 
 مكتبة ccimport للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ccimport`.

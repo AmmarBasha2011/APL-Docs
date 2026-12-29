@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة solc_select
 
 مكتبة solc_select للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `solc_select`.

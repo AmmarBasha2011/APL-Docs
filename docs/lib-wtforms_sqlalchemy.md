@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wtforms_sqlalchemy
 
 مكتبة wtforms_sqlalchemy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wtforms_sqlalchemy`.

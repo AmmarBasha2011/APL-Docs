@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agent_governance_toolkit
 
 مكتبة agent_compliance للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agent_compliance`.

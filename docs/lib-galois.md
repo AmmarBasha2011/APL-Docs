@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة galois
 
 مكتبة galois للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `galois`.

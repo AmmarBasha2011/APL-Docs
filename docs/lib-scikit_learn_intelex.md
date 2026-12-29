@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة scikit_learn_intelex
 
 مكتبة daal4py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `daal4py`.

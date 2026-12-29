@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytest_sugar
 
 مكتبة pytest_sugar للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_sugar`.

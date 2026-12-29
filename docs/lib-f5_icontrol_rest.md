@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة f5_icontrol_rest
 
 مكتبة icontrol للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `icontrol`.

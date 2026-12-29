@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bootstrap_flask
 
 مكتبة flask_bootstrap للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_bootstrap`.

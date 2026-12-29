@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة datastar_py
 
 مكتبة datastar_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datastar_py`.

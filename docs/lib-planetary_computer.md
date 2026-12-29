@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة planetary_computer
 
 مكتبة planetary_computer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `planetary_computer`.

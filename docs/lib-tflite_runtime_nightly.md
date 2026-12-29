@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tflite_runtime_nightly
 
 مكتبة tflite_runtime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tflite_runtime`.

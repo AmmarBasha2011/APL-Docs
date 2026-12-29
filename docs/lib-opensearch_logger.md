@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة opensearch_logger
 
 مكتبة opensearch_logger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opensearch_logger`.

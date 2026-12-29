@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة comfy_agent
 
 مكتبة comfy_agent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `comfy_agent`.

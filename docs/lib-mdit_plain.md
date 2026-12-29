@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mdit_plain
 
 مكتبة mdit_plain للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mdit_plain`.

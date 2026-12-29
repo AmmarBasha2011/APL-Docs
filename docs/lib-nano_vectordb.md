@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nano_vectordb
 
 مكتبة nano_vectordb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nano_vectordb`.

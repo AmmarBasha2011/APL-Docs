@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة client_signals
 
 مكتبة client_signals للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `client_signals`.

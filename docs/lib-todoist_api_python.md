@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة todoist_api_python
 
 مكتبة todoist_api_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `todoist_api_python`.

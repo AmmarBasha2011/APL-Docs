@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flask_pydantic
 
 مكتبة flask_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_pydantic`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة diffsol_jax
 
 مكتبة diffsol_jax للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diffsol_jax`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wait_for_it
 
 مكتبة wait_for_it للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wait_for_it`.

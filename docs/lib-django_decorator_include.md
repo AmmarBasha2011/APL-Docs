@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_decorator_include
 
 مكتبة decorator_include للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `decorator_include`.

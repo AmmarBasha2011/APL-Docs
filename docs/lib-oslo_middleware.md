@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة oslo_middleware
 
 مكتبة oslo_middleware للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `oslo_middleware`.

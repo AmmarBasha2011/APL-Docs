@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة universal_analytics_python3
 
 مكتبة universal_analytics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `universal_analytics`.

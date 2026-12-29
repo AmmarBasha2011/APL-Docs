@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bittensor_drand
 
 مكتبة bittensor_drand للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bittensor_drand`.

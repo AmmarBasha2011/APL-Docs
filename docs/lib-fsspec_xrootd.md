@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fsspec_xrootd
 
 مكتبة fsspec_xrootd للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fsspec_xrootd`.

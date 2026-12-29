@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dex_retargeting
 
 مكتبة dex_retargeting للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dex_retargeting`.

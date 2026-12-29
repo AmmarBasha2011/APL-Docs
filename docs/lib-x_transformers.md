@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة x_transformers
 
 مكتبة x_transformers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `x_transformers`.

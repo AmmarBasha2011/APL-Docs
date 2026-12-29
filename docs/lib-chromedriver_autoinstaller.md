@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chromedriver_autoinstaller
 
 مكتبة chromedriver_autoinstaller للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chromedriver_autoinstaller`.

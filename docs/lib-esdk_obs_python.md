@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة esdk_obs_python
 
 مكتبة obs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `obs`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cirq_web
 
 مكتبة cirq_web للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cirq_web`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة drf_extra_fields
 
 مكتبة drf_extra_fields للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `drf_extra_fields`.

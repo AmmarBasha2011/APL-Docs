@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_anvil
 
 مكتبة python_anvil للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `python_anvil`.

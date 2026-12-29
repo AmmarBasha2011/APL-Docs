@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة openfeature_provider_ofrep
 
 مكتبة openfeature للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openfeature`.

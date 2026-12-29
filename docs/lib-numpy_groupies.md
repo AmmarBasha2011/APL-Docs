@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة numpy_groupies
 
 مكتبة numpy_groupies للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `numpy_groupies`.

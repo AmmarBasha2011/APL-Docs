@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة docx2python
 
 مكتبة docx2python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docx2python`.

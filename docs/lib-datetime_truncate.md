@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة datetime_truncate
 
 مكتبة datetime_truncate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datetime_truncate`.

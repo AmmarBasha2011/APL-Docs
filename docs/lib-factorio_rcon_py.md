@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة factorio_rcon_py
 
 مكتبة factorio_rcon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `factorio_rcon`.

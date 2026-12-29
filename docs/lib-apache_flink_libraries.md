@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة apache_flink_libraries
 
 مكتبة pyflink للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyflink`.

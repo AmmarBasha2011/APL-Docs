@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة requests_http_signature
 
 مكتبة requests_http_signature للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `requests_http_signature`.

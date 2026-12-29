@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dicomweb_client
 
 مكتبة dicomweb_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dicomweb_client`.

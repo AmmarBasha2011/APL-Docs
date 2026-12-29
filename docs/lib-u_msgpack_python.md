@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة u_msgpack_python
 
 مكتبة umsgpack للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `umsgpack`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cassio
 
 مكتبة cassio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cassio`.

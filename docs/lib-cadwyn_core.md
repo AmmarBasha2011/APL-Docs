@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cadwyn_core
 
 مكتبة cadwyn_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cadwyn_core`.

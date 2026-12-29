@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة pyfiglet
 
 كتابة نصوص كبيرة بحروف ASCII.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة func_args
 
 مكتبة func_args للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `func_args`.

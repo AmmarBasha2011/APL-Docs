@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sb3_contrib
 
 مكتبة sb3_contrib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sb3_contrib`.

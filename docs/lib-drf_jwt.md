@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة drf_jwt
 
 مكتبة rest_framework_jwt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rest_framework_jwt`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة parametrize_from_file
 
 مكتبة parametrize_from_file للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `parametrize_from_file`.

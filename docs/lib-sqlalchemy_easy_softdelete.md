@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sqlalchemy_easy_softdelete
 
 مكتبة sqlalchemy_easy_softdelete للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_easy_softdelete`.

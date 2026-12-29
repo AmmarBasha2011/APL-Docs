@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sqlalchemy_vertica_python
 
 مكتبة sqla_vertica_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqla_vertica_python`.

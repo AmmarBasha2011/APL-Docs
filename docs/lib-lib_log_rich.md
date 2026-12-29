@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lib_log_rich
 
 مكتبة lib_log_rich للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lib_log_rich`.

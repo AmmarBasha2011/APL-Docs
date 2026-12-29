@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة conda_pack
 
 مكتبة conda_pack للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conda_pack`.

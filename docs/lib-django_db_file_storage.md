@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_db_file_storage
 
 مكتبة db_file_storage للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `db_file_storage`.

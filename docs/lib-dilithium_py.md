@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dilithium_py
 
 مكتبة dilithium_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dilithium_py`.

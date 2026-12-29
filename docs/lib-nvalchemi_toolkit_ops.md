@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nvalchemi_toolkit_ops
 
 مكتبة nvalchemiops للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nvalchemiops`.

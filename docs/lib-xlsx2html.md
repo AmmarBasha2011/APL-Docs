@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xlsx2html
 
 مكتبة xlsx2html للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xlsx2html`.

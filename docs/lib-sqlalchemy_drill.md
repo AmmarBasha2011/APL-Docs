@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sqlalchemy_drill
 
 مكتبة sqlalchemy_drill للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_drill`.

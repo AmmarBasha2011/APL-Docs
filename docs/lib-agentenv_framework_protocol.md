@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agentenv_framework_protocol
 
 مكتبة agentenv_protocol للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agentenv_protocol`.

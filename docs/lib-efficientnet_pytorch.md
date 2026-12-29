@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة efficientnet_pytorch
 
 مكتبة efficientnet_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `efficientnet_pytorch`.

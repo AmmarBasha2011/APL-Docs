@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة maturin_import_hook
 
 مكتبة maturin_import_hook للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `maturin_import_hook`.

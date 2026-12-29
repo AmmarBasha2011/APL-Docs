@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gibberish_detector
 
 مكتبة gibberish_detector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gibberish_detector`.

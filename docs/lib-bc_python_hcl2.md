@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bc_python_hcl2
 
 مكتبة hcl2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hcl2`.

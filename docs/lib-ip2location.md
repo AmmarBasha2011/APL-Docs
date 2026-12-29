@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ip2location
 
 مكتبة IP2Location للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `IP2Location`.

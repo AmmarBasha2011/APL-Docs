@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة slack_types
 
 مكتبة slack_types للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `slack_types`.

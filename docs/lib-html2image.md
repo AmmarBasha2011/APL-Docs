@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة html2image
 
 مكتبة html2image للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `html2image`.

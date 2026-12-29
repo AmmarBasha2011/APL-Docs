@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة clangd_tidy
 
 مكتبة clangd_tidy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clangd_tidy`.

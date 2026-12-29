@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocstrings_python_legacy
 
 مكتبة mkdocstrings_handlers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocstrings_handlers`.

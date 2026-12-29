@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flux_local
 
 مكتبة flux_local للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flux_local`.

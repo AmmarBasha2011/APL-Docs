@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyyaml_cp315
 
 مكتبة yaml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yaml`.

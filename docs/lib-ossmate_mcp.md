@@ -1,3 +1,5 @@
+Last updated: 2026-12-09
+
 # مكتبة ossmate_mcp
 
 مكتبة ossmate_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ossmate_mcp`.

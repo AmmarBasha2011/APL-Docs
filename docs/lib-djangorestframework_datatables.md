@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة djangorestframework_datatables
 
 مكتبة rest_framework_datatables للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rest_framework_datatables`.

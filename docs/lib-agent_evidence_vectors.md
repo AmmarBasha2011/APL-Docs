@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agent_evidence_vectors
 
 مكتبة agent_evidence_vectors للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agent_evidence_vectors`.

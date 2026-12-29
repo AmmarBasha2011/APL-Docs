@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة async_stripe
 
 مكتبة async_stripe للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `async_stripe`.

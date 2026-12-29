@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة boss_agent_cli
 
 مكتبة boss_agent_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `boss_agent_cli`.

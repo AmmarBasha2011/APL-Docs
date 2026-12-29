@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_incidentio_client
 
 مكتبة incident_io_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `incident_io_client`.

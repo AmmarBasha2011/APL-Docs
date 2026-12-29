@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mpi4py
 
 مكتبة mpi4py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mpi4py`.

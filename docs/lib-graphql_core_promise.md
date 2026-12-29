@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة graphql_core_promise
 
 مكتبة graphql_core_promise للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `graphql_core_promise`.

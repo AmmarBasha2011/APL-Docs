@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة textwrap3
 
 مكتبة textwrap3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `textwrap3`.

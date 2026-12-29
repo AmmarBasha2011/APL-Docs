@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة loki_logger_handler
 
 مكتبة loki_logger_handler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `loki_logger_handler`.

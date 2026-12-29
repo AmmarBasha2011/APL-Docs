@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cyberwave_geometry
 
 مكتبة cyberwave_geometry للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cyberwave_geometry`.

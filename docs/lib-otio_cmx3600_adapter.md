@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة otio_cmx3600_adapter
 
 مكتبة otio_cmx3600_adapter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `otio_cmx3600_adapter`.

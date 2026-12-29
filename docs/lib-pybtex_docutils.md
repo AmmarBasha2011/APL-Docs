@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pybtex_docutils
 
 مكتبة pybtex_docutils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pybtex_docutils`.

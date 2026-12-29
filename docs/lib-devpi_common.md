@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة devpi_common
 
 مكتبة devpi_common للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `devpi_common`.

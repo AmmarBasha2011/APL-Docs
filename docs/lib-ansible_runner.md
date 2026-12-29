@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ansible_runner
 
 مكتبة ansible_runner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ansible_runner`.

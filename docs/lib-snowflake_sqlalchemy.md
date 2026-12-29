@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة snowflake_sqlalchemy
 
 مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `snowflake`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mastodon_py
 
 مكتبة mastodon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mastodon`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة times
 
 مكتبة times للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `times`.

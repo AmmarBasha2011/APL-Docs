@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة piecewise_rational
 
 مكتبة piecewise_rational للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `piecewise_rational`.
