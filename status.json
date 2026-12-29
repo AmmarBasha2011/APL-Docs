@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "tested_sha": "154f053",
+ "date": "2026-12-28",
+ "tested_sha": "8060846",
  "tested_catalog": null,
  "coverage_mode": "delta",
  "carried_from": null,
@@ -23,20 +23,20 @@
  "broken_library_code": [],
  "broken_note": "",
  "conflicts": [],
- "verified_at": "2026-12-28T03:35:28+02:00",
- "apl_sha": "154f053",
+ "verified_at": "2026-12-29T03:35:28+02:00",
+ "apl_sha": "8060846",
  "coverage": "partial",
- "note": "Night 2026-12-27 at 154f053: swept, not done. 2,008 of 2,008 examples pass at 154f053 (2,008 inside the 10s sweep). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-26 at dc66012, 2,008 of 2,008 examples passed.",
- "coverage_note": "Example sweep at 154f053: 2008 of 2008 examples pass (2008 inside the 10s sweep, 0 rescued by a solo 120s rerun, 0 rows recovered from a gap). Import census: not run this night. bandit: 14 findings at 154f053 with the canonical command (B112 x9, B311 x2, B406, B605, B606) against the 13 baseline at 7429454. The extra one is core/runner/inline_replacer.py:129, the deliberate 'except Exception: continue' in _warn_about_broken_libraries added by #882; it needs a nosec with that reason. Above the baseline, so by the ratchet this night is failed.. suite: 0 FAIL, 26/26 passed, 1 SKIP (مساعد with no .out) in 105s at 154f053. It passes but is over its ~72s documented budget: a finding.. Not run this night: import_census, shadowing, dist_info_census, fresh_install. Night 2026-12-26 at dc66012 is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto 154f053.",
+ "note": "Night 2026-12-28 at 8060846: swept, not done. 2,008 of 2,008 examples pass at 8060846 (2,008 inside the 10s sweep). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-27 at 154f053, 2,008 of 2,008 examples passed.",
+ "coverage_note": "Example sweep at 8060846: 2008 of 2008 examples pass (2008 inside the 10s sweep, 0 rescued by a solo 120s rerun, 0 rows recovered from a gap). Import census: not run this night. bandit: 13 findings at 8060846 with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454. The nosec added in 9126753 holds, so this night clears the ratchet.. suite: 0 FAIL, 26/26 passed, 1 SKIP (مساعد with no .out) in 100s at 8060846. Over the ~72s documented budget: a finding, second night running.. Not run this night: import_census, shadowing, dist_info_census, fresh_install. Night 2026-12-27 at 154f053 is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto 8060846.",
  "swept_not_done": true,
  "stages": {
-  "example_sweep": "COMPLETE 2008 of 2008 rows at 154f053, 2008 ok, 0 timed out at the 10s budget",
-  "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد with no .out) in 105s at 154f053. It passes but is over its ~72s documented budget: a finding.",
-  "bandit": "14 findings at 154f053 with the canonical command (B112 x9, B311 x2, B406, B605, B606) against the 13 baseline at 7429454. The extra one is core/runner/inline_replacer.py:129, the deliberate 'except Exception: continue' in _warn_about_broken_libraries added by #882; it needs a nosec with that reason. Above the baseline, so by the ratchet this night is failed.",
+  "example_sweep": "COMPLETE 2008 of 2008 rows at 8060846, 2008 ok, 0 timed out at the 10s budget",
+  "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد with no .out) in 100s at 8060846. Over the ~72s documented budget: a finding, second night running.",
+  "bandit": "13 findings at 8060846 with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454. The nosec added in 9126753 holds, so this night clears the ratchet.",
   "import_census": "not run",
   "shadowing": "not run",
   "dist_info_census": "not run",
-  "delta_installs": "blocked: the repository catalog holds 8,456 libraries while the installed store holds 7,017, so 1,439 catalog entries are neither installed nor exercised by any row of this sweep",
+  "delta_installs": "blocked: the repository catalog holds 8,501 libraries while the installed store holds 7,017, so 1,484 catalog entries are neither installed nor exercised by any row of this sweep",
   "fresh_install": "not run"
  },
  "stages_not_run": [
@@ -46,11 +46,11 @@
   "fresh_install"
  ],
  "sweep": {
-  "branch": "origin/sweep-2026-12-27",
-  "record": "sweep/2026-12-27/night.json",
+  "branch": "origin/sweep-2026-12-28",
+  "record": "sweep/2026-12-28/night.json",
   "rows_files": {
    "rows": {
-    "path": "sweep/2026-12-27/rows.jsonl",
+    "path": "sweep/2026-12-28/rows.jsonl",
     "count": 2008
    },
    "warmup": {
@@ -78,7 +78,7 @@
   "rerun_rescued": 0,
   "gap_rows_recovered": 0,
   "warmup_rows": 0,
-  "within_1s": 577,
+  "within_1s": 495,
   "within_10s": 2008,
   "over_10s": 0,
   "complete": true,
@@ -124,28 +124,28 @@
   ]
  },
  "older_complete_sweep": {
-  "night": "2026-12-26",
-  "tested_sha": "dc66012",
+  "night": "2026-12-27",
+  "tested_sha": "154f053",
   "examples_pass": 2008,
   "examples_total": 2008,
-  "branch": "origin/sweep-2026-12-26",
-  "record_path": "sweep/2026-12-26/night.json",
-  "note": "Complete example sweep, published separately: it was measured at dc66012, so its counts are not mixed into 2026-12-27."
+  "branch": "origin/sweep-2026-12-27",
+  "record_path": "sweep/2026-12-27/night.json",
+  "note": "Complete example sweep, published separately: it was measured at 154f053, so its counts are not mixed into 2026-12-28."
  },
  "source": {
-  "branch": "origin/sweep-2026-12-27",
-  "record": "sweep/2026-12-27/night.json",
-  "commit": "78bedaa4ad8e3723d9b9b3786640225a3652388c",
-  "commit_subject": "2026-12-27 night.json",
-  "record_note": "Night 2026-12-27 = the 02:15 Cairo window of 2026-12-28 minus one day. Swept at 154f053, which was main when the window opened: all 2,008 example rows ran and all 2,008 pass, no row timed out. The suite is green (26/26, 1 SKIP) but takes 105s against a ~72s budget. Bandit measures 14 against the 13 baseline, the extra finding being the deliberate except-continue that #882 added, so this night does not clear the ratchet. The catalog is 1,439 libraries ahead of the installed store, so no row of this sweep says anything about those entries. The box needs its transpile index built once per rebuild: the first cached run exceeds 60s and the next one takes 5s, so a first-run timeout on a cold box is not a slow program.",
+  "branch": "origin/sweep-2026-12-28",
+  "record": "sweep/2026-12-28/night.json",
+  "commit": "d4817c71415c5a946cb0f6bbefc54971b3dc57b5",
+  "commit_subject": "2026-12-28 night.json",
+  "record_note": "Night 2026-12-28 = the 02:15 Cairo window of 2026-12-29 minus one day. Swept at 8060846, main when the window opened: all 2,008 example rows ran and all 2,008 pass, none timed out. Suite green (26/26, 1 SKIP) in 100s against a ~72s budget. Bandit measures 13, exactly the baseline, so the ratchet is clean for the first time since it was set. The catalog is 1,484 libraries ahead of the installed store, so nothing here says anything about those entries. The box's cold-start penalty is minutes, not one run: measure only after it is warm.",
   "stages_verbatim": {
-   "example_sweep": "COMPLETE 2008 of 2008 rows at 154f053, 2008 ok, 0 timed out at the 10s budget",
-   "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد with no .out) in 105s at 154f053. It passes but is over its ~72s documented budget: a finding.",
-   "bandit": "14 findings at 154f053 with the canonical command (B112 x9, B311 x2, B406, B605, B606) against the 13 baseline at 7429454. The extra one is core/runner/inline_replacer.py:129, the deliberate 'except Exception: continue' in _warn_about_broken_libraries added by #882; it needs a nosec with that reason. Above the baseline, so by the ratchet this night is failed.",
+   "example_sweep": "COMPLETE 2008 of 2008 rows at 8060846, 2008 ok, 0 timed out at the 10s budget",
+   "suite": "0 FAIL, 26/26 passed, 1 SKIP (مساعد with no .out) in 100s at 8060846. Over the ~72s documented budget: a finding, second night running.",
+   "bandit": "13 findings at 8060846 with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454. The nosec added in 9126753 holds, so this night clears the ratchet.",
    "import_census": "not run",
    "shadowing": "not run",
    "dist_info_census": "not run",
-   "delta_installs": "blocked: the repository catalog holds 8,456 libraries while the installed store holds 7,017, so 1,439 catalog entries are neither installed nor exercised by any row of this sweep",
+   "delta_installs": "blocked: the repository catalog holds 8,501 libraries while the installed store holds 7,017, so 1,484 catalog entries are neither installed nor exercised by any row of this sweep",
    "fresh_install": "not run"
   }
  }
