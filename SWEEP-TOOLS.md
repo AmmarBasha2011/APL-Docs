@@ -84,3 +84,16 @@ The gate lesson is separate and bigger: a PR can land a new bandit finding
 because nothing compares the PR's count against the baseline at merge time. The
 count is only checked by a nightly that runs hours later, and a night that goes
 from 13 to 14 is then a failed night for a reason nobody chose.
+
+### The cold penalty is bigger than one run (measured 2026-12-29)
+
+On a freshly started box the substitution pass of a library-using case took over
+100 seconds per run, and it stayed that way for the first several passes. Only
+after roughly eight minutes of full passes did the same case at the same commit
+drop to 4.0 seconds. Warming with one throwaway run is not enough.
+
+The proof that this is the box and not the code: with the box warm, a clean
+worktree at 154f053 measured 6.8s, at be19583 4.3s, at its parent 4.2s, at
+8f9f032 4.2s and at 8060846 4.0s, while the same 8060846 case had taken over
+100s minutes earlier. Bisect performance only after the box is warm, or every
+commit looks like a regression.
