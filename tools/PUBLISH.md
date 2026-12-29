@@ -1,3 +1,5 @@
+Last updated: 2026-12-30
+
 # Publishing the nightly status page
 
 The nightly writes a per-night record on `sweep-<night>` and nothing else. The
