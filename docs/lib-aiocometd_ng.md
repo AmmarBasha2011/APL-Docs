@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aiocometd_ng
 
 مكتبة aiocometd_ng للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiocometd_ng`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytorch_seed
 
 مكتبة pytorch_seed للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytorch_seed`.

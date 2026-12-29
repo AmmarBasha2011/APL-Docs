@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ssh2_python
 
 مكتبة ssh2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ssh2`.

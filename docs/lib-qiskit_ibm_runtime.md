@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة qiskit_ibm_runtime
 
 مكتبة qiskit_ibm_runtime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qiskit_ibm_runtime`.

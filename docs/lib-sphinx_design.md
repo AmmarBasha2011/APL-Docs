@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sphinx_design
 
 مكتبة sphinx_design للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinx_design`.

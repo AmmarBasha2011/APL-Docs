@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة office_oxide
 
 مكتبة office_oxide للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `office_oxide`.

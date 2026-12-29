@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة uefi_firmware
 
 مكتبة uefi_firmware للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `uefi_firmware`.

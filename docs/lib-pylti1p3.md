@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pylti1p3
 
 مكتبة pylti1p3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pylti1p3`.

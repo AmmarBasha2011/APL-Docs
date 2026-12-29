@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة osc_lib
 
 مكتبة osc_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `osc_lib`.

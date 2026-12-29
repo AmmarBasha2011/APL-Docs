@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة coherent_licensed
 
 مكتبة coherent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `coherent`.

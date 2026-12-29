@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cloudformation_cli_python_lib
 
 مكتبة cloudformation_cli_python_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cloudformation_cli_python_lib`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prisma_sase
 
 مكتبة prisma_sase للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prisma_sase`.

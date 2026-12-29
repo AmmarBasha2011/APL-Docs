@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_ordered_model
 
 مكتبة ordered_model للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ordered_model`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة airtable_python_wrapper
 
 مكتبة airtable للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `airtable`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sklearn_crfsuite
 
 مكتبة sklearn_crfsuite للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sklearn_crfsuite`.

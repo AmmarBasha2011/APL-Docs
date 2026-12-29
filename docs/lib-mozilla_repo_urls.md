@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mozilla_repo_urls
 
 مكتبة mozilla_repo_urls للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mozilla_repo_urls`.

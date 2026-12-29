@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xarray_spatial
 
 مكتبة xrspatial للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xrspatial`.

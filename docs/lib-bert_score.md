@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bert_score
 
 مكتبة bert_score للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bert_score`.

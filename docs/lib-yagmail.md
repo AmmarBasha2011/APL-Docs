@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة yagmail
 
 مكتبة yagmail للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yagmail`.

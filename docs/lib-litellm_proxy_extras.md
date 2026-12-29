@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة litellm_proxy_extras
 
 مكتبة litellm_proxy_extras للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `litellm_proxy_extras`.

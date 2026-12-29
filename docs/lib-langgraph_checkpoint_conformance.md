@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langgraph_checkpoint_conformance
 
 مكتبة langgraph للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langgraph`.

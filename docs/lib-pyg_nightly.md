@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyg_nightly
 
 مكتبة torch_geometric للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torch_geometric`.

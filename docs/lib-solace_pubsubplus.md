@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة solace_pubsubplus
 
 مكتبة solace للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `solace`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة linear_tsv
 
 مكتبة tsv للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tsv`.

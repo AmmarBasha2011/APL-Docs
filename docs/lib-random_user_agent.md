@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة random_user_agent
 
 مكتبة random_user_agent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `random_user_agent`.

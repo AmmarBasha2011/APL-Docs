@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_jsonschema_objects
 
 مكتبة python_jsonschema_objects للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `python_jsonschema_objects`.

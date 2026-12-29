@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة btclib_secp256k1
 
 مكتبة btclib_secp256k1 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `btclib_secp256k1`.

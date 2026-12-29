@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lorem_text
 
 مكتبة lorem_text للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lorem_text`.

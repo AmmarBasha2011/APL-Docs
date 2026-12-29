@@ -1,3 +1,5 @@
+Last updated: 2026-12-09
+
 # مكتبة veo_mcp_server
 
 مكتبة veo_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `veo_mcp_server`.

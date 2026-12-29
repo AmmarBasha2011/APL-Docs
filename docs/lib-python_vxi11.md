@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_vxi11
 
 مكتبة vxi11 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vxi11`.

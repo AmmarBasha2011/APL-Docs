@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة colour_demosaicing
 
 مكتبة colour_demosaicing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colour_demosaicing`.

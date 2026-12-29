@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة iso_week_date
 
 مكتبة iso_week_date للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iso_week_date`.

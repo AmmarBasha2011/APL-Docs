@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gcp_storage_emulator
 
 مكتبة gcp_storage_emulator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gcp_storage_emulator`.

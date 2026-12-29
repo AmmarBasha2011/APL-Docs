@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dol
 
 مكتبة dol للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dol`.

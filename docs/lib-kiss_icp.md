@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kiss_icp
 
 مكتبة kiss_icp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kiss_icp`.

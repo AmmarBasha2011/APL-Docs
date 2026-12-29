@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kaldi_python_io
 
 مكتبة kaldi_python_io للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kaldi_python_io`.

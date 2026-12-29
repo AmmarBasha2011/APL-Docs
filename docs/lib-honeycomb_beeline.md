@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة honeycomb_beeline
 
 مكتبة beeline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `beeline`.

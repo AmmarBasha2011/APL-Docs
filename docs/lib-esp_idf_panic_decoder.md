@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة esp_idf_panic_decoder
 
 مكتبة esp_idf_panic_decoder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `esp_idf_panic_decoder`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة large_image_source_deepzoom
 
 مكتبة large_image_source_deepzoom للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `large_image_source_deepzoom`.

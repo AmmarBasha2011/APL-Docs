@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nba_api
 
 مكتبة nba_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nba_api`.

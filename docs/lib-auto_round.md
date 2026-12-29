@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة auto_round
 
 مكتبة auto_round للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `auto_round`.

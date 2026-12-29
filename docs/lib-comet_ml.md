@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة comet_ml
 
 مكتبة comet_ml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `comet_ml`.

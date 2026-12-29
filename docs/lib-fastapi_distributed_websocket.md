@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fastapi_distributed_websocket
 
 مكتبة distributed_websocket للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `distributed_websocket`.

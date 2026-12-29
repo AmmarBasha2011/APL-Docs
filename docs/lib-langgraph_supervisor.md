@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langgraph_supervisor
 
 مكتبة langgraph_supervisor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langgraph_supervisor`.

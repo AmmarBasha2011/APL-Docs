@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kaldi_native_fbank
 
 مكتبة kaldi_native_fbank للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kaldi_native_fbank`.

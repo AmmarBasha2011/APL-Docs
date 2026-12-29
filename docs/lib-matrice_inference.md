@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة matrice_inference
 
 مكتبة matrice_inference للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `matrice_inference`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة apispec_webframeworks
 
 مكتبة apispec_webframeworks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apispec_webframeworks`.

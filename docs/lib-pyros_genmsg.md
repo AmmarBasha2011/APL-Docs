@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyros_genmsg
 
 مكتبة genmsg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `genmsg`.

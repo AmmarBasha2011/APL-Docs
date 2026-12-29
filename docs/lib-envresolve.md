@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة envresolve
 
 مكتبة envresolve للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `envresolve`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة decomp2dbg
 
 مكتبة decomp2dbg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `decomp2dbg`.

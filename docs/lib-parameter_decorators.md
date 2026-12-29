@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة parameter_decorators
 
 مكتبة parameter_decorators للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `parameter_decorators`.

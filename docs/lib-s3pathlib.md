@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة s3pathlib
 
 مكتبة s3pathlib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `s3pathlib`.

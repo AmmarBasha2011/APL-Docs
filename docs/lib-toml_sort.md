@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة toml_sort
 
 مكتبة toml_sort للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `toml_sort`.

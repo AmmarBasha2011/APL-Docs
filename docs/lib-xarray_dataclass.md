@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xarray_dataclass
 
 مكتبة xarray_dataclass للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xarray_dataclass`.

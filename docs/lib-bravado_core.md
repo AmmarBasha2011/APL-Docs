@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bravado_core
 
 مكتبة bravado_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bravado_core`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rsl_rl_lib
 
 مكتبة rsl_rl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rsl_rl`.

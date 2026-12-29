@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة geoip2_tools
 
 مكتبة geoip2_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `geoip2_tools`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kml2geojson
 
 مكتبة kml2geojson للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kml2geojson`.

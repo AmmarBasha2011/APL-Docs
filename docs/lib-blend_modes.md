@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة blend_modes
 
 مكتبة blend_modes للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `blend_modes`.

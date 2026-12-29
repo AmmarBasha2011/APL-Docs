@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ctypes_dlpack
 
 مكتبة ctypes_dlpack للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ctypes_dlpack`.

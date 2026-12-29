@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة localstack_snapshot
 
 مكتبة localstack_snapshot للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `localstack_snapshot`.

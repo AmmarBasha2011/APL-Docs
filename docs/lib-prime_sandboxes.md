@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prime_sandboxes
 
 مكتبة prime_sandboxes للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prime_sandboxes`.

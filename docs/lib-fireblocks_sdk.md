@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fireblocks_sdk
 
 مكتبة fireblocks_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fireblocks_sdk`.

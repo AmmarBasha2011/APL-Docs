@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة snakemake_interface_executor_plugins
 
 مكتبة snakemake_interface_executor_plugins للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `snakemake_interface_executor_plugins`.

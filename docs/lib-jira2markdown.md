@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jira2markdown
 
 مكتبة jira2markdown للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jira2markdown`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chia_base
 
 مكتبة chia_base للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chia_base`.

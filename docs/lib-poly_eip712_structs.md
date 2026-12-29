@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة poly_eip712_structs
 
 مكتبة poly_eip712_structs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `poly_eip712_structs`.

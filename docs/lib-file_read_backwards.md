@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة file_read_backwards
 
 مكتبة file_read_backwards للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `file_read_backwards`.

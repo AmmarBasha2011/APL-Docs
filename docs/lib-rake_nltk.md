@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rake_nltk
 
 مكتبة rake_nltk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rake_nltk`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prefab_ui
 
 مكتبة prefab_ui للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prefab_ui`.

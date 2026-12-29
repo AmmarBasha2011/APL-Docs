@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flask_debugtoolbar
 
 مكتبة flask_debugtoolbar للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_debugtoolbar`.

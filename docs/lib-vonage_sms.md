@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة vonage_sms
 
 مكتبة vonage_sms للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vonage_sms`.

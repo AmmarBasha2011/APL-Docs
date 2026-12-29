@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة datadog_serverless_compat
 
 مكتبة datadog_serverless_compat للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datadog_serverless_compat`.

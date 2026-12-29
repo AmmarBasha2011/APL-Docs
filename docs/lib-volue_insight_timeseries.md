@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة volue_insight_timeseries
 
 مكتبة volue_insight_timeseries للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `volue_insight_timeseries`.

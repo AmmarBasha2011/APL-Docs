@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xsdata_pydantic
 
 مكتبة xsdata_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xsdata_pydantic`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytransform3d
 
 مكتبة pytransform3d للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytransform3d`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lib4sbom
 
 مكتبة lib4sbom للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lib4sbom`.

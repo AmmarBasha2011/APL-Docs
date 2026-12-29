@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocs_static_i18n
 
 مكتبة mkdocs_static_i18n للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_static_i18n`.

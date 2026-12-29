@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tableau_api_lib
 
 مكتبة tableau_api_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tableau_api_lib`.

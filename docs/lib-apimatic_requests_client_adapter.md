@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة apimatic_requests_client_adapter
 
 مكتبة apimatic_requests_client_adapter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apimatic_requests_client_adapter`.

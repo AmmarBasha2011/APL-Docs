@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة collate_data_diff
 
 مكتبة data_diff للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `data_diff`.

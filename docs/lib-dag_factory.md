@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dag_factory
 
 مكتبة dagfactory للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dagfactory`.

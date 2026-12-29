@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyttsx3
 
 مكتبة pyttsx3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyttsx3`.

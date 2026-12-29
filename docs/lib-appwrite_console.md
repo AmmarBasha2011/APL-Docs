@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة appwrite_console
 
 مكتبة appwrite_console للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `appwrite_console`.

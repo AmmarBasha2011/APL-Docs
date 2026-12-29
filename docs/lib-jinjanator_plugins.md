@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jinjanator_plugins
 
 مكتبة jinjanator_plugins للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jinjanator_plugins`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chalk_viztracer
 
 مكتبة viztracer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `viztracer`.

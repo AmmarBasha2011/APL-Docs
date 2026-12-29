@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة parakeet_mlx
 
 مكتبة parakeet_mlx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `parakeet_mlx`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pydantic_ai_backend
 
 مكتبة pydantic_ai_backends للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantic_ai_backends`.

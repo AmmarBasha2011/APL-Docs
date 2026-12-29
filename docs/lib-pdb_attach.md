@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pdb_attach
 
 مكتبة pdb_attach للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdb_attach`.

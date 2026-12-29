@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyrealsense2
 
 مكتبة pyrealsense2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyrealsense2`.

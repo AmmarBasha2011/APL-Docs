@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة astral_yaml
 
 مكتبة astral_yaml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `astral_yaml`.

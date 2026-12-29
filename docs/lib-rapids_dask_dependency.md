@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rapids_dask_dependency
 
 مكتبة rapids_dask_dependency للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rapids_dask_dependency`.

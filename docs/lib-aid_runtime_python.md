@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aid_runtime_python
 
 مكتبة aid_runtime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aid_runtime`.

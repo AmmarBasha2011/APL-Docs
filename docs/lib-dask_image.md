@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dask_image
 
 مكتبة dask_image للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dask_image`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة celery_progress
 
 مكتبة celery_progress للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `celery_progress`.

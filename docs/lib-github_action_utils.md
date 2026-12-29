@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة github_action_utils
 
 مكتبة github_action_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `github_action_utils`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fast_bss_eval
 
 مكتبة fast_bss_eval للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fast_bss_eval`.

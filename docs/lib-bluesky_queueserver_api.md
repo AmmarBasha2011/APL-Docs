@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bluesky_queueserver_api
 
 مكتبة bluesky_queueserver_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bluesky_queueserver_api`.

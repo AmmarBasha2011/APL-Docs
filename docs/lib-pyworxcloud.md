@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyworxcloud
 
 مكتبة pyworxcloud للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyworxcloud`.

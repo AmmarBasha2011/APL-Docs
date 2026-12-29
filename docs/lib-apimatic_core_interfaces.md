@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة apimatic_core_interfaces
 
 مكتبة apimatic_core_interfaces للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apimatic_core_interfaces`.

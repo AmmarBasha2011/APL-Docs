@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aiosfstream_ng
 
 مكتبة aiosfstream_ng للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiosfstream_ng`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tls_client
 
 مكتبة tls_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tls_client`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pure_pcapy3
 
 مكتبة pure_pcapy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pure_pcapy`.

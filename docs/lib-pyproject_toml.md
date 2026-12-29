@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyproject_toml
 
 مكتبة pyproject_toml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyproject_toml`.

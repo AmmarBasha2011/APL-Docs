@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fmod_toolkit
 
 مكتبة fmod_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fmod_toolkit`.

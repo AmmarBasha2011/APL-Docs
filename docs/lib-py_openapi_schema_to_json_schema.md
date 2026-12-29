@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة py_openapi_schema_to_json_schema
 
 مكتبة openapi_schema_to_json_schema للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openapi_schema_to_json_schema`.

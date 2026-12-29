@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة pallas_forge
 
 مكتبة pallas_forge للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pallas_forge`.

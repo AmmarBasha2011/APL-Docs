@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة psycopg2_pool
 
 مكتبة psycopg2_pool للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `psycopg2_pool`.

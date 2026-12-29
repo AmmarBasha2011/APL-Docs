@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة openbb_news
 
 مكتبة openbb_news للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openbb_news`.

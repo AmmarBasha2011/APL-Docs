@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة json_strong_typing
 
 مكتبة strong_typing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `strong_typing`.

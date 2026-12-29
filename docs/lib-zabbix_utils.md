@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة zabbix_utils
 
 مكتبة zabbix_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zabbix_utils`.

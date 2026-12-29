@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة myst_nb
 
 مكتبة myst_nb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `myst_nb`.

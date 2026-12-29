@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة qm_saas
 
 مكتبة qm_saas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qm_saas`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة typer_config
 
 مكتبة typer_config للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `typer_config`.

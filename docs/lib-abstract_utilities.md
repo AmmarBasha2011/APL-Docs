@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة abstract_utilities
 
 مكتبة abstract_utilities للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `abstract_utilities`.

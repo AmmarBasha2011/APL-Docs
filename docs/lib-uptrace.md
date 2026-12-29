@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة uptrace
 
 مكتبة uptrace للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `uptrace`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocs_git_authors_plugin
 
 مكتبة mkdocs_git_authors_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_git_authors_plugin`.

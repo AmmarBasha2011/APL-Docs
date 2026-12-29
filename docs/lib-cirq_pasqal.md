@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cirq_pasqal
 
 مكتبة cirq_pasqal للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cirq_pasqal`.

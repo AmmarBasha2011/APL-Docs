@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pdm_pep517
 
 مكتبة pdm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdm`.

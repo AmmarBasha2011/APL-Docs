@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة s2sphere
 
 مكتبة s2sphere للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `s2sphere`.

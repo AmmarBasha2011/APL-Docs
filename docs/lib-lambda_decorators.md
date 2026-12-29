@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lambda_decorators
 
 مكتبة lambda_decorators للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lambda_decorators`.

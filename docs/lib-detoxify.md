@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة detoxify
 
 مكتبة detoxify للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `detoxify`.

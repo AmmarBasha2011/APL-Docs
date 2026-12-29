@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arcade_tdk
 
 مكتبة arcade_tdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arcade_tdk`.

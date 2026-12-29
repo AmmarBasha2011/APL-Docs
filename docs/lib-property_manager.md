@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة property_manager
 
 مكتبة property_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `property_manager`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة streamlit_aggrid
 
 مكتبة st_aggrid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `st_aggrid`.

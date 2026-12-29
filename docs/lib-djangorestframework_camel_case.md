@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة djangorestframework_camel_case
 
 مكتبة djangorestframework_camel_case للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `djangorestframework_camel_case`.

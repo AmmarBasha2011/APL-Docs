@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة piano_transcription_inference
 
 مكتبة piano_transcription_inference للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `piano_transcription_inference`.

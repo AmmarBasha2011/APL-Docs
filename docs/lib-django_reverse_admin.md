@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_reverse_admin
 
 مكتبة django_reverse_admin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_reverse_admin`.

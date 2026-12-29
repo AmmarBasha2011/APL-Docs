@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lib_cli_exit_tools
 
 مكتبة lib_cli_exit_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lib_cli_exit_tools`.

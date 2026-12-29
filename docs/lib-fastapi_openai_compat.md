@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fastapi_openai_compat
 
 مكتبة fastapi_openai_compat للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_openai_compat`.

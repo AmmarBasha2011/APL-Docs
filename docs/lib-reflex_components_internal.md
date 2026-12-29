@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة reflex_components_internal
 
 مكتبة reflex_components_internal للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reflex_components_internal`.

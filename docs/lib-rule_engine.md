@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rule_engine
 
 مكتبة rule_engine للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rule_engine`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة indexed_bzip2
 
 مكتبة indexed_bzip2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `indexed_bzip2`.

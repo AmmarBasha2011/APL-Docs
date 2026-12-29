@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pandas_read_xml
 
 مكتبة pandas_read_xml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pandas_read_xml`.

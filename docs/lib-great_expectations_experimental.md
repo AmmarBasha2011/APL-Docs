@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة great_expectations_experimental
 
 مكتبة great_expectations_experimental للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `great_expectations_experimental`.

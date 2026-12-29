@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة memory_tempfile
 
 مكتبة memory_tempfile للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `memory_tempfile`.

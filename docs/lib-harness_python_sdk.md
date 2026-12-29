@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة harness_python_sdk
 
 مكتبة harness_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `harness_python_sdk`.

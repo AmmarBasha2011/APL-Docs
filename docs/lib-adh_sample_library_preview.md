@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة adh_sample_library_preview
 
 مكتبة adh_sample_library_preview للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adh_sample_library_preview`.

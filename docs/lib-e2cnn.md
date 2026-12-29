@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة e2cnn
 
 مكتبة e2cnn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `e2cnn`.

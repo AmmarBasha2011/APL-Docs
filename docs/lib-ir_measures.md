@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ir_measures
 
 مكتبة ir_measures للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ir_measures`.

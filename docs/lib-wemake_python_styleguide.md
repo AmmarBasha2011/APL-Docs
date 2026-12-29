@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wemake_python_styleguide
 
 مكتبة wemake_python_styleguide للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wemake_python_styleguide`.

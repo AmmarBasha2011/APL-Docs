@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة clvm_tools_rs
 
 مكتبة clvm_tools_rs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clvm_tools_rs`.

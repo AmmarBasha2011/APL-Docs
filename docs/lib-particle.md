@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة particle
 
 مكتبة particle للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `particle`.

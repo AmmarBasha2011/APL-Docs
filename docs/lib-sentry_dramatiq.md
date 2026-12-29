@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sentry_dramatiq
 
 مكتبة sentry_dramatiq للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sentry_dramatiq`.

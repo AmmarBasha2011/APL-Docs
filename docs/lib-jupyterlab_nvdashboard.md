@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jupyterlab_nvdashboard
 
 مكتبة jupyterlab_nvdashboard للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jupyterlab_nvdashboard`.

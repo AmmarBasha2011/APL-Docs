@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocs_swagger_ui_tag
 
 مكتبة mkdocs_swagger_ui_tag للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_swagger_ui_tag`.

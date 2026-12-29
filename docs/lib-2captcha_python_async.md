@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة 2captcha_python_async
 
 مكتبة twocaptcha للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `twocaptcha`.

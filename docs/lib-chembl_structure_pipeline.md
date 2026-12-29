@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chembl_structure_pipeline
 
 مكتبة chembl_structure_pipeline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chembl_structure_pipeline`.

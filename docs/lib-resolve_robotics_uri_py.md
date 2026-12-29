@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة resolve_robotics_uri_py
 
 مكتبة resolve_robotics_uri_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `resolve_robotics_uri_py`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة exponent_server_sdk
 
 مكتبة exponent_server_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `exponent_server_sdk`.

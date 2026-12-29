@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة yara_x
 
 مكتبة yara_x للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yara_x`.

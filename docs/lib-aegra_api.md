@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aegra_api
 
 مكتبة aegra_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aegra_api`.

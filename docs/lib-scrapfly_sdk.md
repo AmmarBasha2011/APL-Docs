@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة scrapfly_sdk
 
 مكتبة scrapfly للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scrapfly`.

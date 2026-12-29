@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ttp_templates
 
 مكتبة ttp_templates للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ttp_templates`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة airflow_provider_fivetran_async
 
 مكتبة fivetran_provider_async للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fivetran_provider_async`.

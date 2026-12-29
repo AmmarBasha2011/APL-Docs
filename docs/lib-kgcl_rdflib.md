@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kgcl_rdflib
 
 مكتبة kgcl_rdflib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kgcl_rdflib`.

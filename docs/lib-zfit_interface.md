@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة zfit_interface
 
 مكتبة zfit_interface للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zfit_interface`.

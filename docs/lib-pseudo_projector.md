@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة pseudo_projector
 
 مكتبة pseudo_projector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pseudo_projector`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة scan_build
 
 مكتبة clanganalyzer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clanganalyzer`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة junit_xml_2
 
 مكتبة junit_xml_2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `junit_xml_2`.

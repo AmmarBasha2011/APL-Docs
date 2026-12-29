@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة deflate_dict
 
 مكتبة deflate_dict للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `deflate_dict`.

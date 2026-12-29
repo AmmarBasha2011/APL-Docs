@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة opengeode_io
 
 مكتبة opengeode_io للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opengeode_io`.

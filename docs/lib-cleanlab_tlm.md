@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cleanlab_tlm
 
 مكتبة cleanlab_tlm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cleanlab_tlm`.

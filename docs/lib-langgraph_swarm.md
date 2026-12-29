@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langgraph_swarm
 
 مكتبة langgraph_swarm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langgraph_swarm`.

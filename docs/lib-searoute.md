@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة searoute
 
 مكتبة searoute للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `searoute`.

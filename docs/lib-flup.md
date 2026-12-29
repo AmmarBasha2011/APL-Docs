@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flup
 
 مكتبة flup للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flup`.

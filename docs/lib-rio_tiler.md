@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rio_tiler
 
 مكتبة rio_tiler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rio_tiler`.

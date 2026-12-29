@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyheck
 
 مكتبة pyheck للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyheck`.

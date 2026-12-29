@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة emrvalidator
 
 مكتبة emrvalidator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `emrvalidator`.

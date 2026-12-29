@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة actions_toolkit
 
 مكتبة actions_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `actions_toolkit`.

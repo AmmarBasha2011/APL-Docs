@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة openvino_genai
 
 مكتبة openvino_genai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openvino_genai`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dm_control
 
 مكتبة dm_control للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dm_control`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fastapi_azure_auth
 
 مكتبة fastapi_azure_auth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_azure_auth`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pymgclient
 
 مكتبة mgclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mgclient`.
