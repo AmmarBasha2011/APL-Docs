@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cua_cli
 
 مكتبة cua_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cua_cli`.

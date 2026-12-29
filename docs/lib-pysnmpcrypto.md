@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pysnmpcrypto
 
 مكتبة pysnmpcrypto للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pysnmpcrypto`.

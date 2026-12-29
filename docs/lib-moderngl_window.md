@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة moderngl_window
 
 مكتبة moderngl_window للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `moderngl_window`.

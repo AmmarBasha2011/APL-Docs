@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة apache_ranger
 
 مكتبة apache_ranger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apache_ranger`.

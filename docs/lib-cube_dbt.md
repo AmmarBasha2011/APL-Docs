@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cube_dbt
 
 مكتبة cube_dbt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cube_dbt`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cosmic_ray
 
 مكتبة cosmic_ray للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cosmic_ray`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة stellar_sdk
 
 مكتبة stellar_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stellar_sdk`.

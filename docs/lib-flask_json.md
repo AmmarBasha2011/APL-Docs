@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flask_json
 
 مكتبة flask_json للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_json`.

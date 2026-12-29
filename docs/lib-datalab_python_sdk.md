@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة datalab_python_sdk
 
 مكتبة datalab_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datalab_sdk`.

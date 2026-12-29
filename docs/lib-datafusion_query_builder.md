@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة datafusion_query_builder
 
 مكتبة datafusion_query_builder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datafusion_query_builder`.

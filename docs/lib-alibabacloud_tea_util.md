@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة alibabacloud_tea_util
 
 مكتبة alibabacloud_tea_util للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_tea_util`.

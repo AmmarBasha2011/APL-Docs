@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة acryl_datahub_actions
 
 مكتبة datahub_actions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datahub_actions`.

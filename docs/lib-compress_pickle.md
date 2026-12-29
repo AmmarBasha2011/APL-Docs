@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة compress_pickle
 
 مكتبة compress_pickle للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `compress_pickle`.

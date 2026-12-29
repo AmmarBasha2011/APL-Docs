@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rstcheck_core
 
 مكتبة rstcheck_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rstcheck_core`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة apple_symbols
 
 مكتبة apple_symbols للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apple_symbols`.

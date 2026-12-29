@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة zabbix_api
 
 مكتبة zabbix_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zabbix_api`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tf_playwright_stealth
 
 مكتبة playwright_stealth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `playwright_stealth`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة torch_tb_profiler
 
 مكتبة torch_tb_profiler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torch_tb_profiler`.

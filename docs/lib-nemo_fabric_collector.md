@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nemo_fabric_collector
 
 مكتبة nemo_fabric_collector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nemo_fabric_collector`.

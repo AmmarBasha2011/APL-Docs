@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rq_dashboard
 
 مكتبة rq_dashboard للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rq_dashboard`.

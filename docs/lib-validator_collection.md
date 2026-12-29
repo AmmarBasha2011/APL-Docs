@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة validator_collection
 
 مكتبة validator_collection للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `validator_collection`.

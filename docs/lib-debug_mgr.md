@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة debug_mgr
 
 مكتبة debug_mgr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `debug_mgr`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langchain_mistralai
 
 مكتبة langchain_mistralai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_mistralai`.

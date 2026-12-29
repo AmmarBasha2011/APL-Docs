@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tpu_info
 
 مكتبة tpu_info للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tpu_info`.

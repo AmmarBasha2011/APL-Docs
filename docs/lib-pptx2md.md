@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pptx2md
 
 مكتبة pptx2md للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pptx2md`.

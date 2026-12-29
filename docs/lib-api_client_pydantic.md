@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة api_client_pydantic
 
 مكتبة apiclient_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apiclient_pydantic`.

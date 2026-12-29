@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة faker_e164
 
 مكتبة faker_e164 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `faker_e164`.

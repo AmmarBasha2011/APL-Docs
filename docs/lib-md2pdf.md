@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة md2pdf
 
 مكتبة md2pdf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `md2pdf`.

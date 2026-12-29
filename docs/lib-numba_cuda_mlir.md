@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة numba_cuda_mlir
 
 مكتبة numba_cuda_mlir للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `numba_cuda_mlir`.

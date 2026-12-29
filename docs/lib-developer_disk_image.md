@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة developer_disk_image
 
 مكتبة developer_disk_image للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `developer_disk_image`.

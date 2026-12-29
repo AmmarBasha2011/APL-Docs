@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة youtube_dl
 
 مكتبة youtube_dl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `youtube_dl`.

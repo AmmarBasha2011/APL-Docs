@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ibm_quantum_schemas
 
 مكتبة ibm_quantum_schemas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ibm_quantum_schemas`.

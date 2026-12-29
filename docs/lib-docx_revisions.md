@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة docx_revisions
 
 مكتبة docx_revisions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docx_revisions`.

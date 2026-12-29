@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chemeleon_dng
 
 مكتبة chemeleon_dng للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chemeleon_dng`.

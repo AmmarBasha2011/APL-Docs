@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة suffix_trees
 
 مكتبة suffix_trees للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `suffix_trees`.

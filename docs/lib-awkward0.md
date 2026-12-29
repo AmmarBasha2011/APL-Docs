@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة awkward0
 
 مكتبة awkward0 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `awkward0`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة taxii2_client
 
 مكتبة taxii2client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `taxii2client`.

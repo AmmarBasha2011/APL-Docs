@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pymagnitude_light
 
 مكتبة pymagnitudelight للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymagnitudelight`.

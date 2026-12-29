@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cpm_kernels
 
 مكتبة cpm_kernels للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cpm_kernels`.

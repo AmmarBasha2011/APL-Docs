@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pgvecto_rs
 
 مكتبة pgvecto_rs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pgvecto_rs`.

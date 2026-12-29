@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة scim2_client
 
 مكتبة scim2_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scim2_client`.

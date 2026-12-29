@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة spdx3_validate
 
 مكتبة spdx3_validate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spdx3_validate`.

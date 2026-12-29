@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة stop_words
 
 مكتبة stop_words للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stop_words`.

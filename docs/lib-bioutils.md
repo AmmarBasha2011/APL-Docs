@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bioutils
 
 مكتبة bioutils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bioutils`.

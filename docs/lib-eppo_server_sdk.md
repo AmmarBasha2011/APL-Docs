@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة eppo_server_sdk
 
 مكتبة eppo_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `eppo_client`.

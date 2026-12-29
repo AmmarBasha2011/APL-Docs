@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fastcov
 
 مكتبة fastcov للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastcov`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyxb_x
 
 مكتبة pyxb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyxb`.

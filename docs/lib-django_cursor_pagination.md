@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_cursor_pagination
 
 مكتبة cursor_pagination للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cursor_pagination`.

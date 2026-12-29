@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة aiohttp_asgi_connector
 
 مكتبة aiohttp_asgi_connector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiohttp_asgi_connector`.

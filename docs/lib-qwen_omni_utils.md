@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة qwen_omni_utils
 
 مكتبة qwen_omni_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qwen_omni_utils`.

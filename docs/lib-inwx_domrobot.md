@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة inwx_domrobot
 
 مكتبة INWX للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `INWX`.

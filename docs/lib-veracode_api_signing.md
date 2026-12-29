@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة veracode_api_signing
 
 مكتبة veracode_api_signing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `veracode_api_signing`.

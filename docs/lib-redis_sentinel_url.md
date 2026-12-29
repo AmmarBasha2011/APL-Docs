@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة redis_sentinel_url
 
 مكتبة redis_sentinel_url للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redis_sentinel_url`.

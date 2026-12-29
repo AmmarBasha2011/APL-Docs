@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arviz_base
 
 مكتبة arviz_base للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arviz_base`.

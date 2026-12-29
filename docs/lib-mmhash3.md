@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mmhash3
 
 مكتبة mmh3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mmh3`.

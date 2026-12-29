@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة assistant_stream
 
 مكتبة assistant_stream للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `assistant_stream`.

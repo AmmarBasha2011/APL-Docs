@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة orbax_export
 
 مكتبة orbax للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `orbax`.

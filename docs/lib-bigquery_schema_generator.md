@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bigquery_schema_generator
 
 مكتبة bigquery_schema_generator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bigquery_schema_generator`.

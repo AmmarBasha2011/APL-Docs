@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wafw00f
 
 مكتبة wafw00f للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wafw00f`.

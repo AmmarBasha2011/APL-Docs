@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة celery_redis_cluster
 
 مكتبة celery_redis_cluster_backend للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `celery_redis_cluster_backend`.

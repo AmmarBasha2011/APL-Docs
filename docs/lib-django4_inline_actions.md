@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django4_inline_actions
 
 مكتبة inline_actions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `inline_actions`.

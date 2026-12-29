@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ghidra_bridge
 
 مكتبة ghidra_bridge للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ghidra_bridge`.

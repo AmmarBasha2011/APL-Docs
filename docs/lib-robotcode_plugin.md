@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة robotcode_plugin
 
 مكتبة robotcode للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `robotcode`.

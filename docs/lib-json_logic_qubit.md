@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة json_logic_qubit
 
 مكتبة json_logic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_logic`.

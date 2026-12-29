@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة igwn_auth_utils
 
 مكتبة igwn_auth_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `igwn_auth_utils`.

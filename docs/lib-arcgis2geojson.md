@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arcgis2geojson
 
 مكتبة arcgis2geojson للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arcgis2geojson`.

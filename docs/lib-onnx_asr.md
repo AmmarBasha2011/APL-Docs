@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة onnx_asr
 
 مكتبة onnx_asr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `onnx_asr`.

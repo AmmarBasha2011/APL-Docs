@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة celery_redis_poll
 
 مكتبة celery_redis_poll_backend للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `celery_redis_poll_backend`.

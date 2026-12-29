@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة perspective_python
 
 مكتبة perspective للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `perspective`.

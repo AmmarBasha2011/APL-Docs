@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة spm_calculator
 
 مكتبة spm_calculator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spm_calculator`.

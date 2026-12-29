@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fast_array_utils
 
 مكتبة fast_array_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fast_array_utils`.

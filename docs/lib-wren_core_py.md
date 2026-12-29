@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wren_core_py
 
 مكتبة wren_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wren_core`.

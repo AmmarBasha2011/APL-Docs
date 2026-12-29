@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_add_default_value
 
 مكتبة django_add_default_value للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_add_default_value`.

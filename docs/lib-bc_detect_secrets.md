@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bc_detect_secrets
 
 مكتبة detect_secrets للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `detect_secrets`.

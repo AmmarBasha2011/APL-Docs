@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_admin_data_views
 
 مكتبة admin_data_views للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `admin_data_views`.

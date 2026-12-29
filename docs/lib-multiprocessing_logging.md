@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة multiprocessing_logging
 
 مكتبة multiprocessing_logging للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `multiprocessing_logging`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة web_poet
 
 مكتبة web_poet للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `web_poet`.

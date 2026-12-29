@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة alchemy_mock
 
 مكتبة alchemy_mock للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alchemy_mock`.

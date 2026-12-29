@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة avro_validator
 
 مكتبة avro_validator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `avro_validator`.

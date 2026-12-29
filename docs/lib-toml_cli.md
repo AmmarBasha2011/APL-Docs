@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة toml_cli
 
 مكتبة toml_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `toml_cli`.

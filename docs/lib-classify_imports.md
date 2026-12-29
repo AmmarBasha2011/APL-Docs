@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة classify_imports
 
 مكتبة classify_imports للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `classify_imports`.

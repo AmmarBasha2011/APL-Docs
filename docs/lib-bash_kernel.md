@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bash_kernel
 
 مكتبة bash_kernel للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bash_kernel`.

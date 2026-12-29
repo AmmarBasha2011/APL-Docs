@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bech32m
 
 مكتبة bech32m للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bech32m`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arro3_compute
 
 مكتبة arro3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arro3`.

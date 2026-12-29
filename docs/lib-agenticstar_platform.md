@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agenticstar_platform
 
 مكتبة agenticstar_platform للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agenticstar_platform`.

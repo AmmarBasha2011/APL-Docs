@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة diffpy_structure
 
 مكتبة diffpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diffpy`.

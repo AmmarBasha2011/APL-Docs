@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_safemigrate
 
 مكتبة django_safemigrate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_safemigrate`.

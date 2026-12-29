@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة in_toto
 
 مكتبة in_toto للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `in_toto`.

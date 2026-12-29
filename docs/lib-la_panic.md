@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة la_panic
 
 مكتبة la_panic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `la_panic`.

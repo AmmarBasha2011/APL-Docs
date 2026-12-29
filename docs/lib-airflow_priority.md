@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة airflow_priority
 
 مكتبة airflow_priority للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `airflow_priority`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة stackone_defender
 
 مكتبة stackone_defender للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stackone_defender`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة android_backup
 
 مكتبة android_backup للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `android_backup`.

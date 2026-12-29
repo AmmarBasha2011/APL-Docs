@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة asyncio_gevent
 
 مكتبة asyncio_gevent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asyncio_gevent`.

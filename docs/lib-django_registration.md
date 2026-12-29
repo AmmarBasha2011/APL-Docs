@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_registration
 
 مكتبة django_registration للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_registration`.

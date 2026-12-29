@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dataframe_image
 
 مكتبة dataframe_image للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dataframe_image`.

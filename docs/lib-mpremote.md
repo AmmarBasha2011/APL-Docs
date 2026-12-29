@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mpremote
 
 مكتبة mpremote للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mpremote`.

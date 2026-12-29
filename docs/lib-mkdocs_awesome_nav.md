@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocs_awesome_nav
 
 مكتبة mkdocs_awesome_nav للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_awesome_nav`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nv_one_logger_pytorch_lightning_integration
 
 مكتبة nv_one_logger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nv_one_logger`.

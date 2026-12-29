@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة spyne
 
 مكتبة spyne للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spyne`.

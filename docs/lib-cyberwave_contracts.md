@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cyberwave_contracts
 
 مكتبة cyberwave_contracts للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cyberwave_contracts`.

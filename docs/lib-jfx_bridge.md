@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jfx_bridge
 
 مكتبة jfx_bridge للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jfx_bridge`.

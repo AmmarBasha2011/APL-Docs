@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة accelerated_scan
 
 مكتبة accelerated_scan للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `accelerated_scan`.

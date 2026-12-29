@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_mimeparse
 
 مكتبة mimeparse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mimeparse`.

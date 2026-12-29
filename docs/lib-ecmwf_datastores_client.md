@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ecmwf_datastores_client
 
 مكتبة ecmwf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ecmwf`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cli_helpers
 
 مكتبة cli_helpers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cli_helpers`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mr_proper
 
 مكتبة mr_proper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mr_proper`.

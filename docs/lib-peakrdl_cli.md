@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة peakrdl_cli
 
 مكتبة peakrdl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `peakrdl`.

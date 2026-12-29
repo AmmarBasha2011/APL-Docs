@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cn2an
 
 مكتبة cn2an للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cn2an`.

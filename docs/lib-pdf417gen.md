@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pdf417gen
 
 مكتبة pdf417gen للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdf417gen`.

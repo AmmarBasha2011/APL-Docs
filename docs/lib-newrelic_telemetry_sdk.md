@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة newrelic_telemetry_sdk
 
 مكتبة newrelic_telemetry_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `newrelic_telemetry_sdk`.

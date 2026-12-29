@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة djangorestframework_bulk
 
 مكتبة rest_framework_bulk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rest_framework_bulk`.

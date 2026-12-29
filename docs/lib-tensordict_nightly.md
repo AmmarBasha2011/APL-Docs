@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tensordict_nightly
 
 مكتبة tensordict للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tensordict`.

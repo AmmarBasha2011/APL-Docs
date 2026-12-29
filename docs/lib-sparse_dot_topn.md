@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sparse_dot_topn
 
 مكتبة sparse_dot_topn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sparse_dot_topn`.

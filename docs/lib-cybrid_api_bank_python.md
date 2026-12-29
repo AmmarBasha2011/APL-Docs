@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cybrid_api_bank_python
 
 مكتبة cybrid_api_bank للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cybrid_api_bank`.

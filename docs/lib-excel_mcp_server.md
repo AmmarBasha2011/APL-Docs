@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة excel_mcp_server
 
 مكتبة excel_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `excel_mcp`.

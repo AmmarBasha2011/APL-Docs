@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tokenspeed_triton
 
 مكتبة tokenspeed_triton للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tokenspeed_triton`.

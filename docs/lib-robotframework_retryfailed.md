@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة robotframework_retryfailed
 
 مكتبة RetryFailed للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `RetryFailed`.

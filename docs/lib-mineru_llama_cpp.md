@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mineru_llama_cpp
 
 مكتبة mineru_llama_cpp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mineru_llama_cpp`.

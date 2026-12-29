@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chromedriver_binary
 
 مكتبة chromedriver_binary للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chromedriver_binary`.

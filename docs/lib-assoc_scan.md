@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة assoc_scan
 
 مكتبة assoc_scan للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `assoc_scan`.

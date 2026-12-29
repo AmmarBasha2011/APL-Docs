@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة py_trees
 
 مكتبة py_trees للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py_trees`.

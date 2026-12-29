@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة zyte_api
 
 مكتبة zyte_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zyte_api`.

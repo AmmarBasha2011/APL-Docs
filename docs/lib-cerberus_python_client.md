@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cerberus_python_client
 
 مكتبة cerberus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cerberus`.

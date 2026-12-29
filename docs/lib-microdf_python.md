@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة microdf_python
 
 مكتبة microdf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `microdf`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة launchdarkly_openfeature_server
 
 مكتبة ld_openfeature للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ld_openfeature`.

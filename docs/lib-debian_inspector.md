@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة debian_inspector
 
 مكتبة debian_inspector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `debian_inspector`.

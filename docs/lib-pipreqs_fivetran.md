@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pipreqs_fivetran
 
 مكتبة pipreqs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pipreqs`.

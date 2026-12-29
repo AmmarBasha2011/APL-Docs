@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة conventional_pre_commit
 
 مكتبة conventional_pre_commit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conventional_pre_commit`.

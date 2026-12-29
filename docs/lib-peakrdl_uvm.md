@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة peakrdl_uvm
 
 مكتبة peakrdl_uvm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `peakrdl_uvm`.

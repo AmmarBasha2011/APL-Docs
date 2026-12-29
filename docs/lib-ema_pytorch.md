@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ema_pytorch
 
 مكتبة ema_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ema_pytorch`.

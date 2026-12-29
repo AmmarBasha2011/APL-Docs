@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة json5kit
 
 مكتبة json5kit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json5kit`.

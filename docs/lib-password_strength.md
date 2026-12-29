@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة password_strength
 
 مكتبة password_strength للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `password_strength`.

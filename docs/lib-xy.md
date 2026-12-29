@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xy
 
 مكتبة reflex_xy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reflex_xy`.

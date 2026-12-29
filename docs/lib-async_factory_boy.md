@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة async_factory_boy
 
 مكتبة async_factory_boy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `async_factory_boy`.

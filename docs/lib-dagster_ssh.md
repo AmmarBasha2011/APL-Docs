@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dagster_ssh
 
 مكتبة dagster_ssh للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dagster_ssh`.

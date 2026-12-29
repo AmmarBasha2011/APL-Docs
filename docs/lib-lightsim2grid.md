@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة lightsim2grid
 
 مكتبة lightsim2grid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lightsim2grid`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة reme_ai
 
 مكتبة deploy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `deploy`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة spacy_transformers
 
 مكتبة spacy_transformers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spacy_transformers`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pip_licenses_lib
 
 مكتبة piplicenses_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `piplicenses_lib`.

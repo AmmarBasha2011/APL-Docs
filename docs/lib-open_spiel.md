@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة open_spiel
 
 مكتبة open_spiel للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `open_spiel`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة neverbounce_sdk
 
 مكتبة neverbounce_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `neverbounce_sdk`.

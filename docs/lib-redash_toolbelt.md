@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة redash_toolbelt
 
 مكتبة redash_toolbelt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redash_toolbelt`.

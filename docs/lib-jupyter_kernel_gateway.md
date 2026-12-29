@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jupyter_kernel_gateway
 
 مكتبة kernel_gateway للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kernel_gateway`.

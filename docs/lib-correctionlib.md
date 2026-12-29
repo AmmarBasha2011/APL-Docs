@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة correctionlib
 
 مكتبة correctionlib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `correctionlib`.

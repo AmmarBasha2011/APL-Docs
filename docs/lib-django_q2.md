@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_q2
 
 مكتبة django_q للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_q`.

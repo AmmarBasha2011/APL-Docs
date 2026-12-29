@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jupyter_kernel_client
 
 مكتبة jupyter_kernel_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jupyter_kernel_client`.

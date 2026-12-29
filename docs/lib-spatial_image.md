@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة spatial_image
 
 مكتبة spatial_image للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spatial_image`.

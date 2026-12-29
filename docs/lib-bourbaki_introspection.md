@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bourbaki_introspection
 
 مكتبة bourbaki للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bourbaki`.

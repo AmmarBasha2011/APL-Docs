@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_sortedm2m
 
 مكتبة sortedm2m للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sortedm2m`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة atlan_application_sdk_conformance
 
 مكتبة conformance للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conformance`.

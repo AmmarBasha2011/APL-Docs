@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fable_library
 
 مكتبة fable_library للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fable_library`.

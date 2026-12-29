@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة faker_edu
 
 مكتبة faker_edu للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `faker_edu`.

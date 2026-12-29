@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة py_cord
 
 مكتبة discord للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `discord`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة code_sandboxes
 
 مكتبة code_sandboxes للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `code_sandboxes`.

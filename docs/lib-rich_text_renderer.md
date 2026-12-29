@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rich_text_renderer
 
 مكتبة rich_text_renderer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rich_text_renderer`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة hatch_vcs
 
 مكتبة hatch_vcs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hatch_vcs`.

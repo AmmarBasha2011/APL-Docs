@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة auto_click_auto
 
 مكتبة auto_click_auto للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `auto_click_auto`.

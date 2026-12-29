@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyvisa_sim
 
 مكتبة pyvisa_sim للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyvisa_sim`.

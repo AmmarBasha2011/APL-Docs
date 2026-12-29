@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة color_operations
 
 مكتبة color_operations للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `color_operations`.

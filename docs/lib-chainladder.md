@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chainladder
 
 مكتبة chainladder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chainladder`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة coqpit_config
 
 مكتبة coqpit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `coqpit`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة six
 
 مكتبة six للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `six`.

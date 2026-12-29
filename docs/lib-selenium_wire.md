@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة selenium_wire
 
 مكتبة seleniumwire للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `seleniumwire`.

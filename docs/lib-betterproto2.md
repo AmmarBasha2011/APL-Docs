@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة betterproto2
 
 مكتبة betterproto2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `betterproto2`.

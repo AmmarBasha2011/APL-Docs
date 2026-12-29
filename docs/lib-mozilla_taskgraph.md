@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mozilla_taskgraph
 
 مكتبة mozilla_taskgraph للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mozilla_taskgraph`.

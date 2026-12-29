@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tl2cgen
 
 مكتبة tl2cgen للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tl2cgen`.

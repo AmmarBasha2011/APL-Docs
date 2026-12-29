@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة odc_geo
 
 مكتبة odc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `odc`.

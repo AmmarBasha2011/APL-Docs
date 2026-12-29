@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xdg_base_dirs
 
 مكتبة xdg_base_dirs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xdg_base_dirs`.

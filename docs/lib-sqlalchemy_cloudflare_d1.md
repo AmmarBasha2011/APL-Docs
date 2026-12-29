@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sqlalchemy_cloudflare_d1
 
 مكتبة sqlalchemy_cloudflare_d1 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_cloudflare_d1`.

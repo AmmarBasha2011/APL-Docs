@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة influxdb3_python
 
 مكتبة influxdb_client_3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `influxdb_client_3`.

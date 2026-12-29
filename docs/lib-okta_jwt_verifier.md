@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة okta_jwt_verifier
 
 مكتبة okta_jwt_verifier للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `okta_jwt_verifier`.

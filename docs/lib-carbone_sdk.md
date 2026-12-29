@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة carbone_sdk
 
 مكتبة carbone_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `carbone_sdk`.

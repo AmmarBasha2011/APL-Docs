@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة colorhash
 
 مكتبة colorhash للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colorhash`.

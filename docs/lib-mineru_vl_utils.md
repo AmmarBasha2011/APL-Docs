@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mineru_vl_utils
 
 مكتبة mineru_vl_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mineru_vl_utils`.

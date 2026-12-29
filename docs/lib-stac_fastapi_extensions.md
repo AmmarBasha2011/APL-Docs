@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة stac_fastapi_extensions
 
 مكتبة stac_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stac_fastapi`.

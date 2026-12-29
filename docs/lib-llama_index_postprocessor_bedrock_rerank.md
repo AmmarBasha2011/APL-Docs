@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة llama_index_postprocessor_bedrock_rerank
 
 مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llama_index`.

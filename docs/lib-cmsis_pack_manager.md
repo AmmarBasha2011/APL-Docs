@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cmsis_pack_manager
 
 مكتبة cmsis_pack_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cmsis_pack_manager`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة user_agent
 
 مكتبة user_agent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `user_agent`.

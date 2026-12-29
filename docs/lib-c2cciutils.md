@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة c2cciutils
 
 مكتبة c2cciutils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `c2cciutils`.

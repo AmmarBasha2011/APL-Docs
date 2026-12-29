@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sphinx_autobuild
 
 مكتبة sphinx_autobuild للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinx_autobuild`.

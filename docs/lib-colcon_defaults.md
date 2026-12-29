@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة colcon_defaults
 
 مكتبة colcon_defaults للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colcon_defaults`.

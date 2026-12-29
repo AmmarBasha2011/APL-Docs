@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة beat_this
 
 مكتبة beat_this للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `beat_this`.

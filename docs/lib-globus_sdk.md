@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة globus_sdk
 
 مكتبة globus_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `globus_sdk`.

@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ez_yaml
 
 مكتبة ez_yaml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ez_yaml`.

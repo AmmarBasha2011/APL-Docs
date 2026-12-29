@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة skills_ref
 
 مكتبة skills_ref للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skills_ref`.

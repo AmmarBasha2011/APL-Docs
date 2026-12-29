@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة graphql_query
 
 مكتبة graphql_query للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `graphql_query`.

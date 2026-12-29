@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة polars_ds
 
 مكتبة polars_ds للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `polars_ds`.

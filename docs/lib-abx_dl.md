@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة abx_dl
 
 مكتبة abx_dl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `abx_dl`.
