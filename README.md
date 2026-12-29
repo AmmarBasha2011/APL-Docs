@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # APL-Docs — التوثيق الرسمي للغة APL
 
 ![مكتبات](https://img.shields.io/endpoint?url=https://ammarbasha2011.github.io/APL-Docs/badge-libs.json)
