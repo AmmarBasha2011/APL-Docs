@@ -1,0 +1,55 @@
+{
+ "night": "2026-12-29",
+ "status": "swept, not done",
+ "mode": "nightly full test",
+ "pinned_sha": "7a78c7c",
+ "tested_sha": "7a78c7c",
+ "tested_sha_subject": "docs(security): refresh the scheduled-scan inventory (117 repos, 7 new)",
+ "tree": "7a78c7c, main when the 02:15 window of 2026-12-30 opened",
+ "source_env": "nightly-2026-12-10/env (CPython 3.14.11), libraries store nightly-2026-12-10/env/libraries",
+ "store_libraries": 7017,
+ "catalog_libraries": 8521,
+ "store_gap": 1505,
+ "examples_total": 2008,
+ "examples_pass": 2008,
+ "examples_failed": 0,
+ "sweep_rows": 2008,
+ "sweep_ok": 2004,
+ "sweep_timeouts": 4,
+ "rerun_rescued": 4,
+ "still_failing": 0,
+ "covered_ok": 2008,
+ "seconds_per_row": 1.759,
+ "sweep_seconds_total": 3531.7,
+ "rerun": {
+  "budget_seconds": 120,
+  "attempted": 4,
+  "rescued": [
+   "365-allocator-first-fit.apl",
+   "466-vigenere-break.apl",
+   "494-forth-lite.apl",
+   "688-lazy-segment-tree.apl"
+  ],
+  "still_failing": [],
+  "detail": {
+   "365-allocator-first-fit.apl": 7.983,
+   "466-vigenere-break.apl": 4.143,
+   "494-forth-lite.apl": 5.171,
+   "688-lazy-segment-tree.apl": 3.449
+  }
+ },
+ "pip_check": "No broken requirements found (interpreter env only)",
+ "stages": {
+  "example_sweep": "COMPLETE 2008 of 2008 rows at 7a78c7c, 2004 ok, 4 timed out at the 10s budget",
+  "rerun_fails": "4 of 4 rescued at a 120s budget (365-allocator-first-fit.apl 7.983s, 466-vigenere-break.apl 4.143s, 494-forth-lite.apl 5.171s, 688-lazy-segment-tree.apl 3.449s), 0 still failing",
+  "suite": "PARTIAL: the harness no longer fits a 120s box call at this head. Measured in two chunks with the harness's own run_case: 25 cases ran, 0 failed, 1 SKIP (مساعد with no .out). The 205 tests/test_*.py scripts were not run tonight.",
+  "bandit": "14 at 7a78c7c against the 13 baseline, the extra one being tools/check_libraries.py:108 (a try/except/continue in the word checker). Fixed after the measurement in 5115437 by restructuring instead of silencing (the except sets code = None and the loop continues after it), and the canonical command measures 13 there.",
+  "import_census": "not run",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "blocked: the repository catalog holds 8,521 libraries while the installed store holds 7,017, so 1,505 catalog entries are neither installed nor exercised by any row of this sweep",
+  "fresh_install": "not run"
+ },
+ "cold_box_note": "measured 2026-12-30: before warming, a library-using case took over 100s per run because the library folders after roughly 4,500 sit on slow storage (a bulk read of all 7,017 folders took 65s). After reading every library file once, the same case took 1.1s with the index and 7.3s with APL_NO_CACHE=1.",
+ "note": "Night 2026-12-29 = the 02:15 Cairo window of 2026-12-30 minus one day. Swept at 7a78c7c, main when the window opened: all 2,008 example rows ran, 2,004 passed inside the 10s budget, and the 4 that timed out passed on a solo 120s rerun, so nothing is failing. Bandit measured 14 against the 13 baseline; the extra finding was a try/except/continue in tools/check_libraries.py, fixed the same night in 5115437, where the canonical command measures 13. The suite could not be run as one harness call: it exceeds the 120s box call, so its cases were measured in chunks (25 ran, 0 failed, 1 SKIP) and its 205 test scripts did not run. The catalog is 1,505 libraries ahead of the installed store."
+}
