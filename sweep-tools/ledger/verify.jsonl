@@ -7163,3 +7163,4 @@
 {"name": "gxformat2", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "datapackage", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "derivative", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "zfit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
