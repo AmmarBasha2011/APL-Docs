@@ -7143,3 +7143,9 @@
 {"name": "forecasting_tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "piq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "basicsr", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "frozen_flask", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "geckordp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gelidum", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "frontmatter_format", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "girder_large_image", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "genai_perf", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
