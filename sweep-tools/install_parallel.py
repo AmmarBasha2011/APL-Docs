@@ -272,6 +272,10 @@ def ledger_pull():
         # rows into the local log below (the log is the accumulator, never reset)
         subprocess.run(['git', '-C', str(LEDGER), 'reset', '--hard', '-q', 'FETCH_HEAD'],
                        capture_output=True, timeout=90)
+    for extra in ('unsupported.json', 'slow.json'):
+        src = LEDGER_FILES / extra
+        if src.exists() and not (base / 'reports' / extra).exists():
+            shutil.copyfile(src, base / 'reports' / extra)
     remote = LEDGER_FILES / 'install.jsonl'
     if not remote.exists():
         return
@@ -306,8 +310,10 @@ def ledger_push():
         return
     LEDGER_FILES.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(log, LEDGER_FILES / 'install.jsonl')
-    if unsup_path.exists():
-        shutil.copyfile(unsup_path, LEDGER_FILES / 'unsupported.json')
+    for extra in ('unsupported.json', 'slow.json'):
+        src = base / 'reports' / extra
+        if src.exists():
+            shutil.copyfile(src, LEDGER_FILES / extra)
     folders = len([p for p in store.iterdir() if p.is_dir()])
     (LEDGER_FILES / 'store.json').write_text(json.dumps({
         'store': str(store),
@@ -358,6 +364,55 @@ if os.environ.get('VERIFY_ONLY'):
         n = n.strip()
         if n:
             print(n, verify(n), flush=True)
+    sys.exit(0)
+
+# ---- names that cannot fit a normal window ----------------------------------
+slow_path = base / 'reports/slow.json'
+slow = {}
+if slow_path.exists():
+    try:
+        slow = json.loads(slow_path.read_text(encoding='utf-8'))
+    except Exception:
+        slow = {}
+
+if os.environ.get('SLOW_SECONDS'):
+    # The last window of a wake: only names that already timed out once, with a
+    # much longer limit. Two timeouts at that limit and the name is marked slow.
+    queue = [n for n in names if n not in logged_ok and n not in unsupported
+             and n not in slow and timeouts.get(n)]
+    print('SLOW window: candidates=%d already-slow=%d limit=%gs' % (len(queue), len(slow), PER), flush=True)
+    t0 = time.time()
+    cap = float(os.environ['SLOW_SECONDS'])
+    landed = failed = 0
+    while queue and time.time() - t0 < cap:
+        batch = queue[:WORKERS]
+        queue = queue[WORKERS:]
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            futures = {pool.submit(install, n, max(30.0, cap - (time.time() - t0))): n for n in batch}
+            for fut in as_completed(futures):
+                rec = fut.result()
+                store_names()
+                with log.open('a', encoding='utf-8') as f:
+                    f.write(json.dumps(rec, ensure_ascii=False) + '\n')
+                if rec['exit'] == 0 and rec.get('verified'):
+                    landed += 1
+                    print('SLOW-OK %s %ss' % (rec['name'], rec['seconds']), flush=True)
+                else:
+                    failed += 1
+                    print('SLOW-FAIL %s exit=%s %ss %s' % (rec['name'], rec['exit'], rec['seconds'],
+                          (rec.get('verify_note') or rec.get('stderr') or '')[-120:]), flush=True)
+    ok2, un2, to2 = scan_log()
+    for n in names:
+        if n in ok2 or n in unsupported or n in slow:
+            continue
+        long_timeouts = [t for t in to2.get(n, []) if t >= SLOW_PER]
+        if len(long_timeouts) >= 2:
+            slow[n] = 'timed out %d times at %gs: too slow for a normal window' % (len(long_timeouts), SLOW_PER)
+    slow_path.write_text(json.dumps(slow, ensure_ascii=False, indent=1), encoding='utf-8')
+    after_slow = len([p for p in store.iterdir() if p.is_dir()])
+    print('SLOW-DONE: landed=%d failed=%d left=%d marked-slow=%d store %d %.0fs'
+          % (landed, failed, len(queue), len(slow), after_slow, time.time() - t0), flush=True)
+    ledger_push()
     sys.exit(0)
 
 # ---- the night's open: repair a store that came back smaller ----------------
