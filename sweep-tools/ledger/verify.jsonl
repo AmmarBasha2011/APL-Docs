@@ -7187,9 +7187,4 @@
 {"name": "surya_ocr", "verdict": "failed", "note": "Install timeout 60s"}
 {"name": "sumy", "verdict": "failed", "note": "Install timeout 60s"}
 {"name": "tabpfn_client", "verdict": "failed", "note": "Install timeout 60s"}
-{"name": "wgpu", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "wyoming", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "xclienttransaction", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "xml_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "yamlcore", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "xee", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tiled", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
