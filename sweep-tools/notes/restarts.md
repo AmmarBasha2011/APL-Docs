@@ -35,3 +35,13 @@ The question: does the box restart while nothing heavy is running? If it does,
 the installs are not the cause and the restarts are environmental. If it stays
 up through an idle wake and goes down right after a heavy one, the load is
 implicated after all.
+
+## Idle test result
+
+08:26 — the box booted again (uptime 0 minutes) after an idle period with no
+installs running: the previous wake did nothing but read state at 08:22.
+
+So the restarts happen with no load from this work. They are environmental, not
+caused by the installs, and no window shape avoids them. What that leaves is the
+discipline already in place: short windows that finish and push inside the gap
+between restarts, and the ledger as the record that survives.
