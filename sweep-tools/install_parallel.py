@@ -58,6 +58,18 @@ unsup_path = base / 'reports/unsupported.json'
 if unsup_path.exists():
     unsupported = json.loads(unsup_path.read_text(encoding='utf-8'))
 
+def scan_verdicts():
+    """{name: record} from the store verification stage (last verdict wins)."""
+    vlog = base / 'reports/verify.jsonl'
+    out = {}
+    if vlog.exists():
+        for line in vlog.read_text(encoding='utf-8').splitlines():
+            if line.strip():
+                r = json.loads(line)
+                out[r['name']] = r
+    return out
+
+
 def scan_log():
     """(verified names, unverified names, {name: [timeout limits]})."""
     ok, unverified, timeouts = set(), set(), {}
@@ -364,11 +376,33 @@ if _ledger_store.get('folders') and before < _ledger_store['folders']:
     _gone = [n for n in sorted(logged_ok) if not present(n)]
     print('WARNING: store has %d folders but the ledger recorded %d at %s: %d verified libraries are missing from disk'
           % (before, _ledger_store['folders'], _ledger_store.get('at', '?'), len(_gone)), flush=True)
-missing = [n for n in names if n not in logged_ok and not present(n) and n not in unsupported]
-recheck = [n for n in names if n not in logged_ok and n in unverified and present(n) and n not in unsupported]
-pending = missing + recheck          # close the gap first, re-verify second
-print('catalog=%d store=%d logged_ok=%d unsupported=%d pending=%d'
-      % (len(names), before, len(logged_ok), len(unsupported), len(pending)), flush=True)
+slow_path = base / 'reports/slow.json'
+slow = {}
+if slow_path.exists():
+    try:
+        slow = json.loads(slow_path.read_text(encoding='utf-8'))
+    except Exception:
+        slow = {}
+
+verdicts = scan_verdicts()
+# Present but the gate says it cannot be used: its Python dependency never landed.
+# Those are repaired first, because they are the catalogue claiming a library that
+# does not work. Then names with no folder at all, then plain re-checks.
+repair = [n for n in names if verdicts.get(n, {}).get('verdict') == 'failed'
+          and n not in logged_ok and n not in unsupported and n not in slow]
+missing = [n for n in names if n not in logged_ok and not present(n)
+           and n not in unsupported and n not in slow]
+recheck = [n for n in names if n not in logged_ok and n in unverified and present(n)
+           and n not in unsupported and n not in slow]
+pending = repair + missing + recheck
+_vcount = {}
+for _v in verdicts.values():
+    _vcount[_v['verdict']] = _vcount.get(_v['verdict'], 0) + 1
+print('catalog=%d store=%d logged_ok=%d unsupported=%d pending=%d (repair=%d missing=%d recheck=%d)'
+      % (len(names), before, len(logged_ok), len(unsupported), len(pending),
+         len(repair), len(missing), len(recheck)), flush=True)
+print('VERDICTS at open: verified=%d failed=%d not_checked=%d'
+      % (_vcount.get('verified', 0), _vcount.get('failed', 0), _vcount.get('not_checked', 0)), flush=True)
 
 if os.environ.get('VERIFY_ONLY'):
     for n in os.environ['VERIFY_ONLY'].split(','):
@@ -519,6 +553,11 @@ while pending and time.time() - t0 < BATCH_SECONDS:
             store_names()                              # refresh: folder_after must be current
             with log.open('a', encoding='utf-8') as f:  # serial append, parent only
                 f.write(json.dumps(rec, ensure_ascii=False) + '\n')
+            with (base / 'reports/verify.jsonl').open('a', encoding='utf-8') as vf:
+                vf.write(json.dumps({'name': rec['name'],
+                                     'verdict': 'verified' if rec.get('verified') else 'failed',
+                                     'note': rec.get('verify_note') or (rec.get('stderr') or '')[-160:]},
+                                    ensure_ascii=False) + '\n')
             results.append(rec)
             print('%s exit=%s verified=%s %ss %s' % (rec['name'], rec['exit'], rec.get('verified'),
                   rec.get('seconds'), rec.get('verify_note') or ''), flush=True)
