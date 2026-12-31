@@ -7183,3 +7183,9 @@
 {"name": "fluent_pygments", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "oslo_policy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "dissect_esedb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "none", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "opset", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "opencensus_ext_requests", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ome_zarr_models", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "openml", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "opensearch_mcp_server_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
