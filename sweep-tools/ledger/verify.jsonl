@@ -7157,46 +7157,9 @@
 {"name": "girder_large_image_annotation", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "gruut", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "ema_pytorch", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "img2table", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "iam_rolesanywhere_session", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "instructure_dap_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "huaweicloudsdkevs", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "jeap_pipeline", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "imbalance_xgboost", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "kyrax", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "milksnake", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "minizinc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mapbox", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mflux", "verdict": "failed", "note": "Install timeout 85s"}
-{"name": "lion_pytorch", "verdict": "failed", "note": "Install timeout 85s"}
-{"name": "mcp_gee_sweet", "verdict": "failed", "note": "Install timeout 85s"}
-{"name": "dora_search", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mo_sql_parsing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mkdocs_multirepo_plugin", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mo_parsing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mkdocs_drawio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "molecule_vagrant", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mitreattack_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "nemo_fabric", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "noise", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "oslo_db", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "fluent_pygments", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "oslo_policy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "dissect_esedb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "none", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "opset", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "opencensus_ext_requests", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "ome_zarr_models", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "openml", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "opensearch_mcp_server_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "auto_round", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "piper_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pinterest_api_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "p_tqdm", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "os_brick", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "oslo_limit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "ouster_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "oaklib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "nemo_text_processing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "broadbean", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "faiss_gpu_cu12", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jedi_language_server", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "keyphrase_vectorizers", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "molotov", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "langsmith_mcp_server", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "keepercommander", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "lightly", "verdict": "failed", "note": "Install timeout 95s"}
