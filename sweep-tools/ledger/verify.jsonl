@@ -7170,3 +7170,8 @@
 {"name": "pytracking", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "redis_simple_mq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "robocorp_browser", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sap_ai_sdk_core", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "roc_validator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sahi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "safe_init", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "reproject", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
