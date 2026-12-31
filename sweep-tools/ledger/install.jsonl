@@ -320,3 +320,9 @@
 {"name": "roma", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
 {"name": "optimum_quanto", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
 {"name": "litdata", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "normality", "exit": 1, "seconds": 91.2, "stdout": "  محتاجة من Python: normality\nتنزيل مكتبة normality (1.0.0) تم في /home/sandbox/nightly-apl/nightly-2026-12-10/env/libraries/normality — حزم Python هتتسطّب في الآخر\n  مكتبة normality للغة APL\n  المصدر: https://github.com/AmmarBasha2011/apl-normality\n  تنبيه: المكتبة دي كود بيشتغل بصلاحياتك وقت الاستخدام، زي أي برنامج بتشغله. راجع كودها لو جاية من مصدر مش معروف.\nبنسطّب حزم Python للكل مرة واحدة (1): normality\n  بنسطّب حزم Python: normality\nخلصنا: 0 من 1 مكتبة في 87.8 ثانية، فشل: normality\n", "stderr": "  فشل تثبيت حزم Python: normality\n    \n    note: This error originates from a subprocess, and is likely not a problem with pip.\n  ERROR: Failed to build 'pyicu' when getting requirements to build wheel\nفشل تثبيت مكتبة normality: الحزم دي مش اتسطبت: normality\n", "parallel": 6, "folder_after": false, "restored": true}
+{"name": "torchcrepe", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "vit_pytorch", "exit": -1, "seconds": 95.2, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "onnx2torch_py313", "exit": -1, "seconds": 95.2, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "laya", "exit": -1, "seconds": 95.2, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "mastodon_py", "exit": -1, "seconds": 95.2, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}

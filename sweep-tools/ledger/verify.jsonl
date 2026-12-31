@@ -7123,3 +7123,9 @@
 {"name": "roma", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "optimum_quanto", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "litdata", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "normality", "verdict": "failed", "note": "kely not a problem with pip.\n  ERROR: Failed to build 'pyicu' when getting requirements to build wheel\nفشل تثبيت مكتبة normality: الحزم دي مش اتسطبت: normality\n"}
+{"name": "torchcrepe", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "vit_pytorch", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "onnx2torch_py313", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "laya", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "mastodon_py", "verdict": "failed", "note": "Install timeout 95s"}
