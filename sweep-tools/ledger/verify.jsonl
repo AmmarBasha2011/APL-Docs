@@ -7181,3 +7181,4 @@
 {"name": "scrapinghub_entrypoint_scrapy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "spsdk_pyocd", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "sap_ai_sdk_gen", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "terraform_compliance", "verdict": "failed", "note": "Install timeout 60s"}
