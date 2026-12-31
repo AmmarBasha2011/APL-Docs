@@ -7157,25 +7157,7 @@
 {"name": "girder_large_image_annotation", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "gruut", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "ema_pytorch", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "jedi_language_server", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "keyphrase_vectorizers", "verdict": "failed", "note": "Install timeout 95s"}
-{"name": "molotov", "verdict": "failed", "note": "Install timeout 95s"}
-{"name": "langsmith_mcp_server", "verdict": "failed", "note": "Install timeout 95s"}
-{"name": "keepercommander", "verdict": "failed", "note": "Install timeout 95s"}
-{"name": "lightly", "verdict": "failed", "note": "Install timeout 95s"}
-{"name": "pos3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "psychrolib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "projen", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "py3_validate_email", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "py_radix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "py_lean_pq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "promb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "py_solc_x", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pyavm", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pydgraph", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pydateinfer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pyicloud", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pynautobot", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pypsexec", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pyopenjtalk_plus", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pypura", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyserial_asyncio_fast", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pysigma_pipeline_sysmon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pysigma_pipeline_windows", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyriemann", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
