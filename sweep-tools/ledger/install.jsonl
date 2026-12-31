@@ -497,3 +497,5 @@
 {"name": "infrabot", "exit": -1, "seconds": 20.0, "stderr": "Install timeout 20s", "parallel": 2, "folder_after": false}
 {"name": "jaxued", "exit": -1, "seconds": 20.0, "stderr": "Install timeout 20s", "parallel": 2, "folder_after": false}
 {"name": "kafka_connect_watcher", "exit": -1, "seconds": 80.0, "stderr": "Install timeout 80s", "parallel": 3, "folder_after": true}
+{"name": "litepolis_middleware_rate_limiter", "exit": -1, "seconds": 80.1, "stderr": "Install timeout 80s", "parallel": 3, "folder_after": true}
+{"name": "jupytercor", "exit": -1, "seconds": 80.1, "stderr": "Install timeout 80s", "parallel": 3, "folder_after": true}

@@ -7191,3 +7191,5 @@
 {"name": "infrabot", "verdict": "failed", "note": "Install timeout 20s"}
 {"name": "jaxued", "verdict": "failed", "note": "Install timeout 20s"}
 {"name": "kafka_connect_watcher", "verdict": "failed", "note": "Install timeout 80s"}
+{"name": "litepolis_middleware_rate_limiter", "verdict": "failed", "note": "Install timeout 80s"}
+{"name": "jupytercor", "verdict": "failed", "note": "Install timeout 80s"}
