@@ -7189,3 +7189,4 @@
 {"name": "ome_zarr_models", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "openml", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "opensearch_mcp_server_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "auto_round", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
