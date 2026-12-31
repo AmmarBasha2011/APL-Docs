@@ -7197,3 +7197,4 @@
 {"name": "oslo_limit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "ouster_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "oaklib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nemo_text_processing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
