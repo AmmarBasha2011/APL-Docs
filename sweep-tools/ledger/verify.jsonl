@@ -7162,3 +7162,8 @@
 {"name": "pysigma_pipeline_windows", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "pyriemann", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "python_hosts", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_cmr", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pystardog", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytoshop", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
+{"name": "python_heatclient", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pysindy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
