@@ -7150,3 +7150,9 @@
 {"name": "girder_large_image", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "genai_perf", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "openunmix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gooddata_code_convertors", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "graphene_directives", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gooddata_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gliclass", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "girder_large_image_annotation", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "gruut", "verdict": "failed", "note": "Install timeout 95s"}
