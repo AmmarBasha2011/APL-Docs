@@ -57,3 +57,5 @@ present 7,045, verified 6,665, needs repair 464, never installed 1,511,
 folders 7,075 (high water 7,104). Nothing has regressed; nothing has advanced.
 
 10:41 — booted again (uptime 0 min). Still restarting every few minutes; no window started.
+
+11:04 — booted again (uptime 0 min). No window started.
