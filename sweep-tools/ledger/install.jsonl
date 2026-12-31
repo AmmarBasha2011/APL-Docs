@@ -212,3 +212,15 @@
 {"name": "atomate2", "exit": -1, "seconds": 100.1, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
 {"name": "assemblyline_v4_service", "exit": -1, "seconds": 100.1, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
 {"name": "assemblyline_core", "exit": -1, "seconds": 100.1, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "structuredca", "exit": 0, "seconds": 11.6, "stdout": "مكتبة structuredca 1.0.0 متسطبة بالفعل. للتحديث: عمار مكتبة تحميل structuredca --تحديث\nخلصنا: 1 من 1 مكتبة في 10.2 ثانية\n", "stderr": "", "parallel": 6, "folder_after": true, "verified": true, "verify_note": "ok (entry imports re; 1 requires)"}
+{"name": "aws_solutions_constructs_aws_fargate_stepfunctions", "exit": -1, "seconds": 40.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "aws_cdk_lambda_layer_kubectl_v28", "exit": -1, "seconds": 40.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "kliff", "exit": -1, "seconds": 40.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "serpyco", "exit": -1, "seconds": 40.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "renovosolutions_aws_cdk_aws_sso", "exit": -1, "seconds": 40.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "kliff", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
+{"name": "aws_solutions_constructs_aws_fargate_stepfunctions", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
+{"name": "renovosolutions_aws_cdk_aws_sso", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
+{"name": "saltext_vault", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
+{"name": "aws_cdk_lambda_layer_kubectl_v28", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
+{"name": "serpyco", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
