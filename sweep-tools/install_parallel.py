@@ -254,9 +254,23 @@ def install(name, limit=None):
     env = dict(os.environ, APL_HOME=str(env_home), APL_LIBRARIES=str(store),
                PYTHONIOENCODING='utf-8', HOME='/home/sandbox',
                CC='gcc', CXX='g++', LDSHARED='gcc -shared')
+    # The installer runs pip with --target, which ignores what is already in the
+    # target directory: a library that needs torch re-downloads the whole stack
+    # and never fits a window. When every declared dependency is already
+    # installed, ask the installer to skip its pip step (--بدون-اعتمادات); the
+    # gate still decides whether the library works.
+    args = [py, str(base / 'APL/apl.py'), 'مكتبة', 'تحميل', name]
+    if os.environ.get('SKIP_DEPS_IF_INSTALLED') and existing is not None:
+        try:
+            _meta = json.loads((existing / 'apl-library.json').read_text(encoding='utf-8'))
+            _reqs = _meta.get('requires') or []
+        except Exception:
+            _reqs = []
+        if _reqs and all(dist_installed(r) for r in _reqs):
+            args.append('--بدون-اعتمادات')
     t = time.time()
     try:
-        p = subprocess.run([py, str(base / 'APL/apl.py'), 'مكتبة', 'تحميل', name],
+        p = subprocess.run(args,
                            capture_output=True, text=True, env=env, cwd=str(cwd),
                            timeout=(limit or PER))
         rec = {'name': name, 'exit': p.returncode, 'seconds': round(time.time() - t, 1),
