@@ -53,6 +53,33 @@ import sys
 import time
 import urllib.request
 
+LEDGER_STORE = os.environ.get(
+    "LEDGER_STORE_JSON", "/home/sandbox/nightly-apl/ledger-wt/sweep-tools/ledger/store.json")
+
+
+def library_numbers():
+    """The catalogue's honest numbers, from the install ledger.
+
+    The page shows coverage; without these it does not say what the coverage
+    covers. verified is what passed the import gate, needs_repair is present but
+    unusable, never_installed has no folder at all.
+    """
+    try:
+        d = json.loads(open(LEDGER_STORE, encoding="utf-8").read())
+    except OSError:
+        return None
+    if "catalog" not in d:
+        return None
+    return {
+        "catalog": d.get("catalog"),
+        "installed": d.get("catalog_present"),
+        "verified": d.get("catalog_verified"),
+        "needs_repair": d.get("catalog_needs_repair"),
+        "never_installed": d.get("catalog_never_installed"),
+        "measured_at": d.get("at"),
+    }
+
+
 LIVE_URL = "https://ammarbasha2011.github.io/APL-Docs/status.json"
 
 RECORD_PATHS = ("sweep/{night}/night.json", "reports/night-{night}.json", "night.json")
@@ -66,7 +93,7 @@ ROW_PATHS = {
 
 # The published page reads these top-level keys (tools/build_extras.py, testedBlock).
 SHAPE = [
-    "date", "tested_sha", "tested_catalog", "coverage_mode", "carried_from",
+    "date", "tested_sha", "tested_catalog", "libraries", "coverage_mode", "carried_from",
     "installed_fresh", "reused", "libraries_present_in_catalog",
     "libraries_present_total", "out_of_snapshot_packages",
     "catalog_missing_from_env", "import_check", "examples_pass",
@@ -461,6 +488,8 @@ def build_status(repo, night, cache=None, total_override=None):
         "date": night,
         "tested_sha": sha,
         "tested_catalog": record.get("tested_catalog"),
+        # what the coverage covers: the catalogue's own numbers, from the ledger
+        "libraries": library_numbers(),
         "coverage_mode": coverage_mode,
         "carried_from": record.get("carried_from"),
         "installed_fresh": record.get("installed_fresh"),

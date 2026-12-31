@@ -188,6 +188,14 @@ function testedBlock(st,size){
   }
   any=addRow('الـSHA المختبَر',fmt(st.tested_sha||st.apl_sha),true)||any;
   any=addRow('نوع التغطية',fmt(st.coverage_mode),true)||any;
+  if(st.libraries){
+    var L=st.libraries;
+    any=addRow('مكتبات الكتالوج',cnt(L.catalog))||any;
+    any=addRow('مثبّتة على الجهاز',cnt(L.installed))||any;
+    any=addRow('شغّالة (الفحص عدّى)',cnt(L.verified))||any;
+    any=addRow('محتاجة تصليح',cnt(L.needs_repair))||any;
+    any=addRow('مش متسطبة خالص',cnt(L.never_installed))||any;
+  }
   any=addCarried('حزم متنقّلة من',fmt(st.carried_from))||any;
   any=addRow('اتسطّبت جديدة',cnt(st.installed_fresh))||any;
   any=addRow('اتعاد استخدامها',cnt(st.reused))||any;
