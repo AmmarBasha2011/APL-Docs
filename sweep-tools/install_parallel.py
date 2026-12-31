@@ -361,6 +361,9 @@ def ledger_pull():
         print('ledger: recovered %d records from the committed ledger' % merged, flush=True)
 
 
+_last_push = [0.0]
+
+
 def ledger_push():
     """Commit what was installed, so a restart cannot undo the record."""
     if not LEDGER.exists():
@@ -411,6 +414,7 @@ def ledger_push():
                           capture_output=True, timeout=120)
     if push.returncode != 0:
         print('WARNING: ledger push failed: %s' % push.stderr.decode('utf-8', 'replace')[-200:], flush=True)
+    _last_push[0] = time.time()
 
 
 ledger_pull()
@@ -676,6 +680,10 @@ while pending and time.time() - t0 < BATCH_SECONDS:
             results.append(rec)
             print('%s exit=%s verified=%s %ss %s' % (rec['name'], rec['exit'], rec.get('verified'),
                   rec.get('seconds'), rec.get('verify_note') or ''), flush=True)
+            # a window can be cut at its time limit before the batch ends, and an
+            # unpushed record is work that never happened: push as it lands
+            if time.time() - _last_push[0] > 20:
+                ledger_push()
     landed = [r for r in results if r['exit'] == 0 and r.get('verified')]
     claimed = [r for r in results if r['exit'] == 0 and not r.get('verified')]
     tot['attempted'] += len(results)
