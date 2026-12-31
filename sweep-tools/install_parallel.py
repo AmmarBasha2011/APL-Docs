@@ -325,6 +325,8 @@ def ledger_push():
         'store': str(store),
         'folders': folders,
         'records': sum(1 for line in log.open(encoding='utf-8') if line.strip()),
+        # folders counts partial installs too; verified is what is actually usable
+        'verified': len(scan_log()[0]),
         'at': time.strftime('%Y-%m-%dT%H:%M:%S%z'),
     }, ensure_ascii=False, indent=1), encoding='utf-8')
     subprocess.run(['git', '-C', str(LEDGER), 'add', '-A'], capture_output=True, timeout=60)
