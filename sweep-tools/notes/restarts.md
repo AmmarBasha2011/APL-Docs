@@ -9,6 +9,7 @@ A table beats a feeling. Times are EET.
 | 06:56 | solo repair slot (ema_pytorch, 97s) | 7,127 -> 7,017 | not sampled |
 | 07:13 | 6-worker gap window | home directory briefly unavailable, recovered | not sampled |
 | 07:18 | gap window plus solo repair (zfit) | 7,104 -> 7,030 | not sampled |
+| 07:41 | gap window (keepercommander, lightly) | 7,090 -> 7,030 | not sampled |
 
 ## Memory, measured during real work
 
