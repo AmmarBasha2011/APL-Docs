@@ -7149,3 +7149,4 @@
 {"name": "frontmatter_format", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "girder_large_image", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "genai_perf", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "openunmix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
