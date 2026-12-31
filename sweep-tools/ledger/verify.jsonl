@@ -7161,3 +7161,4 @@
 {"name": "pysigma_pipeline_sysmon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "pysigma_pipeline_windows", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "pyriemann", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_hosts", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
