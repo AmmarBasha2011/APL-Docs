@@ -1,0 +1,3 @@
+{"file": "466-vigenere-break.apl", "ok": true, "seconds": 8.408, "output": "‫ ناجح: المفتاح المكتشف ‬\n‫ ناجح: بداية النص المستعاد ‬\n‫ ناجح: الطول محفوظ ‬\n‫ ناجح: ذهاب وإياب ‬\n‫ المفتاح: lemon ‬\n"}
+{"file": "493-needleman-wunsch.apl", "ok": true, "seconds": 5.556, "output": "‫ ناجح: درجة GATTACA/GCATGCU ‬\n‫ ناجح: محاذاة أولى ‬\n‫ ناجح: محاذاة ثانية ‬\n‫ ناجح: درجة ACGT/AAGT ‬\n‫ ناجح: محاذاة 2 أولى ‬\n‫ ناجح: محاذاة 2 ثانية ‬\n‫ ناجح: تطابق تام ‬\n"}
+{"file": "1009-expression-add-operators.apl", "ok": true, "seconds": 2.839, "output": "‫ ناجح: ستة ‬\n‫ ناجح: ثمانية ‬\n‫ ناجح: أصفار ‬\n‫ ناجح: أصفار فقط ‬\n‫ ناجح: لا حل ‬\n"}
