@@ -7141,3 +7141,4 @@
 {"name": "flet_cli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "exuvia", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "forecasting_tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "piq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
