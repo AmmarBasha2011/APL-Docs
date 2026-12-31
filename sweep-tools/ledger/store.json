@@ -2,12 +2,12 @@
  "store": "/home/sandbox/nightly-apl/nightly-2026-12-10/env/libraries",
  "folders": 7081,
  "folders_high_water": 7104,
- "records": 471,
- "verified": 181,
+ "records": 473,
+ "verified": 183,
  "catalog": 8556,
  "catalog_present": 7051,
- "catalog_verified": 6666,
+ "catalog_verified": 6668,
  "catalog_needs_repair": 463,
  "catalog_never_installed": 1505,
- "at": "2026-12-31T08:11:47+0200"
+ "at": "2026-12-31T08:11:48+0200"
 }
