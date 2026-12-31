@@ -7200,3 +7200,5 @@
 {"name": "mgraph_ai_serverless", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "nlpguard", "verdict": "failed", "note": "Install timeout 80s"}
 {"name": "obs_ws_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "onecompiler", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "paig_evaluation", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
