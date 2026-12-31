@@ -242,3 +242,9 @@
 {"name": "cdk_cloudformation_datadog_monitors_monitor", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
 {"name": "bqscales", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
 {"name": "cdk_certbot_dns_route53", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdktf_cdktf_provider_null", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdktf_cdktf_provider_github", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdktf_cdktf_provider_docker", "exit": -1, "seconds": 70.2, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdk_gitlab_runner", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdk_ec2_key_pair", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdk_stacksets", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
