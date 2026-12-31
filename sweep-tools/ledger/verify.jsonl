@@ -7135,3 +7135,9 @@
 {"name": "django_redis_cache", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
 {"name": "elevenlabs_mcp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "dynamic_network_architectures", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "facebook_wda", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "foxglove_websocket", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flet_desktop", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flet_cli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "exuvia", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "forecasting_tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
