@@ -7171,3 +7171,9 @@
 {"name": "lion_pytorch", "verdict": "failed", "note": "Install timeout 85s"}
 {"name": "mcp_gee_sweet", "verdict": "failed", "note": "Install timeout 85s"}
 {"name": "dora_search", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mo_sql_parsing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mkdocs_multirepo_plugin", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mo_parsing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mkdocs_drawio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "molecule_vagrant", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mitreattack_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
