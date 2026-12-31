@@ -7164,3 +7164,9 @@
 {"name": "keepercommander", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "lightly", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "pos3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "psychrolib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "projen", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py3_validate_email", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py_radix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py_lean_pq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "promb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
