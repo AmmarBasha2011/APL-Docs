@@ -7208,3 +7208,4 @@
 {"name": "pytest_sqlalchemy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "radius_ai_agent_sdk_wallet_web3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "pyquibbler", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
+{"name": "rivusio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
