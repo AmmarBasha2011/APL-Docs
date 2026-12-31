@@ -7190,3 +7190,4 @@
 {"name": "tiled", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "ucxx_cu13", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "adaptix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "vinyldns_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
