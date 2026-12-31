@@ -7194,3 +7194,5 @@
 {"name": "litepolis_middleware_rate_limiter", "verdict": "failed", "note": "Install timeout 80s"}
 {"name": "jupytercor", "verdict": "failed", "note": "Install timeout 80s"}
 {"name": "llm2geneset", "verdict": "failed", "note": "Install timeout 80s"}
+{"name": "localpy", "verdict": "failed", "note": "Install timeout 80s"}
+{"name": "loguru_logger_lite", "verdict": "failed", "note": "Install timeout 80s"}
