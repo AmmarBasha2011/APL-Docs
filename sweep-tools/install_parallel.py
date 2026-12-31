@@ -319,7 +319,7 @@ def ledger_push():
         return
     LEDGER_FILES.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(log, LEDGER_FILES / 'install.jsonl')
-    for extra in ('unsupported.json', 'slow.json', 'verify.jsonl'):
+    for extra in ('unsupported.json', 'slow.json', 'verify.jsonl', 'verify-summary.json'):
         src = base / 'reports' / extra
         if src.exists():
             shutil.copyfile(src, LEDGER_FILES / extra)
