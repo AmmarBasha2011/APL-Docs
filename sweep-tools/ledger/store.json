@@ -1,7 +1,8 @@
 {
  "store": "/home/sandbox/nightly-apl/nightly-2026-12-10/env/libraries",
- "folders": 7042,
- "records": 380,
+ "folders": 7054,
+ "folders_high_water": 7054,
+ "records": 392,
  "verified": 92,
- "at": "2026-12-31T07:04:00+0200"
+ "at": "2026-12-31T07:05:58+0200"
 }
