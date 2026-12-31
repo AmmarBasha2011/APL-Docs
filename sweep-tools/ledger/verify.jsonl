@@ -7187,11 +7187,4 @@
 {"name": "surya_ocr", "verdict": "failed", "note": "Install timeout 60s"}
 {"name": "sumy", "verdict": "failed", "note": "Install timeout 60s"}
 {"name": "tabpfn_client", "verdict": "failed", "note": "Install timeout 60s"}
-{"name": "tiled", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "ucxx_cu13", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "adaptix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "vinyldns_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "asyncio_dgram", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "airflow_supervisor", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "drf_api_logger", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "cerbos_sqlalchemy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "vaxrank", "verdict": "failed", "note": "Install timeout 22s"}
