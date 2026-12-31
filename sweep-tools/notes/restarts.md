@@ -45,3 +45,13 @@ So the restarts happen with no load from this work. They are environmental, not
 caused by the installs, and no window shape avoids them. What that leaves is the
 discipline already in place: short windows that finish and push inside the gap
 between restarts, and the ledger as the record that survives.
+
+## 08:30 – 10:25: two hours, no window finished
+
+Every wake in this stretch read `uptime` and found 0–2 minutes: the box was
+back from a restart each time. No install window was started, because a window
+cut mid-run lands nothing and the push is what counts.
+
+The ledger is where it was at the last successful push: catalogue 8,556,
+present 7,045, verified 6,665, needs repair 464, never installed 1,511,
+folders 7,075 (high water 7,104). Nothing has regressed; nothing has advanced.
