@@ -7102,3 +7102,18 @@
 {"name": "attn_gym", "verdict": "failed", "note": "Install timeout 100s"}
 {"name": "mlx_whisper", "verdict": "failed", "note": "Install timeout 100s"}
 {"name": "mteb", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "fluent_syntax", "verdict": "failed", "note": "requires not installed: fluent.syntax"}
+{"name": "facexlib", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "unstructured_inference", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "rsl_rl_lib", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "x_transformers", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "tinker_cookbook", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "segmentation_models_pytorch", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "rfdetr", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "lhotse", "verdict": "failed", "note": "Install timeout 100s"}
+{"name": "lazr_delegates", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lazr_config", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "argostranslate", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "torchrunx", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "yunchang", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "vector_quantize_pytorch", "verdict": "failed", "note": "Install timeout 95s"}

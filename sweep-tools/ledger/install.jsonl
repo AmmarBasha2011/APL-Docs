@@ -299,3 +299,18 @@
 {"name": "attn_gym", "exit": -1, "seconds": 100.1, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
 {"name": "mlx_whisper", "exit": -1, "seconds": 100.1, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
 {"name": "mteb", "exit": -1, "seconds": 100.1, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "fluent_syntax", "exit": 0, "seconds": 7.8, "stdout": "مكتبة fluent_syntax 1.0.0 متسطبة بالفعل. للتحديث: عمار مكتبة تحميل fluent_syntax --تحديث\nخلصنا: 1 من 1 مكتبة في 7.3 ثانية\n", "stderr": "", "parallel": 6, "folder_after": true, "verified": false, "verify_note": "requires not installed: fluent.syntax"}
+{"name": "facexlib", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "unstructured_inference", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "rsl_rl_lib", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "x_transformers", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "tinker_cookbook", "exit": -1, "seconds": 100.3, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "segmentation_models_pytorch", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "rfdetr", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "lhotse", "exit": -1, "seconds": 100.2, "stderr": "Install timeout 100s", "parallel": 6, "folder_after": true}
+{"name": "lazr_delegates", "exit": 0, "seconds": 8.0, "stdout": "مكتبة lazr_delegates 1.0.0 متسطبة بالفعل. للتحديث: عمار مكتبة تحميل lazr_delegates --تحديث\nخلصنا: 1 من 1 مكتبة في 7.5 ثانية\n", "stderr": "", "parallel": 6, "folder_after": true, "verified": true, "verify_note": "ok (entry imports none; 1 requires)"}
+{"name": "lazr_config", "exit": 0, "seconds": 8.0, "stdout": "مكتبة lazr_config 1.0.0 متسطبة بالفعل. للتحديث: عمار مكتبة تحميل lazr_config --تحديث\nخلصنا: 1 من 1 مكتبة في 7.4 ثانية\n", "stderr": "", "parallel": 6, "folder_after": true, "verified": true, "verify_note": "ok (entry imports none; 1 requires)"}
+{"name": "argostranslate", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "torchrunx", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "yunchang", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
+{"name": "vector_quantize_pytorch", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "folder_after": true}
