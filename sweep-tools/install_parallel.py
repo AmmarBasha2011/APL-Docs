@@ -19,7 +19,7 @@ verified. Names that cannot install on this interpreter at all live in
 reports/unsupported.json with the reason and are never retried.
 """
 import fcntl, json, os, shutil, subprocess, sys, tempfile, time
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, as_completed, wait
 from pathlib import Path
 
 base = Path.home() / 'nightly-apl'
@@ -197,6 +197,9 @@ def verify(name):
         mods = entry_imports(ep)
     except SyntaxError as e:
         return False, 'entry %s does not parse: %s' % (entry, e)
+    # A standard-library import (re, os, json) cannot fail for a missing package;
+    # skipping it removes two subprocesses per library and most of the cost.
+    mods = [m for m in mods if m not in sys.stdlib_module_names]
     for mod in mods:
         ok, note = module_ok(mod)
         if ok is False:
@@ -316,7 +319,7 @@ def ledger_push():
         return
     LEDGER_FILES.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(log, LEDGER_FILES / 'install.jsonl')
-    for extra in ('unsupported.json', 'slow.json'):
+    for extra in ('unsupported.json', 'slow.json', 'verify.jsonl'):
         src = base / 'reports' / extra
         if src.exists():
             shutil.copyfile(src, LEDGER_FILES / extra)
@@ -372,6 +375,51 @@ if os.environ.get('VERIFY_ONLY'):
         n = n.strip()
         if n:
             print(n, verify(n), flush=True)
+    sys.exit(0)
+
+# ---- the store verification stage -------------------------------------------
+# The catalogue says a library is installed because a folder is there. This stage
+# asks the only question that matters: can it actually be used on this box? Every
+# catalogue name with a folder gets a verdict - verified, failed, or not checked
+# in time - and the verdicts are kept, resumable, in reports/verify.jsonl.
+if os.environ.get('VERIFY_STORE'):
+    vlog = base / 'reports/verify.jsonl'
+    limit = float(os.environ.get('VERIFY_LIMIT', '20'))
+    cap = float(os.environ.get('VERIFY_SECONDS', '100'))
+    done = set()
+    if vlog.exists():
+        for line in vlog.read_text(encoding='utf-8').splitlines():
+            if line.strip():
+                done.add(json.loads(line)['name'])
+    queue = [n for n in names if n not in done and present(n)]
+    print('VERIFY: candidates=%d already=%d limit=%gs cap=%ds'
+          % (len(queue), len(done), limit, cap), flush=True)
+    t0 = time.time()
+    counts = {'verified': 0, 'failed': 0, 'not_checked': 0}
+    while queue and time.time() - t0 < cap:
+        batch = queue[:WORKERS]
+        queue = queue[WORKERS:]
+        pool = ThreadPoolExecutor(max_workers=WORKERS)
+        futs = {pool.submit(verify, n): n for n in batch}
+        finished, pending = wait(futs, timeout=limit)
+        pool.shutdown(wait=False)
+        with vlog.open('a', encoding='utf-8') as f:
+            for fut in finished:
+                n = futs[fut]
+                try:
+                    ok, note = fut.result()
+                    verdict = 'verified' if ok else 'failed'
+                except Exception as e:                      # a crash is a failure, named
+                    verdict, note = 'failed', 'gate raised: %s' % e
+                counts[verdict] += 1
+                f.write(json.dumps({'name': n, 'verdict': verdict, 'note': note}, ensure_ascii=False) + '\n')
+            for fut in pending:
+                counts['not_checked'] += 1
+                f.write(json.dumps({'name': futs[fut], 'verdict': 'not_checked',
+                                    'note': 'took longer than %gs' % limit}, ensure_ascii=False) + '\n')
+    print('VERIFY-DONE: this run verified=%d failed=%d not_checked=%d left=%d %.0fs'
+          % (counts['verified'], counts['failed'], counts['not_checked'], len(queue), time.time() - t0), flush=True)
+    ledger_push()
     sys.exit(0)
 
 # ---- names that cannot fit a normal window ----------------------------------
