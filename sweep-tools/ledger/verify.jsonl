@@ -7196,3 +7196,4 @@
 {"name": "llm2geneset", "verdict": "failed", "note": "Install timeout 80s"}
 {"name": "localpy", "verdict": "failed", "note": "Install timeout 80s"}
 {"name": "loguru_logger_lite", "verdict": "failed", "note": "Install timeout 80s"}
+{"name": "nanows", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
