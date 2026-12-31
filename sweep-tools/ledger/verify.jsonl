@@ -7199,3 +7199,4 @@
 {"name": "oaklib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "nemo_text_processing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "broadbean", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "faiss_gpu_cu12", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
