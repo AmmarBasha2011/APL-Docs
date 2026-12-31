@@ -7190,3 +7190,9 @@
 {"name": "openml", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "opensearch_mcp_server_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "auto_round", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "piper_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pinterest_api_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "p_tqdm", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "os_brick", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "oslo_limit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ouster_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
