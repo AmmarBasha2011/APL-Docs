@@ -1,0 +1,53 @@
+{
+ "night": "2026-12-30",
+ "status": "swept, not done",
+ "mode": "nightly full test",
+ "pinned_sha": "646803a",
+ "tested_sha": "646803a",
+ "tested_sha_subject": "merge closed: 5 row(s) verified in the catalog, 0 kept for the next line",
+ "tree": "646803a, main when the 02:15 window of 2026-12-31 opened",
+ "source_env": "nightly-2026-12-10/env (CPython 3.14.11), libraries store nightly-2026-12-10/env/libraries",
+ "store_libraries": 7017,
+ "catalog_libraries": 8527,
+ "store_gap": 1510,
+ "examples_total": 2008,
+ "examples_pass": 2008,
+ "examples_failed": 0,
+ "sweep_rows": 2008,
+ "sweep_ok": 2005,
+ "sweep_timeouts": 3,
+ "rerun_rescued": 3,
+ "still_failing": 0,
+ "covered_ok": 2008,
+ "seconds_per_row": 1.808,
+ "sweep_seconds_total": 3630.4,
+ "rerun": {
+  "budget_seconds": 120,
+  "attempted": 3,
+  "rescued": [
+   "466-vigenere-break.apl",
+   "493-needleman-wunsch.apl",
+   "1009-expression-add-operators.apl"
+  ],
+  "still_failing": [],
+  "detail": {
+   "466-vigenere-break.apl": 8.408,
+   "493-needleman-wunsch.apl": 5.556,
+   "1009-expression-add-operators.apl": 2.839
+  }
+ },
+ "pip_check": "No broken requirements found (interpreter env only)",
+ "stages": {
+  "example_sweep": "COMPLETE 2008 of 2008 rows at 646803a, 2005 ok, 3 timed out at the 10s budget",
+  "rerun_fails": "3 of 3 rescued at a 120s budget (466-vigenere-break.apl 8.408s, 493-needleman-wunsch.apl 5.556s, 1009-expression-add-operators.apl 2.839s), 0 still failing",
+  "suite": "PARTIAL. The harness does not fit a 120s box call (it sets APL_NO_CACHE=1, so every case pays the full library substitution pass). Measured with the harness's own run_case in two chunks: 25 cases ran, 0 failed, 1 SKIP (مساعد with no .out). Of the 205 tests/test_*.py scripts, 2 were run and the rest were not: tests/test_arabic_errors.py alone takes over 100 seconds on a warm box, so the script half cannot be measured within the box's per-call budget.",
+  "bandit": "13 findings at 646803a with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454.",
+  "import_census": "not run",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "blocked: the repository catalog holds 8,527 libraries while the installed store holds 7,017, so 1,510 catalog entries are neither installed nor exercised by any row of this sweep",
+  "fresh_install": "not run"
+ },
+ "cold_box_note": "measured 2026-12-31: the store's tail folders are slow. Reading all 7,017 apl-library.json files takes about four minutes in chunks (0-2000 1.2s, 2000-4000 64s, 4000-6000 29s, 6000-end 38s). After that warm, a library-using case takes 1.0s with the index and 7.3s with APL_NO_CACHE=1.",
+ "note": "Night 2026-12-30 = the 02:15 Cairo window of 2026-12-31 minus one day. Swept at 646803a, main when the window opened: all 2,008 example rows ran, 2,005 passed inside the 10s budget, and the 3 that timed out passed on a solo 120s rerun, so nothing is failing. Bandit measures 13, exactly the baseline. The suite is partial: its cases are green (25 ran, 0 failed, 1 SKIP) but the harness no longer fits a 120s box call and its 205 test scripts could not be measured, since one of them alone takes over 100 seconds. The catalog is 1,510 libraries ahead of the installed store."
+}
