@@ -88,3 +88,28 @@ per wake, one bash call each.
 Also visible at every window: the store held 7,077 folders against a ledger high
 water of 7,104, so 140 libraries the ledger records as verified are no longer on
 disk. They are in the pending queue as repair or missing.
+
+## 11:53: the windows landed nothing because stdin was not /dev/null
+
+After the uptime gate came off, four windows still showed `attempted=N landed=0`
+with every name at exactly the per-name limit. That was not slowness. The APL
+installer asks a question on stdin for a library whose dependencies it has to
+settle, and `subprocess.run` in the worker inherits the window's stdin, so the
+installer sat waiting for an answer until the limit killed it.
+
+The same command, same box, same store, run by hand: localpy 1.3s, llm2geneset
+1.3s, all three of a batch concurrently in 3.4s. `pip install --target` into the
+17,916-entry site-packages: 0.34s. Nothing was ever slow.
+
+With `< /dev/null` on the window command, the next window at 11:51 landed
+2 of 3: nanows verified in 42.5s, mgraph_ai_serverless verified in 56.6s,
+nlpguard timed out at 80s and is not measured. Store 7,083 to 7,086, ledger
+push c9dfd80.
+
+The rule was already in place for the test suite and I had dropped it for the
+gap windows. It is now written into the wake prompt itself, so the window
+command carries it every time.
+
+Landing rate to expect from a window of this shape: about two libraries per
+84 seconds. Against 1,372 missing and 458 to repair, that is roughly 21 hours
+of window time, which is why the long uninterrupted rebuild still matters.
