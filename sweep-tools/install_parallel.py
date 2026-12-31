@@ -438,7 +438,7 @@ if log.exists():
             _attempts[_n] = _attempts.get(_n, 0) + 1
 repair.sort(key=lambda n: _attempts.get(n, 0))
 missing.sort(key=lambda n: _attempts.get(n, 0))
-pending = repair + missing + recheck
+pending = (missing + recheck + repair) if os.environ.get('SKIP_REPAIR') else (repair + missing + recheck)
 _vcount = {}
 for _v in verdicts.values():
     _vcount[_v['verdict']] = _vcount.get(_v['verdict'], 0) + 1
