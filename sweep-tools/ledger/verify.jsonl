@@ -7182,3 +7182,4 @@
 {"name": "oslo_db", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "fluent_pygments", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "oslo_policy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dissect_esedb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
