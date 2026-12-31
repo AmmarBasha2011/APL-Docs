@@ -372,6 +372,10 @@ def ledger_push():
         if src.exists():
             shutil.copyfile(src, LEDGER_FILES / extra)
     folders = len([p for p in store.iterdir() if p.is_dir()])
+    _v = {}
+    for _r in scan_verdicts().values():
+        _v[_r['verdict']] = _v.get(_r['verdict'], 0) + 1
+    _present = [n for n in names if present(n)]
     # A rollback makes the folder count smaller; the ledger must not adopt that as
     # the baseline, or the loss disappears from the numbers. Keep the high-water.
     _prev = {}
@@ -387,6 +391,11 @@ def ledger_push():
         'records': sum(1 for line in log.open(encoding='utf-8') if line.strip()),
         # folders counts partial installs too; verified is what is actually usable
         'verified': len(scan_log()[0]),
+        'catalog': len(names),
+        'catalog_present': len(_present),
+        'catalog_verified': _v.get('verified', 0),
+        'catalog_needs_repair': _v.get('failed', 0),
+        'catalog_never_installed': len(names) - len(_present),
         'at': time.strftime('%Y-%m-%dT%H:%M:%S%z'),
     }, ensure_ascii=False, indent=1), encoding='utf-8')
     subprocess.run(['git', '-C', str(LEDGER), 'add', '-A'], capture_output=True, timeout=60)
