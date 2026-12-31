@@ -7177,3 +7177,6 @@
 {"name": "mkdocs_drawio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "molecule_vagrant", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "mitreattack_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nemo_fabric", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "noise", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "oslo_db", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
