@@ -59,3 +59,32 @@ folders 7,075 (high water 7,104). Nothing has regressed; nothing has advanced.
 10:41 — booted again (uptime 0 min). Still restarting every few minutes; no window started.
 
 11:04 — booted again (uptime 0 min). No window started.
+
+## Correction, 11:49: the uptime gate was the problem, not the box
+
+Every wake from 10:19 to 11:49 read `uptime` as 0 minutes and held without
+running a window. That gate was wrong. Inside those same turns, commands ran
+fine: a git fetch, commit and push completed at 10:25 in 17 seconds, and three
+windows ran to their own timeouts at 11:46 (40s), 11:47 (23s) and 11:48 (85s),
+each ending with a pushed ledger commit.
+
+So `uptime` reading 0 at the start of a turn does not mean a window will be cut.
+It has been true at every wake for the last three hours, and every one of those
+wakes threw away a window that would have finished.
+
+What the windows showed once they were allowed to run:
+
+- 11:46 setup push: ledger 8f563bb -> 99e22cb, store 7,077 folders.
+- 11:47 short window (PER=20): 2 attempted, 0 landed, both exit=-1 at 20s, push a16d455.
+- 11:48 long window (PER=80, 3 workers): 3 attempted, 0 landed, all exit=-1 at
+  80s, store 7,077 -> 7,080, push 1f51259.
+
+exit=-1 is a timeout, not a failure: those names are retried at a longer limit
+and are not measured until they finish.
+
+New shape, written into the wake: no uptime gate, two or three 95-second windows
+per wake, one bash call each.
+
+Also visible at every window: the store held 7,077 folders against a ledger high
+water of 7,104, so 140 libraries the ledger records as verified are no longer on
+disk. They are in the pending queue as repair or missing.
