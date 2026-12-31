@@ -7156,3 +7156,4 @@
 {"name": "gliclass", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "girder_large_image_annotation", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "gruut", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "ema_pytorch", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
