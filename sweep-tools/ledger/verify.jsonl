@@ -7176,3 +7176,8 @@
 {"name": "safe_init", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "reproject", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "snowpipe_streaming", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "scrapli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "silx", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "scrapinghub_entrypoint_scrapy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "spsdk_pyocd", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sap_ai_sdk_gen", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
