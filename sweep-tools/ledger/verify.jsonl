@@ -7175,3 +7175,4 @@
 {"name": "sahi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "safe_init", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "reproject", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "snowpipe_streaming", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
