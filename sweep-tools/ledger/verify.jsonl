@@ -5650,3 +5650,567 @@
 {"name": "job2apply", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "adafruit_circuitpython_busdevice", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "a13x_depinj", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "agwr", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aidoc_validator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "airflow_etl_config", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aliyun_python_sdk_sts", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ahk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "adafruit_circuitpython_requests", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "allure_pytest_bdd", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aiocoap", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "agentstable", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "amara3_xml", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ago", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aiocarrot", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "anyfield", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "async_upnp_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ansitable", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "arpabo", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "astrometry", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ansible_builder", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "atmosp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "apig_wsgi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "anonfile_uploader", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aws_cdk_lambda_layer_kubectl_v28", "verdict": "failed", "note": "requires not installed: aws-cdk.lambda-layer-kubectl-v28"}
+{"name": "approval_utilities", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ascii_chiper", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bababel", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "basemap_data", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bitbully_databases", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aws_cost_calculator_cli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bigdata_cole_framework", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "beancron", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aws_solutions_constructs_aws_fargate_stepfunctions", "verdict": "failed", "note": "requires not installed: aws-solutions-constructs.aws-fargate-stepfunctions"}
+{"name": "bacpypes", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bachai_data_analysis_mcp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "backstop_python_js8call_api", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bioregistry", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "behavex_images", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bx_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "blockkit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "blockrand_q_designer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "c64tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bitgravityzone", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bmcs_cross_section", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "boruta", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bittensor_core", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cabarchive", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "businessfrance_checker", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "brightdata_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "call_center_tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "chatbot_flow", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "chatgpt_automator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cn2date", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ci_ver", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "camb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "clawd_buddy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "capsolver", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "circuitpython_nrf24l01", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "chibi_api", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cml2netbox", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "classic2gz", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "capebase", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "copyparty", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cn_flask_monitoringdashboard", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "colander", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "code_ast", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "colectica_api", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "connector_sdk_types", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "convertorio_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "codemate_ai", "verdict": "failed", "note": "requires not installed: codemate_ai"}
+{"name": "crackle_codec", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "coffea", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "covalence", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "connectedpapers_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "crypto_candle_fetcher", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cv2_gui", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "crimson_tracer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cypher_dsl", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "daqx", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dataclass_csv", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dag_simple", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "custodian", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "csvsort", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "datacleanerpro", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dagster_celery_k8s", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "daisys", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "datamol", "verdict": "failed", "note": "requires not installed: datamol"}
+{"name": "diffidm", "verdict": "failed", "note": "requires not installed: diffidm"}
+{"name": "datrie", "verdict": "failed", "note": "requires not installed: datrie"}
+{"name": "datarobot_predict", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "datatrove", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dedsec_decode", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "desktop_notifier", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "devpi_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "datumesh", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "distil_whisper_fastrtc", "verdict": "failed", "note": "requires not installed: distil-whisper-fastrtc"}
+{"name": "depinfo", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dataiku_api_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dlint", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ducttapedb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "easy_jsonrpc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dns_lexicon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "envpool", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "elasticquery_dsl_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "eve_negotiable_auth", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "epic_logging", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "egyptian", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "django_rest_multiple_models", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dspy_ai_hmoazam", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dj_datatables_view", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fake_firestore", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fabio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fast_free_weather", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fastapi_docs", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fallout", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "face_alignment", "verdict": "failed", "note": "requires not installed: face_alignment"}
+{"name": "fast_flights", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "extra_platforms", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fastapi_injector", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fabricdb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "facets_overview", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fastchat_hq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fastcluster", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flake8_black", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "find_in_pdf", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flexmock", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flake8_simplify", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flitter_lang", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fov_kutina", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "featheros", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flake8_annotations", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flightradarapi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flowgate", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "flake8_tidy_imports", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gather_leads", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "genpy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fragment_qc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "geiffg", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fusion_blossom", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ginzaserver", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gazetteer_matcher", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gps_toolkit_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gethwp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gitmopy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "git_snap", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fritzconnection", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "idf_build_apps", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gtxpoint_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "harborapi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "heroku3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "iflow_mcp_mcp_server_duckdb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "hyputils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "hassette_wire", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "iam_actions", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "hair_editor_agent", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "html2docx", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "iconlib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "grafana_sync", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jupysql", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jax_jumpy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "is_troo", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jupyterlab_git", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jsoncomment", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "infino", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jupyterlab_code_formatter", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "imdclient", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "imgviz", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "isnady", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ipython_sql", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ipydagred3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kobold", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "langchain_voyageai", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jxmlease", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kumoai", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ko_speech_tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "laima", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kriptex", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kanasplit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "langchain_nvidia_ai_endpoints", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "langchain_perplexity", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "langgraph_checkpoint_mysql", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "langchain_azure_ai", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "llm_lab", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "llamacloud_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lbparticles", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "livekit_plugins_hg", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "llmx", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "linkedapi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lead_perfection", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lex4", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lithops", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "large_image", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "libconf", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lhafile", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mandelbench", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mechanicalsoup", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mattermostwrapper", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "llvm2py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "logfmter", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "meeko", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "meerkat_monitor", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "luks_tray", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "m6gp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mandelshtam", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mermaid_cli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lockbot", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mermod", "verdict": "failed", "note": "requires not installed: mermod"}
+{"name": "moment", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mozversion", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mordredcommunity", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "molad", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mkname", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mkdocs_autoapi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "monarchmoney", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mrlee", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "msldap", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mqtt_house", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "micloud", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "multiping", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mysqldb_mcp_server", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "my_timer_daniel", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "multiapp_packager", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nashpy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nemo_fabric_adapters_deepagents", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "multicollections", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nemo_fabric_evidence", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "multiregex", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nicebook", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nguyenpanda", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "napari_plugin_engine", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nvidia_modelopt", "verdict": "failed", "note": "requires not installed: nvidia-modelopt"}
+{"name": "nomic", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nytorch", "verdict": "failed", "note": "requires not installed: nytorch"}
+{"name": "nobe_literate", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "numerizer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nvidia_cutlass", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "objectory", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nsi_designer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nmrglue", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "notion2md", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nsekit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "np_mplchart", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "octav", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "opentsne", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "octodns", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "oslo_reports", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "orange3_regressionwidgets", "verdict": "failed", "note": "requires not installed: orange3-regressionwidgets"}
+{"name": "openrouter_inspector", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "openfoamparser_ilya", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "openstack_toolbox", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "orthography2ipa", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "optlang", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "obspec_utils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "oft_trace", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "paytmchecksum", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "parsion", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "overpy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "panphon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pensa", "verdict": "failed", "note": "requires not installed: pensa"}
+{"name": "pdb_tools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "penvy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "peopledatalabs", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "passphera_core", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pass2csv", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pacrunner", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pattern_discovery_kit", "verdict": "failed", "note": "requires not installed: pattern-discovery-kit"}
+{"name": "pgchangeling", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pl_extension", "verdict": "failed", "note": "requires not installed: pl-extension"}
+{"name": "pinetoken", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pinyintokenizer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pintl", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pinject", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "portman_cli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "postman_collection_test_generator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "powerblog_toolkit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py_iam_expand", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "prince", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "phylo_treetime", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pymbar", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pylint_pytest", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyghidra", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pycolorify", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pydbapi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyfastatools", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pymetrology", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyjarowinkler", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pybaselines", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pymetallic", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pymodoro_timer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pycose", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_boorst", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_ansible", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_cratedb_reporter", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyprind", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pymongosql", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyqt_toast_notification", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pystaticconfiguration", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pysigma_backend_kusto", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pysel_lang", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_doctestplus", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyro4", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyqidian", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_subprocess", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_a2a_f01", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_xdist_worker_stats", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_examples", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_spark", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_tinybird", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_test_groups", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_didl_lite", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_structlog", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_mock_resources", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_unused_fixtures", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pytest_mypy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyvi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyzipserver", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pywinding", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_octaviaclient", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyvrp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_docx_ml6", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pywst", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_natlparks", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "qiskit_ionq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "qig_core", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "qn_scale_ble", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "python_freeipa", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "reflex_release", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "quill_delta", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "qt_uiloader", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ratinabox", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "reno", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "regendoc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "recipe_scrapers", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "research_timeline", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "rios_core", "verdict": "failed", "note": "requires not installed: rios.core"}
+{"name": "rgbterminal", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "redis_data_structures", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "realpython_reader_zasymovych", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sdmx1", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "rpi5_drv8825", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "robotframework_imaplibrary2", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "semanticscholar_datasetapi", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "scikit_bio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "rwslib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "scikit_video", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "rvv", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "s2dl", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sansio_lsp_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "rucio_mcp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "runexp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sf_exit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "semopy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sentences", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sensirion_i2c_sfm3304", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sonic_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "spandrel_extra_arches", "verdict": "failed", "note": "requires not installed: spandrel_extra_arches"}
+{"name": "spatialmath_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "shotgun_api3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "shikou_lib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "soundex", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "simple_dns_poisoning_detector", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "spaceone_dashboard_gen", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "specfuse_orchestrator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sphinx_lint", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "strayl_logging", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sqlalchemy_utc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sphinxcontrib_text_styles", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "stellar_core_prometheus_exporter", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "spiffworkflow", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "stix2_validator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sphinx_idf_theme", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sphobjinv", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "spinesutils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "structured_report", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sysv_ipc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "textbelt_utils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tenzir", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "textual_sortable_datatable", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "subradar", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "supermimic_pytorch", "verdict": "failed", "note": "requires not installed: supermimic-pytorch"}
+{"name": "textsage", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tabulargrpo", "verdict": "failed", "note": "requires not installed: tabulargrpo"}
+{"name": "telus_nfv_taranis", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "terminaluno", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tiddlywiki_parser", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tiktrack", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "trimble_id", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "toolbox_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "transparent_background", "verdict": "failed", "note": "requires not installed: transparent-background"}
+{"name": "tile_image_grid", "verdict": "failed", "note": "requires not installed: tile-image-grid"}
+{"name": "toxiproxy_python", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "twscrape", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tradingeconomics", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "transformations", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tune", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "topojson", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "tonsdkunsafe", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "torch_book", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "unimath", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "unipolator", "verdict": "failed", "note": "requires not installed: unipolator"}
+{"name": "viol", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "usebcrp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "uplink", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "unique_random", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "uass", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "unicad_kit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "voila", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "vamb_abundance_profile", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "verifiableplanformat", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "utf8convert", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "wink_sdk_notification", "verdict": "failed", "note": "requires not installed: wink_sdk_notification"}
+{"name": "yarn_api_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "woku", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "voyager", "verdict": "failed", "note": "requires not installed: voyager"}
+{"name": "xdatool", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "votingsys", "verdict": "failed", "note": "requires not installed: votingsys"}
+{"name": "wink_sdk_ping", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "vrplib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "wsgiproxy2", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "yawe", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "wink_sdk_extranet_property_register", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "xrd_learn", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "adafruit_circuitpython_typing", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ypy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "adafruit_circuitpython_connectionmanager", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "agent_fuse", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aiosubstrate", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aavsoquery", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "zsx_pack", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aes_pkcs5", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ansible_deployer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "yt_dlp_helper", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ac12066uno", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "agent_tooling", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "browzy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "baleh", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "bioblend", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "chompjs", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ccl_flatten_json", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "causalgen", "verdict": "failed", "note": "requires not installed: causalgen"}
+{"name": "canvasapiutils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "artheon_sast", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aprsd_gps_extension", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "artbit_pygame_utils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "biosynth_emg", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "aqdefreader", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "commonnn_clustering", "verdict": "failed", "note": "requires not installed: commonnn-clustering"}
+{"name": "cinecli", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cogclassifier", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "consolekit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "container_guts", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "contrastive_ft", "verdict": "failed", "note": "requires not installed: contrastive-ft"}
+{"name": "codepy", "verdict": "failed", "note": "requires not installed: codepy"}
+{"name": "cm_events", "verdict": "failed", "note": "requires not installed: cm-events"}
+{"name": "codegraph_mcp_server", "verdict": "failed", "note": "requires not installed: codegraph-mcp-server"}
+{"name": "codecarbon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "convmag", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cobisolv", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cvmmlst", "verdict": "failed", "note": "requires not installed: cvmmlst"}
+{"name": "datastory_ai", "verdict": "failed", "note": "requires not installed: datastory-ai"}
+{"name": "cronitor", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "datalizer", "verdict": "failed", "note": "requires not installed: datalizer"}
+{"name": "cuallee", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "crudites", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dependency_metrics", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "crazydoc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "cruxy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dbt_to_cypher", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "deepagents_acp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "direct_formatting_pandas_ods_reader", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "django_unfold_admin_list_filter_dropdown", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "diskcache2", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "enum_mate", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "element_iot_api", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "emtilebatch", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dmengine", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dist_meta", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ecocrop", "verdict": "failed", "note": "requires not installed: ecocrop"}
+{"name": "estival", "verdict": "failed", "note": "requires not installed: estival"}
+{"name": "errfriendly", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dupr", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "docstring_composer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "falken_trace", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "geoequity", "verdict": "failed", "note": "requires not installed: geoequity"}
+{"name": "fundamentus_scraper", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "evotorch", "verdict": "failed", "note": "requires not installed: evotorch"}
+{"name": "fastapi_cloudauth", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "georgeinn", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fastapi_websocket_validation", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fast_readability", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gemini_sre", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "galileo_core", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "fastapi_openapi_plus", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "felloff", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "grpc_requests", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "geotiff_tiler_res", "verdict": "failed", "note": "requires not installed: geotiff_tiler_res"}
+{"name": "hwl_stdlib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "hieudzbahon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gym_trading_env_continuous", "verdict": "failed", "note": "requires not installed: gym-trading-env-continuous"}
+{"name": "graph_context", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "il2cpp_strings_patcher", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "h2o_authn", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ialog", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "hr_platform_sdk", "verdict": "failed", "note": "requires not installed: hr-platform-sdk"}
+{"name": "hsnf", "verdict": "failed", "note": "requires not installed: hsnf"}
+{"name": "icommit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kepler", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "invisible_core", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "k5test", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ipyparallel", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kliff", "verdict": "failed", "note": "requires not installed: kliff"}
+{"name": "kanjize", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "imas_validator", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "indexed_gzip", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lambdatest_sdk_utils", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kws_decoder", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jupysql_plugin", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kyber_py", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "loralib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "leval", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mcp_browser", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "llamasearch_experimentalagents_product_growth", "verdict": "failed", "note": "requires not installed: llamasearch-experimentalagents-product-growth"}
+{"name": "lscript_terminal", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mempy_miladtsx", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mcp_observer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "lsyiot_livegbs_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "maeson", "verdict": "failed", "note": "requires not installed: maeson"}
+{"name": "mechanism", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mdtool", "verdict": "failed", "note": "requires not installed: mdtool"}
+{"name": "langmiddle", "verdict": "failed", "note": "requires not installed: langmiddle"}
+{"name": "mfiles", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "naptha_automcp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ndex2", "verdict": "failed", "note": "requires not installed: ndex2"}
+{"name": "milescoder", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mnemo_cli", "verdict": "failed", "note": "requires not installed: mnemo-cli"}
+{"name": "mocksmith", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mrivis", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "ndtiler", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nemo_fabric_adapters_claude", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mlotsawa", "verdict": "failed", "note": "requires not installed: mlotsawa"}
+{"name": "molecular_columns", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mo_logs", "verdict": "failed", "note": "requires not installed: mo-logs"}
+{"name": "opacus", "verdict": "failed", "note": "requires not installed: opacus"}
+{"name": "neurenix", "verdict": "failed", "note": "requires not installed: neurenix"}
+{"name": "pepq", "verdict": "failed", "note": "requires not installed: pepq"}
+{"name": "nestpython", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nexov", "verdict": "failed", "note": "requires not installed: NeXov"}
+{"name": "paymentsoslib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nemo_fabric_adapters_codex", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "onwords", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "overturemaps", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "physipy", "verdict": "failed", "note": "requires not installed: physipy"}
+{"name": "plotreset", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "nyt_leaderboard_scraper", "verdict": "failed", "note": "requires not installed: nyt-leaderboard-scraper"}
+{"name": "ptl_si", "verdict": "failed", "note": "requires not installed: ptl-si"}
+{"name": "pycodar", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pydoctor", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py_pnadc", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py_rattler", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "protect_my_dir", "verdict": "failed", "note": "requires not installed: protect-my-dir"}
+{"name": "pybatfish", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "prismalog", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pwlreg", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pydantic_vcon", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pypinyin_dict", "verdict": "failed", "note": "requires not installed: pypinyin-dict"}
+{"name": "polyinfer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
