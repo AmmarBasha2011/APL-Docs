@@ -7191,3 +7191,4 @@
 {"name": "hydra_submitit_launcher", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "aibridge_test", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
 {"name": "aspubsub", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
+{"name": "aws_stuff_doer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
