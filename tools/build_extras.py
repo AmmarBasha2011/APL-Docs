@@ -191,8 +191,9 @@ function testedBlock(st,size){
   if(st.libraries){
     var L=st.libraries;
     any=addRow('مكتبات الكتالوج',cnt(L.catalog))||any;
-    any=addRow('مثبّتة على الجهاز',cnt(L.installed))||any;
-    any=addRow('شغّالة (الفحص عدّى)',cnt(L.verified))||any;
+    any=addRow('موجودة على الجهاز دلوقتي',cnt(L.installed))||any;
+    any=addRow('شغّالة وقت الفحص (مش شرط موجودة دلوقتي)',cnt(L.verified))||any;
+    if(L.verified_present_now!=null){any=addRow('متحقّقة وموجودة دلوقتي',cnt(L.verified_present_now))||any;}
     any=addRow('محتاجة تصليح',cnt(L.needs_repair))||any;
     any=addRow('مش متسطبة خالص',cnt(L.never_installed))||any;
   }

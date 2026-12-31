@@ -375,10 +375,17 @@ def ledger_push():
         if src.exists():
             shutil.copyfile(src, LEDGER_FILES / extra)
     folders = len([p for p in store.iterdir() if p.is_dir()])
+    _recs = scan_verdicts()
     _v = {}
-    for _r in scan_verdicts().values():
+    for _r in _recs.values():
         _v[_r['verdict']] = _v.get(_r['verdict'], 0) + 1
     _present = [n for n in names if present(n)]
+    # A verdict records a check that happened in the past; it does not say the
+    # folder is still on disk. Keep the two counts apart so neither can be read
+    # as the other.
+    _verified_recorded = [n for n, _r in _recs.items() if _r.get('verdict') == 'verified']
+    _present_set = set(_present)
+    _verified_present = [n for n in _verified_recorded if n in _present_set]
     # A rollback makes the folder count smaller; the ledger must not adopt that as
     # the baseline, or the loss disappears from the numbers. Keep the high-water.
     _prev = {}
@@ -397,6 +404,13 @@ def ledger_push():
         'catalog': len(names),
         'catalog_present': len(_present),
         'catalog_verified': _v.get('verified', 0),
+        'verified_recorded': len(_verified_recorded),
+        'verified_and_present_now': len(_verified_present),
+        'meaning': ('verified_recorded is how many libraries a past check recorded as '
+                    'verified; their folder may be gone now. verified_and_present_now is '
+                    'how many of those still have a folder on disk at the timestamp below. '
+                    'catalog_present, folders, catalog_needs_repair and '
+                    'catalog_never_installed are all as of that timestamp.'),
         'catalog_needs_repair': _v.get('failed', 0),
         'catalog_never_installed': len(names) - len(_present),
         'at': time.strftime('%Y-%m-%dT%H:%M:%S%z'),
@@ -435,6 +449,15 @@ if _ledger_baseline and before < _ledger_baseline:
     _gone = [n for n in sorted(logged_ok) if not present(n)]
     print('WARNING: store has %d folders but the ledger recorded %d at %s: %d verified libraries are missing from disk'
           % (before, _ledger_baseline, _ledger_store.get('at', '?'), len(_gone)), flush=True)
+
+if os.environ.get('LEDGER_ONLY'):
+    # Refresh the record without running a window: when the store is being rolled
+    # back, an install would only be undone, but the numbers still have to say
+    # what is on disk right now.
+    ledger_push()
+    print('LEDGER_ONLY: store.json rewritten and pushed, no window run', flush=True)
+    raise SystemExit(0)
+
 slow_path = base / 'reports/slow.json'
 slow = {}
 if slow_path.exists():
