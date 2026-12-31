@@ -224,3 +224,9 @@
 {"name": "saltext_vault", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
 {"name": "aws_cdk_lambda_layer_kubectl_v28", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
 {"name": "serpyco", "exit": -1, "seconds": 40.2, "stderr": "Install timeout 90s", "parallel": 6, "folder_after": true}
+{"name": "saltext_vault", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 94.9978s", "parallel": 6, "per": 94.99775815010071, "folder_after": true}
+{"name": "aws_cdk_lambda_layer_kubectl_v28", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 94.9995s", "parallel": 6, "per": 94.99948596954346, "folder_after": true}
+{"name": "renovosolutions_aws_cdk_aws_sso", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 94.9992s", "parallel": 6, "per": 94.99917578697205, "folder_after": true}
+{"name": "kliff", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 94.9993s", "parallel": 6, "per": 94.99927616119385, "folder_after": true}
+{"name": "aws_solutions_constructs_aws_fargate_stepfunctions", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 94.9994s", "parallel": 6, "per": 94.9993691444397, "folder_after": true}
+{"name": "serpyco", "exit": -1, "seconds": 95.1, "stderr": "Install timeout 95s", "parallel": 6, "per": 94.99996614456177, "folder_after": true}
