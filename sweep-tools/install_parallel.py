@@ -372,9 +372,18 @@ def ledger_push():
         if src.exists():
             shutil.copyfile(src, LEDGER_FILES / extra)
     folders = len([p for p in store.iterdir() if p.is_dir()])
+    # A rollback makes the folder count smaller; the ledger must not adopt that as
+    # the baseline, or the loss disappears from the numbers. Keep the high-water.
+    _prev = {}
+    try:
+        _prev = json.loads((LEDGER_FILES / 'store.json').read_text(encoding='utf-8'))
+    except Exception:
+        _prev = {}
+    _high = max(folders, _prev.get('folders_high_water') or 0, _prev.get('folders') or 0)
     (LEDGER_FILES / 'store.json').write_text(json.dumps({
         'store': str(store),
         'folders': folders,
+        'folders_high_water': _high,
         'records': sum(1 for line in log.open(encoding='utf-8') if line.strip()),
         # folders counts partial installs too; verified is what is actually usable
         'verified': len(scan_log()[0]),
@@ -408,10 +417,11 @@ if (LEDGER_FILES / 'store.json').exists():
         _ledger_store = json.loads((LEDGER_FILES / 'store.json').read_text(encoding='utf-8'))
     except Exception:
         _ledger_store = {}
-if _ledger_store.get('folders') and before < _ledger_store['folders']:
+_ledger_baseline = _ledger_store.get('folders_high_water') or _ledger_store.get('folders')
+if _ledger_baseline and before < _ledger_baseline:
     _gone = [n for n in sorted(logged_ok) if not present(n)]
     print('WARNING: store has %d folders but the ledger recorded %d at %s: %d verified libraries are missing from disk'
-          % (before, _ledger_store['folders'], _ledger_store.get('at', '?'), len(_gone)), flush=True)
+          % (before, _ledger_baseline, _ledger_store.get('at', '?'), len(_gone)), flush=True)
 slow_path = base / 'reports/slow.json'
 slow = {}
 if slow_path.exists():
@@ -609,7 +619,7 @@ if os.environ.get('STORE_REPAIR_SECONDS'):
     cap = float(os.environ['STORE_REPAIR_SECONDS'])
     gone = [n for n in sorted(logged_ok) if not present(n)]
     print('REPAIR: store=%d ledger=%d delta=%+d missing-verified=%d cap=%ds'
-          % (before, _ledger_store.get('folders', before), before - _ledger_store.get('folders', before),
+          % (before, _ledger_baseline or before, before - (_ledger_baseline or before),
              len(gone), cap), flush=True)
     t0 = time.time()
     repaired = failed = 0
