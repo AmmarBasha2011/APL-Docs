@@ -7190,3 +7190,4 @@
 {"name": "vaxrank", "verdict": "failed", "note": "Install timeout 22s"}
 {"name": "infrabot", "verdict": "failed", "note": "Install timeout 20s"}
 {"name": "jaxued", "verdict": "failed", "note": "Install timeout 20s"}
+{"name": "kafka_connect_watcher", "verdict": "failed", "note": "Install timeout 80s"}
