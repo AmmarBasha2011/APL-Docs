@@ -7157,3 +7157,9 @@
 {"name": "girder_large_image_annotation", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "gruut", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "ema_pytorch", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "hashin", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "htmlbuilder", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "django_defender", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "gxformat2", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "datapackage", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "derivative", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
