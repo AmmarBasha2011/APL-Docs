@@ -7072,3 +7072,9 @@
 {"name": "django_defender", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "dimorphite_dl", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "django_ical", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "jks", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "evdev", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "stomp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyasyncore", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "prody", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "sfepy", "verdict": "failed", "note": "Install timeout 110s"}
