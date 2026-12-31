@@ -7129,3 +7129,9 @@
 {"name": "onnx2torch_py313", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "laya", "verdict": "failed", "note": "Install timeout 95s"}
 {"name": "mastodon_py", "verdict": "failed", "note": "Install timeout 95s"}
+{"name": "django_organizations", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "eventsourcing_sqlalchemy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "etcd3gw", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "django_redis_cache", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
+{"name": "elevenlabs_mcp", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "dynamic_network_architectures", "verdict": "failed", "note": "Install timeout 95s"}
