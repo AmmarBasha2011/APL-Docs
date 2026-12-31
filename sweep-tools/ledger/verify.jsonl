@@ -7163,3 +7163,4 @@
 {"name": "huaweicloudsdkevs", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "jeap_pipeline", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "imbalance_xgboost", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "kyrax", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
