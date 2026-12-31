@@ -212,7 +212,7 @@ def verify(name):
     return True, note
 
 
-def install(name):
+def install(name, limit=None):
     # APL_HOME must be the nightly env: the install target is derived from it.
     # HOME stays shared because APL's bundled Python keeps its pip bootstrap
     # there, and this box's bundled 3.11 was built with clang while clang++ is
@@ -224,7 +224,8 @@ def install(name):
     t = time.time()
     try:
         p = subprocess.run([py, str(base / 'APL/apl.py'), 'مكتبة', 'تحميل', name],
-                           capture_output=True, text=True, env=env, cwd=str(cwd), timeout=PER)
+                           capture_output=True, text=True, env=env, cwd=str(cwd),
+                           timeout=(limit or PER))
         rec = {'name': name, 'exit': p.returncode, 'seconds': round(time.time() - t, 1),
                'stdout': p.stdout[-600:], 'stderr': p.stderr[-600:], 'parallel': WORKERS}
     except subprocess.TimeoutExpired:
@@ -373,10 +374,11 @@ if os.environ.get('STORE_REPAIR_SECONDS'):
     repaired = failed = 0
     queue = gone[:]
     while queue and time.time() - t0 < cap:
+        left = cap - (time.time() - t0)
         batch = queue[:WORKERS]
         queue = queue[WORKERS:]
         with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-            futures = {pool.submit(install, n): n for n in batch}
+            futures = {pool.submit(install, n, max(30.0, left)): n for n in batch}
             for fut in as_completed(futures):
                 rec = fut.result()
                 store_names()
