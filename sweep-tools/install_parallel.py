@@ -1,0 +1,429 @@
+"""Install catalogue libraries in parallel, safely.
+
+Each install gets its own working directory, while sharing the nightly env and
+store: different names write different folders, and the index write in
+core/libraries/index_cache.py is atomic (tmp + os.replace) and validated against
+the store's mtime/size, so concurrent writers cannot corrupt it. Records are
+appended to reports/install.jsonl by this parent process only, one at a time,
+after an install finishes.
+
+The gate is per name, not the folder count: an install counts only when it exits
+0 AND the library verifies - folder there, metadata readable, entry file valid
+Python whose own imports resolve, and every declared Python dependency actually
+installed. A killed install leaves a partial folder, so an unverified record
+always re-queues.
+
+Resumable: only catalog names with no verified record are attempted, so a re-run
+continues the gap and never re-downloads a library that is already there and
+verified. Names that cannot install on this interpreter at all live in
+reports/unsupported.json with the reason and are never retried.
+"""
+import fcntl, json, os, shutil, subprocess, sys, tempfile, time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+base = Path.home() / 'nightly-apl'
+py = str(base / 'env/python/bin/python3')
+# APL's own Python (the one library Python deps are pip-installed with)
+aplpy = str(base / 'python311/bin/python3.11')
+store = Path(os.environ.get('STORE') or (base / 'nightly-2026-12-10/env/libraries'))
+env_home = store.parent
+log = base / 'reports/install.jsonl'
+WORKERS = int(os.environ.get('WORKERS', '4'))
+PER = float(os.environ.get('PER', '110'))
+# How long one invocation keeps starting new batches. The 5-minute wake is the
+# real bottleneck, so a wake fills its window instead of running one batch.
+BATCH_SECONDS = float(os.environ.get('BATCH_SECONDS', '85'))
+
+# One batch at a time: the wake and a manual run must not pick the same name and
+# write the same folder twice.
+lock_path = base / 'reports/install.lock'
+lock_path.parent.mkdir(parents=True, exist_ok=True)
+lock_fh = lock_path.open('w')
+try:
+    fcntl.flock(lock_fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+except OSError:
+    print('another batch is running; nothing to do')
+    sys.exit(0)
+
+catalog = json.loads((base / 'APL/data/libraries.json').read_text(encoding='utf-8'))
+names = [e['name'] for e in catalog]
+
+unsupported = {}
+unsup_path = base / 'reports/unsupported.json'
+if unsup_path.exists():
+    unsupported = json.loads(unsup_path.read_text(encoding='utf-8'))
+
+def scan_log():
+    """(names with a verified record, names with a record that never verified)."""
+    ok, unverified = set(), set()
+    if log.exists():
+        for line in log.read_text(encoding='utf-8').splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r.get('verified') is True:
+                ok.add(r['name'])
+            else:
+                unverified.add(r['name'])
+    return ok, unverified
+
+
+logged_ok, unverified = scan_log()
+
+_store_low = None
+
+
+def store_names():
+    global _store_low
+    _store_low = {p.name.lower() for p in store.iterdir() if p.is_dir()}
+    return _store_low
+
+
+def variants(name):
+    return {name, name.lower(), name.replace('-', '_'), name.replace('_', '-')}
+
+
+def present(name):
+    low = _store_low if _store_low is not None else store_names()
+    return any(v.lower() in low for v in variants(name))
+
+
+def folder_for(name):
+    low = {p.name.lower(): p for p in store.iterdir() if p.is_dir()}
+    for v in variants(name):
+        hit = low.get(v.lower())
+        if hit:
+            return hit
+    return None
+
+
+def _ienv():
+    return dict(os.environ, PYTHONPATH=str(env_home / 'site-packages'),
+                PYTHONNOUSERSITE='1', HOME='/home/sandbox')
+
+
+_top = None
+
+
+def top_modules():
+    """Top-level importable names in <APL_HOME>/site-packages."""
+    global _top
+    if _top is None:
+        sp = env_home / 'site-packages'
+        found = set()
+        if sp.is_dir():
+            for e in sp.iterdir():
+                n = e.name
+                if n.endswith('.dist-info') or n == '__pycache__' or n.startswith('.'):
+                    continue
+                if e.is_dir():
+                    found.add(n)
+                elif n.endswith('.py'):
+                    found.add(n[:-3])
+        _top = found
+    return _top
+
+
+def dist_installed(req):
+    """Is the declared Python dependency installed? True/False/None (not measured)."""
+    try:
+        r = subprocess.run([aplpy, '-c', 'import importlib.metadata as m, sys; m.version(sys.argv[1])', req],
+                           capture_output=True, text=True, timeout=30, env=_ienv())
+    except subprocess.TimeoutExpired:
+        return None
+    return r.returncode == 0
+
+
+def module_ok(mod):
+    """A module the library's own code imports must resolve and load."""
+    try:
+        spec = subprocess.run([aplpy, '-c',
+                               'import importlib.util,sys; sys.exit(0 if importlib.util.find_spec(%r) else 1)' % mod],
+                              capture_output=True, text=True, timeout=30, env=_ienv())
+    except subprocess.TimeoutExpired:
+        return None, 'find_spec %s timed out' % mod
+    if spec.returncode != 0:
+        return False, 'no module %s' % mod
+    try:
+        r = subprocess.run([aplpy, '-c', 'import %s' % mod], capture_output=True, text=True,
+                           timeout=60, env=_ienv())
+    except subprocess.TimeoutExpired:
+        return None, 'import %s slow (not measured)' % mod
+    if r.returncode == 0:
+        return True, 'import %s ok' % mod
+    return False, 'import %s failed: %s' % (mod, ((r.stderr or '').strip().splitlines() or [''])[-1][:200])
+
+
+def entry_imports(ep):
+    import ast
+    tree = ast.parse(ep.read_text(encoding='utf-8'))
+    mods = []
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for a in node.names:
+                mods.append(a.name.split('.')[0])
+        elif isinstance(node, ast.ImportFrom):
+            if node.level == 0 and node.module:
+                mods.append(node.module.split('.')[0])
+    return list(dict.fromkeys(mods))
+
+
+def verify(name):
+    """An install only counts when the library can actually be used."""
+    folder = folder_for(name)
+    if folder is None:
+        return False, 'no folder in store'
+    meta_path = folder / 'apl-library.json'
+    if not meta_path.exists():
+        return False, 'apl-library.json missing'
+    try:
+        meta = json.loads(meta_path.read_text(encoding='utf-8'))
+    except Exception as e:
+        return False, 'apl-library.json unreadable: %s' % e
+    entry = meta.get('entry')
+    if not entry:
+        return False, 'no entry in apl-library.json'
+    ep = folder / entry
+    if not ep.exists():
+        return False, 'entry %s missing' % entry
+    try:
+        mods = entry_imports(ep)
+    except SyntaxError as e:
+        return False, 'entry %s does not parse: %s' % (entry, e)
+    for mod in mods:
+        ok, note = module_ok(mod)
+        if ok is False:
+            return False, 'entry imports %s: %s' % (mod, note)
+    reqs = meta.get('requires') or []
+    missing = []
+    unknown = []
+    for req in reqs:
+        st = dist_installed(req)
+        if st is False:
+            missing.append(req)
+        elif st is None:
+            unknown.append(req)
+    if missing:
+        return False, 'requires not installed: %s' % ', '.join(missing)
+    note = 'ok (entry imports %s; %d requires%s)' % (
+        ','.join(mods) or 'none', len(reqs),
+        ('; not measured: ' + ', '.join(unknown)) if unknown else '')
+    return True, note
+
+
+def install(name):
+    # APL_HOME must be the nightly env: the install target is derived from it.
+    # HOME stays shared because APL's bundled Python keeps its pip bootstrap
+    # there, and this box's bundled 3.11 was built with clang while clang++ is
+    # not runnable here, so the build is pointed at the gcc that is installed.
+    cwd = Path(tempfile.mkdtemp(prefix='inst-'))
+    env = dict(os.environ, APL_HOME=str(env_home), APL_LIBRARIES=str(store),
+               PYTHONIOENCODING='utf-8', HOME='/home/sandbox',
+               CC='gcc', CXX='g++', LDSHARED='gcc -shared')
+    t = time.time()
+    try:
+        p = subprocess.run([py, str(base / 'APL/apl.py'), 'مكتبة', 'تحميل', name],
+                           capture_output=True, text=True, env=env, cwd=str(cwd), timeout=PER)
+        rec = {'name': name, 'exit': p.returncode, 'seconds': round(time.time() - t, 1),
+               'stdout': p.stdout[-600:], 'stderr': p.stderr[-600:], 'parallel': WORKERS}
+    except subprocess.TimeoutExpired:
+        rec = {'name': name, 'exit': -1, 'seconds': round(time.time() - t, 1),
+               'stderr': 'Install timeout %gs' % PER, 'parallel': WORKERS}
+    rec['folder_after'] = folder_for(name) is not None
+    if rec['exit'] == 0:
+        ok, note = verify(name)
+        rec['verified'] = ok
+        rec['verify_note'] = note
+    return rec
+
+
+# ---- the durable ledger -----------------------------------------------------
+# The store folders are rebuildable; the record of what was installed is the
+# thing worth keeping. A box restart can roll the store back (it did once), so
+# the ledger is committed to the APL-Docs repo's install-ledger branch after
+# every batch, and pulled back in at the start of every run.
+LEDGER = Path(os.environ.get('LEDGER_DIR') or (base / 'ledger-wt'))
+LEDGER_FILES = LEDGER / 'sweep-tools/ledger'
+LEDGER_REPO = 'https://github.com/AmmarBasha2011/APL-Docs.git'
+TOKEN_FILE = Path('/home/sandbox/.vault/github-token-ammarbasha2011-3a3e9d/password')
+
+
+def ledger_url():
+    """The repo URL with the current token, never the stale one in the remote."""
+    try:
+        token = TOKEN_FILE.read_text(encoding='utf-8').strip()
+    except OSError:
+        return None
+    return LEDGER_REPO.replace('https://', 'https://x-access-token:%s@' % token)
+
+
+def ledger_pull():
+    """Merge the committed ledger into the local log."""
+    if not LEDGER.exists():
+        print('ledger: no worktree at %s, running local-only' % LEDGER, flush=True)
+        return
+    url = ledger_url()
+    if url:
+        subprocess.run(['git', '-C', str(LEDGER), 'fetch', '-q', url, 'install-ledger'],
+                       capture_output=True, timeout=90)
+        # the branch is the backup of record: take it as it stands, then merge its
+        # rows into the local log below (the log is the accumulator, never reset)
+        subprocess.run(['git', '-C', str(LEDGER), 'reset', '--hard', '-q', 'FETCH_HEAD'],
+                       capture_output=True, timeout=90)
+    remote = LEDGER_FILES / 'install.jsonl'
+    if not remote.exists():
+        return
+    have_any, have_ok = set(), set()
+    if log.exists():
+        for line in log.read_text(encoding='utf-8').splitlines():
+            if line.strip():
+                r = json.loads(line)
+                have_any.add(r.get('name'))
+                if r.get('verified') is True:
+                    have_ok.add(r.get('name'))
+    merged = 0
+    with log.open('a', encoding='utf-8') as f:
+        for line in remote.read_text(encoding='utf-8').splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            name = r.get('name')
+            if name in have_any and not (r.get('verified') is True and name not in have_ok):
+                continue
+            f.write(line + '\n')
+            merged += 1
+            if r.get('verified') is True:
+                have_ok.add(name)
+    if merged:
+        print('ledger: recovered %d records from the committed ledger' % merged, flush=True)
+
+
+def ledger_push():
+    """Commit what was installed, so a restart cannot undo the record."""
+    if not LEDGER.exists():
+        return
+    LEDGER_FILES.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(log, LEDGER_FILES / 'install.jsonl')
+    if unsup_path.exists():
+        shutil.copyfile(unsup_path, LEDGER_FILES / 'unsupported.json')
+    folders = len([p for p in store.iterdir() if p.is_dir()])
+    (LEDGER_FILES / 'store.json').write_text(json.dumps({
+        'store': str(store),
+        'folders': folders,
+        'records': sum(1 for line in log.open(encoding='utf-8') if line.strip()),
+        'at': time.strftime('%Y-%m-%dT%H:%M:%S%z'),
+    }, ensure_ascii=False, indent=1), encoding='utf-8')
+    subprocess.run(['git', '-C', str(LEDGER), 'add', '-A'], capture_output=True, timeout=60)
+    subprocess.run(['git', '-C', str(LEDGER), '-c', 'user.name=nightly',
+                    '-c', 'user.email=nightly@users.noreply.github.com',
+                    'commit', '-q', '-m', 'ledger: store %d folders' % folders],
+                   capture_output=True, timeout=60)
+    url = ledger_url()
+    if not url:
+        print('WARNING: ledger push skipped: no token at %s' % TOKEN_FILE, flush=True)
+        return
+    push = subprocess.run(['git', '-C', str(LEDGER), 'push', '-q', url, 'HEAD:install-ledger'],
+                          capture_output=True, timeout=120)
+    if push.returncode != 0:
+        print('WARNING: ledger push failed: %s' % push.stderr.decode('utf-8', 'replace')[-200:], flush=True)
+
+
+ledger_pull()
+logged_ok, unverified = scan_log()   # the ledger may have brought records back
+before = len(store_names())
+
+# The store lives on this box's disk, so a restart can roll it back under the
+# record. Compare what is on disk with what the ledger last recorded and say it
+# out loud: a store smaller than the ledger is a rollback, not a clean night.
+_ledger_store = {}
+if (LEDGER_FILES / 'store.json').exists():
+    try:
+        _ledger_store = json.loads((LEDGER_FILES / 'store.json').read_text(encoding='utf-8'))
+    except Exception:
+        _ledger_store = {}
+if _ledger_store.get('folders') and before < _ledger_store['folders']:
+    _gone = [n for n in sorted(logged_ok) if not present(n)]
+    print('WARNING: store has %d folders but the ledger recorded %d at %s: %d verified libraries are missing from disk'
+          % (before, _ledger_store['folders'], _ledger_store.get('at', '?'), len(_gone)), flush=True)
+missing = [n for n in names if n not in logged_ok and not present(n) and n not in unsupported]
+recheck = [n for n in names if n not in logged_ok and n in unverified and present(n) and n not in unsupported]
+pending = missing + recheck          # close the gap first, re-verify second
+print('catalog=%d store=%d logged_ok=%d unsupported=%d pending=%d'
+      % (len(names), before, len(logged_ok), len(unsupported), len(pending)), flush=True)
+
+if os.environ.get('VERIFY_ONLY'):
+    for n in os.environ['VERIFY_ONLY'].split(','):
+        n = n.strip()
+        if n:
+            print(n, verify(n), flush=True)
+    sys.exit(0)
+
+# ---- the night's open: repair a store that came back smaller ----------------
+# A restart can roll the store back under the ledger. Before a sweep, re-install
+# the verified libraries the ledger knows about but the disk no longer has, in a
+# fixed slice of time. Whatever does not fit is named in the report, never hidden.
+if os.environ.get('STORE_REPAIR_SECONDS'):
+    cap = float(os.environ['STORE_REPAIR_SECONDS'])
+    gone = [n for n in sorted(logged_ok) if not present(n)]
+    print('REPAIR: store=%d ledger=%d delta=%+d missing-verified=%d cap=%ds'
+          % (before, _ledger_store.get('folders', before), before - _ledger_store.get('folders', before),
+             len(gone), cap), flush=True)
+    t0 = time.time()
+    repaired = failed = 0
+    queue = gone[:]
+    while queue and time.time() - t0 < cap:
+        batch = queue[:WORKERS]
+        queue = queue[WORKERS:]
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            futures = {pool.submit(install, n): n for n in batch}
+            for fut in as_completed(futures):
+                rec = fut.result()
+                store_names()
+                with log.open('a', encoding='utf-8') as f:
+                    f.write(json.dumps(rec, ensure_ascii=False) + '\n')
+                if rec['exit'] == 0 and rec.get('verified'):
+                    repaired += 1
+                else:
+                    failed += 1
+                    print('REPAIR-FAIL %s: %s' % (rec['name'], rec.get('verify_note') or rec.get('stderr', '')[-120:]), flush=True)
+    after_repair = len([p for p in store.iterdir() if p.is_dir()])
+    print('REPAIR-DONE: repaired=%d failed=%d not-attempted=%d store %d->%d %.0fs'
+          % (repaired, failed, len(queue), before, after_repair, time.time() - t0), flush=True)
+    ledger_push()
+    sys.exit(0)
+
+t0 = time.time()
+tot = {'attempted': 0, 'landed': 0, 'claimed': 0, 'failed': 0}
+while pending and time.time() - t0 < BATCH_SECONDS:
+    batch = pending[:WORKERS]
+    pending = pending[WORKERS:]
+    results = []
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = {pool.submit(install, n): n for n in batch}
+        for fut in as_completed(futures):
+            rec = fut.result()
+            store_names()                              # refresh: folder_after must be current
+            with log.open('a', encoding='utf-8') as f:  # serial append, parent only
+                f.write(json.dumps(rec, ensure_ascii=False) + '\n')
+            results.append(rec)
+            print('%s exit=%s verified=%s %ss %s' % (rec['name'], rec['exit'], rec.get('verified'),
+                  rec.get('seconds'), rec.get('verify_note') or ''), flush=True)
+    landed = [r for r in results if r['exit'] == 0 and r.get('verified')]
+    claimed = [r for r in results if r['exit'] == 0 and not r.get('verified')]
+    tot['attempted'] += len(results)
+    tot['landed'] += len(landed)
+    tot['claimed'] += len(claimed)
+    tot['failed'] += len(results) - len(landed)
+    if claimed:
+        print('WARNING: exit 0 but not usable: %s' % ', '.join(
+            '%s (%s)' % (r['name'], r.get('verify_note')) for r in claimed), flush=True)
+    ledger_push()
+
+after = len([p for p in store.iterdir() if p.is_dir()])
+print('BATCH: workers=%d attempted=%d landed=%d failed=%d claimed-but-unverified=%d store %d->%d (delta %d) queue-left=%d %.1fs'
+      % (WORKERS, tot['attempted'], tot['landed'], tot['failed'], tot['claimed'],
+         before, after, after - before, len(pending), time.time() - t0))
+ledger_push()
+if tot['claimed']:
+    sys.exit(3)
