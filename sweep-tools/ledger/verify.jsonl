@@ -7196,3 +7196,4 @@
 {"name": "os_brick", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "oslo_limit", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "ouster_sdk", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "oaklib", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
