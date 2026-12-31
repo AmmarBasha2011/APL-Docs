@@ -438,7 +438,10 @@ if log.exists():
             _attempts[_n] = _attempts.get(_n, 0) + 1
 repair.sort(key=lambda n: _attempts.get(n, 0))
 missing.sort(key=lambda n: _attempts.get(n, 0))
-pending = (missing + recheck + repair) if os.environ.get('SKIP_REPAIR') else (repair + missing + recheck)
+# Default: the never-installed gap first, because it is the catalogue's promise
+# and it costs a fifth of what a repair costs per window. The repair tail gets
+# REPAIR_FIRST windows of its own, run solo.
+pending = (repair + missing + recheck) if os.environ.get('REPAIR_FIRST') else (missing + recheck + repair)
 _vcount = {}
 for _v in verdicts.values():
     _vcount[_v['verdict']] = _vcount.get(_v['verdict'], 0) + 1
