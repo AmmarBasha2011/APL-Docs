@@ -113,3 +113,36 @@ command carries it every time.
 Landing rate to expect from a window of this shape: about two libraries per
 84 seconds. Against 1,372 missing and 458 to repair, that is roughly 21 hours
 of window time, which is why the long uninterrupted rebuild still matters.
+
+## 12:08: the store rolls back at every restart, so a window cannot bank a library
+
+The windows now land. They just do not keep what they land.
+
+Between 11:53 and 11:56 I installed and verified nine libraries: peasant,
+promptrefiner, obs_ws_client, onecompiler, pytest_sqlalchemy, rivusio,
+sh_downloader, simpleraghuggingface and nanows, plus two more in the window that
+followed. At 12:08, after the restart that opened this turn, every one of those
+folders was gone from the store. The only folder from that set still on disk is
+yarl, installed inside this turn.
+
+The folder count tells the same story: it climbed 7,075 -> 7,080 -> 7,083 ->
+7,086 -> 7,089 -> 7,092 -> 7,095 -> 7,098 across the turn, then the next turn
+opened at 7,075 again. Verified went 6,665 -> 6,676 and came back to 6,665.
+
+So the honest sentence is: the box restores the store from an older save at each
+restart, and the store has been pinned at 7,075 folders and 6,665 verified since
+this morning no matter how many windows run.
+
+What that does and does not mean:
+
+- The ledger still records what installed, how long it took, and what the gate
+  said. That part is pushed and survives, so the queue advances and the timing
+  map accumulates.
+- The libraries themselves do not survive. Nothing closes the gap while this
+  holds.
+- The 152 verified names with no folder on disk are this mechanism, not a bug in
+  the install path.
+
+Until the box stops restoring an old save, a window buys measurement, not
+repair. That is worth saying plainly rather than reporting a count that will be
+gone by the next turn.
