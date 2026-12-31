@@ -3,5 +3,10 @@
  "folders": 7103,
  "records": 289,
  "verified": 66,
- "at": "2026-12-31T06:15:55+0200"
+ "catalog": 8556,
+ "catalog_present": 7073,
+ "catalog_verified": 6615,
+ "catalog_needs_repair": 459,
+ "catalog_never_installed": 1483,
+ "at": "2026-12-31T06:16:08+0200"
 }
