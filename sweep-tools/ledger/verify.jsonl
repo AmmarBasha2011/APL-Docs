@@ -7084,3 +7084,9 @@
 {"name": "ruamel_yaml_jinja2", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "clandestined", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "sfepy", "verdict": "failed", "note": "Install timeout 110s"}
+{"name": "thop", "verdict": "failed", "note": "requires not installed: thop"}
+{"name": "flash_attn_4", "verdict": "failed", "note": "4.0.0b43, 4.0.0b44, 4.0.0b45, 4.0.0b46)\n  ERROR: No matching distribution found for flash-attn-4\nفشل تثبيت مكتبة flash_attn_4: الحزم دي مش اتسطبت: flash-attn-4\n"}
+{"name": "keyrings_cryptfile", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "mteb", "verdict": "failed", "note": "Install timeout 110s"}
+{"name": "sfepy", "verdict": "failed", "note": "Install timeout 110s"}
+{"name": "mlx_whisper", "verdict": "failed", "note": "Install timeout 110s"}
