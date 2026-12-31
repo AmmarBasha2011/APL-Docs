@@ -7188,26 +7188,4 @@
 {"name": "sumy", "verdict": "failed", "note": "Install timeout 60s"}
 {"name": "tabpfn_client", "verdict": "failed", "note": "Install timeout 60s"}
 {"name": "vaxrank", "verdict": "failed", "note": "Install timeout 22s"}
-{"name": "infrabot", "verdict": "failed", "note": "Install timeout 20s"}
-{"name": "jaxued", "verdict": "failed", "note": "Install timeout 20s"}
-{"name": "kafka_connect_watcher", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "litepolis_middleware_rate_limiter", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "jupytercor", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "llm2geneset", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "localpy", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "loguru_logger_lite", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "nanows", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "mgraph_ai_serverless", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "nlpguard", "verdict": "failed", "note": "Install timeout 80s"}
-{"name": "obs_ws_client", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "onecompiler", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "paig_evaluation", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "peasant", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "prompt_pipeline", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "promptrefiner", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pytest_sqlalchemy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "radius_ai_agent_sdk_wallet_web3", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "pyquibbler", "verdict": "verified", "note": "ok (entry imports none; 2 requires)"}
-{"name": "rivusio", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "sh_downloader", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
-{"name": "simpleraghuggingface", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "yarl", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
