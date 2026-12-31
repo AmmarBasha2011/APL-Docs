@@ -327,7 +327,9 @@ def ledger_pull():
         # rows into the local log below (the log is the accumulator, never reset)
         subprocess.run(['git', '-C', str(LEDGER), 'reset', '--hard', '-q', 'FETCH_HEAD'],
                        capture_output=True, timeout=90)
-    for extra in ('unsupported.json', 'slow.json'):
+    # the lists and the verdicts all come back: a rollback must not reset the
+    # gate's memory of what it has already judged
+    for extra in ('unsupported.json', 'slow.json', 'verify.jsonl', 'verify-summary.json'):
         src = LEDGER_FILES / extra
         if src.exists() and not (base / 'reports' / extra).exists():
             shutil.copyfile(src, base / 'reports' / extra)
