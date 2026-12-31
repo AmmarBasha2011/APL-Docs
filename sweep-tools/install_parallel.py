@@ -34,6 +34,10 @@ PER = float(os.environ.get('PER', '110'))
 # How long one invocation keeps starting new batches. The 5-minute wake is the
 # real bottleneck, so a wake fills its window instead of running one batch.
 BATCH_SECONDS = float(os.environ.get('BATCH_SECONDS', '85'))
+# The last window of a wake is for names that already timed out once: a much
+# longer limit instead of retrying them at the same one forever. Two timeouts at
+# that limit and the name is marked slow, not retried every night.
+SLOW_PER = float(os.environ.get('SLOW_PER', '240'))
 
 # One batch at a time: the wake and a manual run must not pick the same name and
 # write the same folder twice.
@@ -55,8 +59,8 @@ if unsup_path.exists():
     unsupported = json.loads(unsup_path.read_text(encoding='utf-8'))
 
 def scan_log():
-    """(names with a verified record, names with a record that never verified)."""
-    ok, unverified = set(), set()
+    """(verified names, unverified names, {name: [timeout limits]})."""
+    ok, unverified, timeouts = set(), set(), {}
     if log.exists():
         for line in log.read_text(encoding='utf-8').splitlines():
             if not line.strip():
@@ -66,10 +70,12 @@ def scan_log():
                 ok.add(r['name'])
             else:
                 unverified.add(r['name'])
-    return ok, unverified
+            if r.get('exit') == -1:
+                timeouts.setdefault(r['name'], []).append(r.get('per') or 0)
+    return ok, unverified, timeouts
 
 
-logged_ok, unverified = scan_log()
+logged_ok, unverified, timeouts = scan_log()
 
 _store_low = None
 
@@ -337,7 +343,7 @@ def ledger_push():
 
 
 ledger_pull()
-logged_ok, unverified = scan_log()   # the ledger may have brought records back
+logged_ok, unverified, timeouts = scan_log()   # the ledger may have brought records back
 before = len(store_names())
 
 # The store lives on this box's disk, so a restart can roll it back under the
