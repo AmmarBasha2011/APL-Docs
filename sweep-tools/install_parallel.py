@@ -234,6 +234,18 @@ def verify(name):
 
 
 def install(name, limit=None):
+    # A repair re-installs a library that is already on disk, and the installer
+    # deletes the folder before re-downloading. If the attempt is killed mid-way
+    # the library is gone, so keep a copy and put it back when the install does
+    # not end in a verified library.
+    existing = folder_for(name)
+    backup = None
+    if existing is not None:
+        backup = Path(tempfile.mkdtemp(prefix='keep-'))
+        try:
+            shutil.copytree(existing, backup / existing.name)
+        except Exception:
+            backup = None
     # APL_HOME must be the nightly env: the install target is derived from it.
     # HOME stays shared because APL's bundled Python keeps its pip bootstrap
     # there, and this box's bundled 3.11 was built with clang while clang++ is
@@ -257,6 +269,14 @@ def install(name, limit=None):
         ok, note = verify(name)
         rec['verified'] = ok
         rec['verify_note'] = note
+    if not rec.get('verified') and backup is not None and folder_for(name) is None:
+        try:
+            shutil.copytree(backup / existing.name, existing)
+            rec['restored'] = True
+        except Exception as e:
+            rec['restored'] = 'failed: %s' % e
+    if backup is not None:
+        shutil.rmtree(backup, ignore_errors=True)
     return rec
 
 
@@ -394,6 +414,16 @@ missing = [n for n in names if n not in logged_ok and not present(n)
            and n not in unsupported and n not in slow]
 recheck = [n for n in names if n not in logged_ok and n in unverified and present(n)
            and n not in unsupported and n not in slow]
+# Fewest attempts first. Without this the queue order is fixed by the catalog and
+# every window retries the same six heavy names while hundreds are never tried.
+_attempts = {}
+if log.exists():
+    for _line in log.read_text(encoding='utf-8').splitlines():
+        if _line.strip():
+            _n = json.loads(_line).get('name')
+            _attempts[_n] = _attempts.get(_n, 0) + 1
+repair.sort(key=lambda n: _attempts.get(n, 0))
+missing.sort(key=lambda n: _attempts.get(n, 0))
 pending = repair + missing + recheck
 _vcount = {}
 for _v in verdicts.values():
@@ -409,6 +439,53 @@ if os.environ.get('VERIFY_ONLY'):
         n = n.strip()
         if n:
             print(n, verify(n), flush=True)
+    sys.exit(0)
+
+# ---- install the Python dependencies first, with pip directly ---------------
+# The installer runs pip inside its own command, and for a torch-sized stack that
+# does not fit a window: the download and the build together run past the limit
+# and the library never lands. pip on its own does fit, and it leaves the deps in
+# place, so the next install window only has to fetch the library itself.
+if os.environ.get('DEP_PREPASS'):
+    cap = float(os.environ.get('DEP_SECONDS', '80'))
+    queue = [n for n in repair if verdicts.get(n, {}).get('verdict') == 'failed']
+    queue.sort(key=lambda n: _attempts.get(n, 0))
+    batch = queue[:WORKERS]
+    print('DEP-PREPASS: candidates=%d batch=%s cap=%ds' % (len(queue), ','.join(batch), cap), flush=True)
+    t0 = time.time()
+
+    def deps_of(name):
+        folder = folder_for(name)
+        if folder is None:
+            return []
+        try:
+            meta = json.loads((folder / 'apl-library.json').read_text(encoding='utf-8'))
+        except Exception:
+            return []
+        return meta.get('requires') or []
+
+    def pip_them(name):
+        reqs = deps_of(name)
+        if not reqs:
+            return name, 0, 'no requires'
+        t = time.time()
+        try:
+            r = subprocess.run([aplpy, '-m', 'pip', 'install', '--disable-pip-version-check',
+                                '--no-warn-script-location', '--upgrade',
+                                '--target', str(env_home / 'site-packages')] + reqs,
+                               capture_output=True, text=True, timeout=max(30.0, cap - (time.time() - t0)),
+                               env=dict(os.environ, HOME='/home/sandbox', PYTHONNOUSERSITE='1',
+                                        CC='gcc', CXX='g++', LDSHARED='gcc -shared'))
+        except subprocess.TimeoutExpired:
+            return name, -1, 'pip timeout'
+        return name, r.returncode, ((r.stderr or '').strip().splitlines() or [''])[-1][:160]
+
+    okc = 0
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        for name, rc, note in pool.map(pip_them, batch):
+            okc += 1 if rc == 0 else 0
+            print('DEP %s rc=%s %s' % (name, rc, note), flush=True)
+    print('DEP-PREPASS-DONE: ok=%d of %d %.0fs' % (okc, len(batch), time.time() - t0), flush=True)
     sys.exit(0)
 
 # ---- the store verification stage -------------------------------------------
