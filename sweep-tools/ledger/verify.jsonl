@@ -7168,3 +7168,5 @@
 {"name": "python_heatclient", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "pysindy", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "pytracking", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "redis_simple_mq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "robocorp_browser", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
