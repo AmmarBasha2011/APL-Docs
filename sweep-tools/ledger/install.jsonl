@@ -248,3 +248,9 @@
 {"name": "cdk_gitlab_runner", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
 {"name": "cdk_ec2_key_pair", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
 {"name": "cdk_stacksets", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "clip_interrogator", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cdktf_cdktf_provider_random", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "class_resolver", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cloudauthz", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cirq_ionq", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
+{"name": "cli_ui", "exit": -1, "seconds": 70.1, "stderr": "Install timeout 70s", "parallel": 6, "folder_after": true}
