@@ -27,3 +27,11 @@ store is the main casualty. What is pushed survives: APL main, the sweep-tools
 branch, and the install-ledger branch with its records and verdicts. So the
 ledger, not the store, is the record of what has been installed and verified,
 and the store is rebuilt from it after a loss.
+
+## Idle test
+
+08:22 — boot one minute old, store 7,074, no window run this wake on purpose.
+The question: does the box restart while nothing heavy is running? If it does,
+the installs are not the cause and the restarts are environmental. If it stays
+up through an idle wake and goes down right after a heavy one, the load is
+implicated after all.
