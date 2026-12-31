@@ -69,6 +69,9 @@ def main(argv):
     rec_path.parent.mkdir(parents=True, exist_ok=True)
     rec_path.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding='utf-8')
     print('STORE-GATE %s' % json.dumps(block, ensure_ascii=False), flush=True)
+    if block['delta'] is not None and block['delta'] < 0:
+        print('STORE-DEFICIT: store=%d ledger=%d delta=%+d repaired=%d failed=%d not_attempted=%d - the night sweeps what is there and the report says this number'
+              % (after, ledger, block['delta'], repaired, failed, not_attempted), flush=True)
     return 0
 
 

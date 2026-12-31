@@ -9,7 +9,10 @@ DOCS_URL="https://x-access-token:$TOKEN@github.com/AmmarBasha2011/APL-Docs.git"
 
 cd "$BASE/APL"
 git fetch -q "$APL_URL" main
-git reset --hard -q FETCH_HEAD
+EXPECTED=$(git rev-parse FETCH_HEAD)
+git reset --hard -q "$EXPECTED"
+ACTUAL=$(git rev-parse HEAD)
+DIRTY=$(git status --porcelain | wc -l)
 
 cd "$BASE/APL-Docs-status"
 git fetch -q "$DOCS_URL" sweep-tools
@@ -23,4 +26,9 @@ fi
 git -C "$BASE/ledger-wt" fetch -q "$DOCS_URL" install-ledger
 git -C "$BASE/ledger-wt" reset --hard -q FETCH_HEAD
 
+if [ "$ACTUAL" = "$EXPECTED" ] && [ "$DIRTY" = "0" ]; then
+  echo "APL: $(echo "$ACTUAL" | cut -c1-7) expected $(echo "$EXPECTED" | cut -c1-7) OK, tree clean"
+else
+  echo "APL: MISMATCH expected $(echo "$EXPECTED" | cut -c1-7) got $(echo "$ACTUAL" | cut -c1-7), dirty files $DIRTY"
+fi
 echo "setup: APL $(git -C "$BASE/APL" rev-parse --short HEAD) catalog $(python3 -c "import json;print(len(json.load(open('$BASE/APL/data/libraries.json'))))") store $(ls -1 "$BASE/nightly-2026-12-10/env/libraries" | wc -l) ledger $(git -C "$BASE/ledger-wt" log --oneline -1 --format=%s)"
