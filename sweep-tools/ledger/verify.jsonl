@@ -7170,3 +7170,12 @@
 {"name": "py_radix", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "py_lean_pq", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
 {"name": "promb", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "py_solc_x", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyavm", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pydgraph", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pydateinfer", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyicloud", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pynautobot", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pypsexec", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pyopenjtalk_plus", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
+{"name": "pypura", "verdict": "verified", "note": "ok (entry imports none; 1 requires)"}
