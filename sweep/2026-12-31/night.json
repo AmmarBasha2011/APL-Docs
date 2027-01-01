@@ -1,0 +1,57 @@
+{
+ "night": "2026-12-31",
+ "status": "partial sweep",
+ "mode": "nightly full test",
+ "tested_sha": "1015033",
+ "tested_sha_subject": "merge closed: 1 row(s) verified in the catalog, 0 kept for the next line",
+ "tree": "1015033, main after the setup pull at the 02:15 window of 2027-01-01",
+ "source_env": "nightly-2026-12-10/env (CPython 3.14.10), libraries store nightly-2026-12-10/env/libraries",
+ "store_libraries": 7078,
+ "catalog_libraries": 8585,
+ "store_gap": 1507,
+ "examples_total": 2008,
+ "examples_pass": 0,
+ "examples_failed": 0,
+ "sweep_rows": 0,
+ "sweep_ok": 0,
+ "sweep_timeouts": 0,
+ "seconds_per_row": null,
+ "pip_check": "No broken requirements found (interpreter env only)",
+ "bandit": {
+  "findings": 13,
+  "baseline": 13,
+  "bandit_version": "1.9.4",
+  "by_test": {
+   "B112": 8,
+   "B311": 2,
+   "B406": 1,
+   "B605": 1,
+   "B606": 1
+  },
+  "severity": {
+   "LOW": 13
+  }
+ },
+ "suite": {
+  "harness_cases_passed": 26,
+  "harness_cases_total": 26,
+  "skipped": [
+   "مساعد (no .out)"
+  ],
+  "scripts_total": 205,
+  "scripts_pass": 205,
+  "scripts_fail": 0,
+  "note": "the harness as one command does not fit the ~110s box call on this store; the script stage was measured by running each tests/test_*.py directly with the same interpreter and stdin closed. test_bench needed a solo 100s budget and passed."
+ },
+ "stages": {
+  "suite": "COMPLETE for the script stage: 205 of 205 test scripts pass, 0 FAIL, and the harness cases report 26/26 passed with 1 SKIP (مساعد with no .out). The harness cannot run as one command inside the box's per-call cap on this store.",
+  "bandit": "13 findings at 1015033 with the canonical command (B112 x8, B311 x2, B406, B605, B606), all LOW, exactly the 13 baseline at 7429454.",
+  "example_sweep": "BLOCKED, 0 rows. The first transpile in a process does not return inside the ~110s box call. Measured four ways: night_sweep.py at STARTUP_BUDGET=70 count=20 (killed at 100s), STARTUP_BUDGET=60 count=12 CHECKPOINT_EVERY=4 (killed at 95s), STARTUP_BUDGET=200 count=8 CHECKPOINT_EVERY=1 (killed at 95s), and night_sweep_worker.py directly and unbuffered with ALARM_SECONDS=10 count=15 (no ROW line in 100s). No example was ever timed, so this is not a timeout measurement of any row.",
+  "import_census": "not run",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "blocked: the catalog holds 8,585 libraries against 7,078 installed folders, a gap of 1,507",
+  "fresh_install": "not run"
+ },
+ "note": "Night 2026-12-31 = the 02:15 Cairo window of 2027-01-01 minus one day. Suite and bandit both have numbers and both are clean: every one of the 205 test scripts passes with 0 FAIL, the harness cases report 26/26 with one SKIP, and bandit measures 13, exactly the baseline. The example sweep did not run at all. The first transpile in a process on this store does not return inside the box's per-call budget, and I measured that four ways before recording it as blocked rather than slow. So no example row was produced, nothing is passing and nothing is failing in the sweep, and the night is a partial sweep, not a swept night. It is not published."
+}
