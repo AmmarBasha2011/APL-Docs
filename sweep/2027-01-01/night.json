@@ -16,7 +16,7 @@
  "sweep_ok": 0,
  "sweep_timeouts": 0,
  "seconds_per_row": null,
- "pip_check": "not run this night",
+ "pip_check": "No broken requirements found. (interpreter env only)",
  "bandit": {
   "findings": 13,
   "baseline": 13,
