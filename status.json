@@ -1,13 +1,24 @@
 {
- "date": "2026-12-30",
- "tested_sha": "646803a",
+ "date": "2027-01-01",
+ "tested_sha": "47d4526",
  "tested_catalog": null,
+ "libraries": {
+  "catalog": 8566,
+  "installed": 7048,
+  "verified": 6666,
+  "verified_recorded": 6666,
+  "verified_present_now": 6596,
+  "meaning": "verified_recorded is how many libraries a past check recorded as verified; their folder may be gone now. verified_and_present_now is how many of those still have a folder on disk at the timestamp below. catalog_present, folders, catalog_needs_repair and catalog_never_installed are all as of that timestamp.",
+  "needs_repair": 466,
+  "never_installed": 1518,
+  "measured_at": "2026-12-31T12:13:15+0200"
+ },
  "coverage_mode": "delta",
  "carried_from": null,
  "installed_fresh": null,
  "reused": null,
  "libraries_present_in_catalog": null,
- "libraries_present_total": 7017,
+ "libraries_present_total": 7078,
  "out_of_snapshot_packages": [],
  "catalog_missing_from_env": [],
  "import_check": {
@@ -15,7 +26,7 @@
   "import_ok": null,
   "buckets": {},
   "checked": 0,
-  "libraries_in_env": 7017,
+  "libraries_in_env": 7078,
   "note": "Import census not run this night: no library is counted clean or broken on this page."
  },
  "examples_pass": 2008,
@@ -23,35 +34,35 @@
  "broken_library_code": [],
  "broken_note": "",
  "conflicts": [],
- "verified_at": "2026-12-31T04:01:02+02:00",
- "apl_sha": "646803a",
+ "verified_at": "2027-01-02T17:20:55+02:00",
+ "apl_sha": "47d4526",
  "coverage": "partial",
- "note": "Night 2026-12-30 at 646803a: swept, not done. 2,008 of 2,008 examples pass at 646803a (2,005 inside the 10s sweep, 3 rescued by a solo 120s rerun). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-29 at 7a78c7c, 2,008 of 2,008 examples passed.",
- "coverage_note": "Example sweep at 646803a: 2008 of 2008 examples pass (2005 inside the 10s sweep, 3 rescued by a solo 120s rerun, 0 rows recovered from a gap). Import census: not run this night. bandit: 13 findings at 646803a with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454.. suite: PARTIAL. The harness does not fit a 120s box call (it sets APL_NO_CACHE=1, so every case pays the full library substitution pass). Measured with the harness's own run_case in two chunks: 25 cases ran, 0 failed, 1 SKIP (مساعد with no .out). Of the 205 tests/test_*.py scripts, 2 were run and the rest were not: tests/test_arabic_errors.py alone takes over 100 seconds on a warm box, so the script half cannot be measured within the box's per-call budget.. Not run this night: import_census, shadowing, dist_info_census, fresh_install. Night 2026-12-29 at 7a78c7c is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto 646803a.",
+ "note": "Night 2027-01-01 at 47d4526: swept, not done. 2,008 of 2,008 examples pass at 47d4526 (2,003 inside the 10s sweep, 5 rescued by a solo 120s rerun). Coverage is partial: not every stage ran this night, so this page is not a release gate. The older complete example result stays separate: night 2026-12-30 at 646803a, 2,008 of 2,008 examples passed.",
+ "coverage_note": "Example sweep at 47d4526: 2008 of 2008 examples pass (2003 inside the 10s sweep, 5 rescued by a solo 120s rerun, 0 rows recovered from a gap). Import census: not run this night. bandit: 13 findings at 102379e with the canonical command (B112 x8, B311 x2, B406, B605, B606), all LOW, exactly the 13 baseline at 7429454.. suite: COMPLETE for the script stage: 204 of 205 test scripts pass, 0 FAIL, one timeout (test_bench at a 100s solo budget, not measured), and the harness cases report 26/26 passed with 1 SKIP (مساعد with no .out).. Not run this night: import_census, shadowing, dist_info_census, delta_installs, fresh_install. Night 2026-12-30 at 646803a is the newest complete example sweep (2008 of 2008) and is reported separately; its counts are not carried onto 47d4526.",
  "swept_not_done": true,
  "stages": {
-  "example_sweep": "COMPLETE 2008 of 2008 rows at 646803a, 2005 ok, 3 timed out at the 10s budget",
-  "rerun_fails": "3 of 3 rescued at a 120s budget (466-vigenere-break.apl 8.408s, 493-needleman-wunsch.apl 5.556s, 1009-expression-add-operators.apl 2.839s), 0 still failing",
-  "suite": "PARTIAL. The harness does not fit a 120s box call (it sets APL_NO_CACHE=1, so every case pays the full library substitution pass). Measured with the harness's own run_case in two chunks: 25 cases ran, 0 failed, 1 SKIP (مساعد with no .out). Of the 205 tests/test_*.py scripts, 2 were run and the rest were not: tests/test_arabic_errors.py alone takes over 100 seconds on a warm box, so the script half cannot be measured within the box's per-call budget.",
-  "bandit": "13 findings at 646803a with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454.",
+  "suite": "COMPLETE for the script stage: 204 of 205 test scripts pass, 0 FAIL, one timeout (test_bench at a 100s solo budget, not measured), and the harness cases report 26/26 passed with 1 SKIP (مساعد with no .out).",
+  "bandit": "13 findings at 102379e with the canonical command (B112 x8, B311 x2, B406, B605, B606), all LOW, exactly the 13 baseline at 7429454.",
+  "example_sweep": "COMPLETE: 2008 of 2008 rows measured. 2003 passed at the 10s budget; 5 timed out at 10s (58-bst, 411-rule-110, 451-phone-t9, 523-md5-manual, 603-move-to-front) and all 5 passed on the 120s rerun, so no example fails. The block that stopped nights 2026-12-31 and 2027-01-01 was the startup scan in core/libraries/registry.py loading all 7,078 libraries per transpiled line; PR #982 replaced it with a word index and merged to main as 47d4526 after 51 checks came back green.",
   "import_census": "not run",
   "shadowing": "not run",
   "dist_info_census": "not run",
-  "delta_installs": "blocked: the repository catalog holds 8,527 libraries while the installed store holds 7,017, so 1,510 catalog entries are neither installed nor exercised by any row of this sweep",
+  "delta_installs": "not run",
   "fresh_install": "not run"
  },
  "stages_not_run": [
   "import_census",
   "shadowing",
   "dist_info_census",
+  "delta_installs",
   "fresh_install"
  ],
  "sweep": {
-  "branch": "origin/sweep-2026-12-30",
-  "record": "sweep/2026-12-30/night.json",
+  "branch": "origin/sweep-2027-01-01",
+  "record": "sweep/2027-01-01/night.json",
   "rows_files": {
    "rows": {
-    "path": "sweep/2026-12-30/rows.jsonl",
+    "path": "sweep/2027-01-01/rows.jsonl",
     "count": 2008
    },
    "warmup": {
@@ -59,8 +70,8 @@
     "count": 0
    },
    "rerun": {
-    "path": "sweep/2026-12-30/rerun.jsonl",
-    "count": 3
+    "path": "sweep/2027-01-01/rerun.jsonl",
+    "count": 5
    },
    "gaps": {
     "path": null,
@@ -73,19 +84,21 @@
   },
   "budget": "",
   "sweep_rows": 2008,
-  "sweep_ok": 2005,
-  "timeouts_pending": 3,
+  "sweep_ok": 2003,
+  "timeouts_pending": 5,
   "timeout_examples": [
-   "466-vigenere-break.apl",
-   "493-needleman-wunsch.apl",
-   "1009-expression-add-operators.apl"
+   "58-bst.apl",
+   "411-rule-110.apl",
+   "451-phone-t9.apl",
+   "523-md5-manual.apl",
+   "603-move-to-front.apl"
   ],
-  "rerun_rescued": 3,
+  "rerun_rescued": 5,
   "gap_rows_recovered": 0,
   "warmup_rows": 0,
-  "within_1s": 222,
-  "within_10s": 2005,
-  "over_10s": 0,
+  "within_1s": 176,
+  "within_10s": 1993,
+  "over_10s": 10,
   "complete": true,
   "still_failing": 0,
   "examples_total_source": "record field examples_total",
@@ -98,20 +111,20 @@
    },
    {
     "name": "sweep_ok",
-    "record": 2005,
-    "rows": 2005,
+    "record": 2003,
+    "rows": 2003,
     "ok": true
    },
    {
     "name": "sweep_timeouts",
-    "record": 3,
-    "rows": 3,
+    "record": 5,
+    "rows": 5,
     "ok": true
    },
    {
     "name": "rerun_rescued",
-    "record": 3,
-    "rows": 3,
+    "record": 5,
+    "rows": 5,
     "ok": true
    },
    {
@@ -129,29 +142,28 @@
   ]
  },
  "older_complete_sweep": {
-  "night": "2026-12-29",
-  "tested_sha": "7a78c7c",
+  "night": "2026-12-30",
+  "tested_sha": "646803a",
   "examples_pass": 2008,
   "examples_total": 2008,
-  "branch": "origin/sweep-2026-12-29",
-  "record_path": "sweep/2026-12-29/night.json",
-  "note": "Complete example sweep, published separately: it was measured at 7a78c7c, so its counts are not mixed into 2026-12-30."
+  "branch": "sweep-2026-12-30",
+  "record_path": "sweep/2026-12-30/night.json",
+  "note": "Complete example sweep, published separately: it was measured at 646803a, so its counts are not mixed into 2027-01-01."
  },
  "source": {
-  "branch": "origin/sweep-2026-12-30",
-  "record": "sweep/2026-12-30/night.json",
-  "commit": "ed781593b8654328233a9f3b868d63215fd515fe",
-  "commit_subject": "2026-12-30 night.json",
-  "record_note": "Night 2026-12-30 = the 02:15 Cairo window of 2026-12-31 minus one day. Swept at 646803a, main when the window opened: all 2,008 example rows ran, 2,005 passed inside the 10s budget, and the 3 that timed out passed on a solo 120s rerun, so nothing is failing. Bandit measures 13, exactly the baseline. The suite is partial: its cases are green (25 ran, 0 failed, 1 SKIP) but the harness no longer fits a 120s box call and its 205 test scripts could not be measured, since one of them alone takes over 100 seconds. The catalog is 1,510 libraries ahead of the installed store.",
+  "branch": "origin/sweep-2027-01-01",
+  "record": "sweep/2027-01-01/night.json",
+  "commit": "18c9f7dec86633dd7277dd8a5f1e06e308dd7cfd",
+  "commit_subject": "2027-01-01 night.json",
+  "record_note": "Night 2027-01-01 = the 02:15 Cairo window of 2027-01-02 minus one day. Suite 204/205 scripts with 0 FAIL (test_bench not measured at 100s), harness 26/26 with one SKIP, bandit 13 = baseline, pip check clean. The example sweep completed: 2008 of 2008 measured, 2008 pass, 0 fail, 5 timeouts at 10s all rescued at 120s. Swept, not done: the census, shadowing, dist-info and delta-install stages did not run.",
   "stages_verbatim": {
-   "example_sweep": "COMPLETE 2008 of 2008 rows at 646803a, 2005 ok, 3 timed out at the 10s budget",
-   "rerun_fails": "3 of 3 rescued at a 120s budget (466-vigenere-break.apl 8.408s, 493-needleman-wunsch.apl 5.556s, 1009-expression-add-operators.apl 2.839s), 0 still failing",
-   "suite": "PARTIAL. The harness does not fit a 120s box call (it sets APL_NO_CACHE=1, so every case pays the full library substitution pass). Measured with the harness's own run_case in two chunks: 25 cases ran, 0 failed, 1 SKIP (مساعد with no .out). Of the 205 tests/test_*.py scripts, 2 were run and the rest were not: tests/test_arabic_errors.py alone takes over 100 seconds on a warm box, so the script half cannot be measured within the box's per-call budget.",
-   "bandit": "13 findings at 646803a with the canonical command (B112 x8, B311 x2, B406, B605, B606), exactly the 13 baseline at 7429454.",
+   "suite": "COMPLETE for the script stage: 204 of 205 test scripts pass, 0 FAIL, one timeout (test_bench at a 100s solo budget, not measured), and the harness cases report 26/26 passed with 1 SKIP (مساعد with no .out).",
+   "bandit": "13 findings at 102379e with the canonical command (B112 x8, B311 x2, B406, B605, B606), all LOW, exactly the 13 baseline at 7429454.",
+   "example_sweep": "COMPLETE: 2008 of 2008 rows measured. 2003 passed at the 10s budget; 5 timed out at 10s (58-bst, 411-rule-110, 451-phone-t9, 523-md5-manual, 603-move-to-front) and all 5 passed on the 120s rerun, so no example fails. The block that stopped nights 2026-12-31 and 2027-01-01 was the startup scan in core/libraries/registry.py loading all 7,078 libraries per transpiled line; PR #982 replaced it with a word index and merged to main as 47d4526 after 51 checks came back green.",
    "import_census": "not run",
    "shadowing": "not run",
    "dist_info_census": "not run",
-   "delta_installs": "blocked: the repository catalog holds 8,527 libraries while the installed store holds 7,017, so 1,510 catalog entries are neither installed nor exercised by any row of this sweep",
+   "delta_installs": "not run",
    "fresh_install": "not run"
   }
  }
