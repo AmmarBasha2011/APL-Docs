@@ -146,3 +146,32 @@ What that does and does not mean:
 Until the box stops restoring an old save, a window buys measurement, not
 repair. That is worth saying plainly rather than reporting a count that will be
 gone by the next turn.
+
+## 2027-01-02: the sweep block was substitute_all, and it is fixed
+
+The first transpile in a process loaded every installed library, and
+substitute_all runs once per line, so the whole store was loaded again for every
+line of every program. faulthandler on the stuck first row showed it directly:
+substitute_all -> loaded -> module -> read_config, 7,078 times.
+
+Fix on branch fix/library-word-index, PR #982: a word index built once per
+process maps each library to the words its tables declare, and a line only loads
+a library whose words appear in it as a substring. Libraries with unknown words,
+or that ship a substitute function instead of tables, are always processed, so
+the fallback is full work and never a partial pass. A substitute returning None
+now leaves the text unchanged.
+
+Measured on the 7,078-library store:
+- before: first example row did not finish in 105 seconds.
+- after: whole process 7.2s, and a 12-row slice 12 of 12 ok in 26.6s
+  (first row 4.6s including the index build, then 1.0-2.6s a row).
+- suite after: 203 of 205 scripts pass in the loop, test_gui passes solo at 34s,
+  test_bench does not finish in 100s (it also did not before the change).
+- bandit after: 13, the baseline.
+
+Two things the next run needs to know:
+1. night_sweep.py dies on a missing directory: reports/checkpoint-reports must
+   exist before it runs, or the parent raises FileNotFoundError and reports
+   swept 0 without starting a row.
+2. The worker runs fine directly and writes each row as it goes:
+   night_sweep_worker.py <rows file> <start> <count> with ALARM_SECONDS=10.
