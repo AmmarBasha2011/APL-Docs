@@ -45,13 +45,21 @@ ok_first_pass / timeouts_first_pass / rescued_on_rerun where 12-19 onward say
 sweep_ok / sweep_timeouts / rerun_rescued.
 """
 import argparse
+import base64
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
+
+# Where the publish token lives when it is not in the environment. Reading it from
+# a file keeps it out of every command line: a token typed into an argument is a
+# token in shell history, in a process listing and in any transcript of the run.
+TOKEN_PATH = os.environ.get(
+    "APL_GH_TOKEN_FILE", "/home/sandbox/.vault/github-token-ammarbasha2011-3a3e9d/password")
 
 LEDGER_STORE = os.environ.get(
     "LEDGER_STORE_JSON", "/home/sandbox/nightly-apl/ledger-wt/sweep-tools/ledger/store.json")
@@ -651,6 +659,69 @@ def repo_slug(repo):
     return (m.group(1), m.group(2)) if m else (None, None)
 
 
+def gh_token():
+    """The publish token, from the environment or the vault file.
+
+    Never from a command line: a token in argv lands in shell history, in a
+    process listing and in any transcript of the run, and a leaked token is how
+    this publish broke once already.
+    """
+    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if tok and tok.strip():
+        return tok.strip()
+    try:
+        with open(TOKEN_PATH, encoding="utf-8") as f:
+            return f.read().strip() or None
+    except OSError:
+        return None
+
+
+def api(owner, name, method, path, body=None, token=None):
+    token = token or gh_token()
+    if not token:
+        raise SystemExit("publishing needs a token: set GITHUB_TOKEN/GH_TOKEN, or write one to %s"
+                         % TOKEN_PATH)
+    req = urllib.request.Request(
+        "https://api.github.com/repos/%s/%s/%s" % (owner, name, path),
+        data=json.dumps(body).encode("utf-8") if body is not None else None,
+        method=method,
+        headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
+                 "Content-Type": "application/json", "User-Agent": "apl-push-status"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode("utf-8") or "{}")
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300]
+        raise SystemExit("GitHub API %s %s failed: %s %s" % (method, path, exc.code, detail))
+
+
+def put_file_api(repo, branch, relpath, text, message):
+    """Write one file on a branch through the API; return (commit sha, changed).
+
+    The token travels as an HTTP header, so a checkout whose remote still holds a
+    dead token publishes anyway, and no credential is written into .git/config or
+    onto a command line. Idempotent: when the branch already holds this exact
+    content, nothing is committed and the current commit sha comes back.
+    """
+    owner, name = repo_slug(repo)
+    if not owner:
+        raise SystemExit("could not read owner/repo from the origin URL")
+    cur = api(owner, name, "GET", "contents/%s?ref=%s" % (relpath, branch))
+    old = ""
+    if isinstance(cur, dict) and cur.get("content"):
+        old = base64.b64decode(cur["content"]).decode("utf-8")
+    if old == text:
+        ref = api(owner, name, "GET", "git/ref/heads/%s" % branch)
+        return (ref.get("object") or {}).get("sha"), False
+    body = {"message": message,
+            "content": base64.b64encode(text.encode("utf-8")).decode("ascii"),
+            "branch": branch}
+    if isinstance(cur, dict) and cur.get("sha"):
+        body["sha"] = cur["sha"]
+    out = api(owner, name, "PUT", "contents/%s" % relpath, body)
+    return ((out.get("commit") or {}).get("sha")), True
+
+
 def dispatch(repo, workflow, ref, token=None):
     """Ask GitHub to rebuild the site now, instead of waiting for the 03:17 build.
 
@@ -658,7 +729,7 @@ def dispatch(repo, workflow, ref, token=None):
     runs on a push to main or on its schedule. This dispatches it with
     workflow_dispatch, which needs a token with actions:write.
     """
-    token = token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = token or gh_token()
     owner, name = repo_slug(repo)
     if not token:
         return False, ("status.json is published, but the site was not rebuilt: no GITHUB_TOKEN or "
@@ -682,7 +753,21 @@ def dispatch(repo, workflow, ref, token=None):
 # -------------------------------------------------------------------- publish
 
 def publish(repo, doc, branch, push=True):
-    """Commit status.json on the status branch, from a scratch worktree."""
+    """Put status.json on the status branch.
+
+    push=True writes it through the contents API: no git push, no credential in
+    the remote URL, nothing on a command line. push=False commits on a scratch
+    worktree of origin/<branch> and leaves the commit there, for inspection.
+    """
+    text = json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
+    msg = "status %s: %s (%s of %s examples, coverage %s%s)" % (
+        doc["date"], doc["tested_sha"], doc["examples_pass"], doc["examples_total"],
+        doc["coverage"], ", swept not done" if doc.get("swept_not_done") else "")
+    if push:
+        sha, changed = put_file_api(repo, branch, "status.json", text, msg)
+        if not changed:
+            print("status.json on %s already holds this document: nothing committed" % branch)
+        return sha
     import tempfile
     git(repo, "fetch", "origin", branch, check=False)
     tmp = tempfile.mkdtemp(prefix="status-")
@@ -691,17 +776,11 @@ def publish(repo, doc, branch, push=True):
     try:
         path = os.path.join(work, "status.json")
         with open(path, "w", encoding="utf-8") as f:
-            json.dump(doc, f, ensure_ascii=False, indent=1)
-            f.write("\n")
+            f.write(text)
         git(work, "add", "status.json")
-        msg = "status %s: %s (%s of %s examples, coverage partial, swept not done)" % (
-            doc["date"], doc["tested_sha"], doc["examples_pass"], doc["examples_total"])
         git(work, "-c", "user.name=APL nightly", "-c", "user.email=nightly@users.noreply.github.com",
             "commit", "-m", msg)
-        sha = git(work, "rev-parse", "HEAD").stdout.strip()
-        if push:
-            git(work, "push", "origin", "HEAD:refs/heads/" + branch)
-        return sha
+        return git(work, "rev-parse", "HEAD").stdout.strip()
     finally:
         git(repo, "worktree", "remove", "--force", work, check=False)
 
@@ -780,14 +859,22 @@ def record_publish(repo, night, status_commit, live, ok, problems, path=None, pu
     if not push:
         return entry
     rel = os.path.relpath(path, repo)
-    git(repo, "add", rel, check=False)
+    branch = git(repo, "rev-parse", "--abbrev-ref", "HEAD").stdout.strip() or "main"
+    line = json.dumps(entry, ensure_ascii=False) + "\n"
     msg = "publish %s: live page %s" % (night, "matches" if ok else "DOES NOT match")
-    git(repo, "-c", "user.name=APL nightly", "-c", "user.email=nightly@users.noreply.github.com",
-        "commit", "-m", msg, check=False)
-    p = git(repo, "push", "origin", "HEAD", check=False)
-    if p.returncode != 0:
-        print("WARNING: publish record written locally but not pushed: %s" % p.stderr.strip(),
-              file=sys.stderr)
+    try:
+        owner, name = repo_slug(repo)
+        cur = api(owner, name, "GET", "contents/%s?ref=%s" % (rel, branch))
+        remote = ""
+        if isinstance(cur, dict) and cur.get("content"):
+            remote = base64.b64decode(cur["content"]).decode("utf-8")
+        if line in remote:
+            print("publish record: already on %s" % branch)
+            return entry
+        put_file_api(repo, branch, rel, remote + line, msg)
+        print("publish record: committed on %s" % branch)
+    except SystemExit as exc:
+        print("WARNING: publish record written locally but not pushed: %s" % exc, file=sys.stderr)
     return entry
 
 
