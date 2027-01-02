@@ -2,7 +2,6 @@
  "night": "2027-01-01",
  "status": "swept, not done",
  "mode": "nightly full test",
- "tested_sha": "47d4526",
  "tested_sha_subject": "registry: only load libraries whose words appear in the program (#982)",
  "tree": "rows 1-712 on 47214c3 (branch fix/library-word-index), rows 713-2008 on main at 47d4526 after the squash merge of #982",
  "source_env": "nightly-2026-12-10/env (CPython 3.14.10), libraries store nightly-2026-12-10/env/libraries",
@@ -71,5 +70,6 @@
    "523-md5-manual.apl",
    "603-move-to-front.apl"
   ]
- }
+ },
+ "pinned_sha": "47d4526"
 }
