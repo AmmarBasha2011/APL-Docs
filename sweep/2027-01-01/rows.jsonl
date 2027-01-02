@@ -1750,3 +1750,123 @@
 {"file": "1750-binomial-coefficient-multiplicative-loop.apl", "ok": true, "seconds": 1.312, "output": "‫ ناجح: ١٠،٣ ‬\n‫ ناجح: ورق ‬\n‫ ناجح: صفر ‬\n‫ ناجح: أكبر ‬\n"}
 {"file": "1751-lucas-numbers-first-terms.apl", "ok": true, "seconds": 1.158, "output": "‫ ناجح: عشرة ‬\n‫ ناجح: واحد ‬\n‫ ناجح: صفر ‬\n"}
 {"file": "1752-tribonacci-nth-iterative.apl", "ok": true, "seconds": 1.469, "output": "‫ ناجح: ٠ ‬\n‫ ناجح: ١ ‬\n‫ ناجح: ٤ ‬\n‫ ناجح: ٢٥ ‬\n"}
+{"file": "1753-padovan-sequence-terms-list.apl", "ok": true, "seconds": 7.634, "output": "‫ ناجح: أحد عشر ‬\n‫ ناجح: اثنان ‬\n"}
+{"file": "1754-digit-sum-repeat-until-one-digit.apl", "ok": true, "seconds": 1.246, "output": "‫ ناجح: ٣٨ ‬\n‫ ناجح: صفر ‬\n‫ ناجح: ٩٩٩٩ ‬\n"}
+{"file": "1755-narcissistic-numbers-three-digits-list.apl", "ok": true, "seconds": 1.331, "output": "‫ ناجح: الأربعة ‬\n"}
+{"file": "1756-automorphic-number-square-ends-with.apl", "ok": true, "seconds": 1.295, "output": "‫ ناجح: ٥ ‬\n‫ ناجح: ٦ ‬\n‫ ناجح: ٧٦ ‬\n‫ ناجح: ٧ ‬\n‫ ناجح: ٢٥ ‬\n"}
+{"file": "1757-kaprekar-number-split-square-check.apl", "ok": true, "seconds": 1.796, "output": "‫ ناجح: ٩ ‬\n‫ ناجح: ٤٥ ‬\n‫ ناجح: ٢٩٧ ‬\n‫ ناجح: ١٠ ‬\n‫ ناجح: ١ ‬\n"}
+{"file": "1758-perfect-power-base-exponent-test.apl", "ok": true, "seconds": 1.796, "output": "‫ ناجح: ٨ ‬\n‫ ناجح: ٩ ‬\n‫ ناجح: ١٠ ‬\n‫ ناجح: ٨١ ‬\n‫ ناجح: ٧٢ ‬\n"}
+{"file": "1759-sum-of-two-squares-representable.apl", "ok": true, "seconds": 1.874, "output": "‫ ناجح: ٥ ‬\n‫ ناجح: ٣ ‬\n‫ ناجح: ٢٥ ‬\n‫ ناجح: صفر ‬\n‫ ناجح: ٥٠ ‬\n‫ ناجح: ٧ ‬\n"}
+{"file": "1760-pythagorean-triples-hypotenuse-limit-count.apl", "ok": true, "seconds": 1.666, "output": "‫ ناجح: ٤ ‬\n‫ ناجح: ٥ ‬\n‫ ناجح: ١٣ ‬\n‫ ناجح: ٢٠ ‬\n"}
+{"file": "1761-gcd-of-fibonacci-numbers-property.apl", "ok": true, "seconds": 1.697, "output": "‫ ناجح: ١٢ و١٨ ‬\n‫ ناجح: ١٠ و١٥ ‬\n‫ ناجح: الخاصية ‬\n"}
+{"file": "1762-sum-of-primes-below-limit-trial.apl", "ok": true, "seconds": 1.744, "output": "‫ ناجح: تحت ١٠ ‬\n‫ ناجح: تحت ٢ ‬\n‫ ناجح: تحت ١٠٠ ‬\n"}
+{"file": "1763-nth-prime-by-counting-primes.apl", "ok": true, "seconds": 1.848, "output": "‫ ناجح: الأول ‬\n‫ ناجح: السادس ‬\n‫ ناجح: العاشر ‬\n‫ ناجح: الخامس والعشرون ‬\n‫ ناجح: المئة ‬\n"}
+{"file": "1764-largest-prime-gap-below-limit.apl", "ok": true, "seconds": 1.82, "output": "‫ ناجح: تحت ٣٠ ‬\n‫ ناجح: تحت ١٠٠ ‬\n‫ ناجح: تحت ٤ ‬\n"}
+{"file": "1765-emirp-prime-whose-reverse-is-prime.apl", "ok": true, "seconds": 1.891, "output": "‫ ناجح: ١٣ ‬\n‫ ناجح: ١١ ‬\n‫ ناجح: ١٧ ‬\n‫ ناجح: ٢٣ ‬\n‫ ناجح: ٢ ‬\n"}
+{"file": "1766-circular-prime-all-rotations-prime.apl", "ok": true, "seconds": 2.032, "output": "‫ ناجح: ١٩٧ ‬\n‫ ناجح: ١٣ ‬\n‫ ناجح: ١٩ ‬\n‫ ناجح: ٢ ‬\n‫ ناجح: ١١ ‬\n"}
+{"file": "1767-sophie-germain-prime-double-plus-one.apl", "ok": true, "seconds": 1.855, "output": "‫ ناجح: ٢ ‬\n‫ ناجح: ٣ ‬\n‫ ناجح: ٥ ‬\n‫ ناجح: ٧ ‬\n‫ ناجح: ١١ ‬\n‫ ناجح: ١٣ ‬\n"}
+{"file": "1768-mersenne-primes-for-small-exponents.apl", "ok": true, "seconds": 1.683, "output": "‫ ناجح: حتى ١٣ ‬\n‫ ناجح: حتى ٣ ‬\n"}
+{"file": "1769-perfect-numbers-from-mersenne-primes.apl", "ok": true, "seconds": 1.714, "output": "‫ ناجح: أربعة ‬\n‫ ناجح: واحد ‬\n"}
+{"file": "1770-factorion-digit-factorial-sum-check.apl", "ok": true, "seconds": 1.722, "output": "‫ ناجح: ١٤٥ ‬\n‫ ناجح: ٤٠٥٨٥ ‬\n‫ ناجح: ١٠٠ ‬\n‫ ناجح: ١ ‬\n‫ ناجح: ٢ ‬\n"}
+{"file": "1771-reverse-and-add-steps-to-palindrome.apl", "ok": true, "seconds": 1.199, "output": "‫ ناجح: ٥٦ ‬\n‫ ناجح: ٨٧ ‬\n‫ ناجح: ١١ ‬\n‫ ناجح: ٨٩ ‬\n"}
+{"file": "1772-harmonic-number-partial-sum-rounded.apl", "ok": true, "seconds": 1.138, "output": "‫ ناجح: H١ ‬\n‫ ناجح: H٤ ‬\n‫ ناجح: H١٠ ‬\n"}
+{"file": "1773-geometric-series-sum-closed-form.apl", "ok": true, "seconds": 1.096, "output": "‫ ناجح: اثنان ‬\n‫ ناجح: ر=١ ‬\n‫ ناجح: ثلاثة ‬\n"}
+{"file": "1774-arithmetic-series-term-and-sum.apl", "ok": true, "seconds": 1.061, "output": "‫ ناجح: ٣،٤ ‬\n‫ ناجح: ١ إلى ١٠٠ ‬\n‫ ناجح: ثابتة ‬\n"}
+{"file": "1775-triangular-number-index-or-minus-one.apl", "ok": true, "seconds": 1.38, "output": "‫ ناجح: ٢٨ ‬\n‫ ناجح: ١٠ ‬\n‫ ناجح: ١ ‬\n‫ ناجح: ١٥ ‬\n‫ ناجح: ١١ ‬\n"}
+{"file": "1776-ways-to-write-as-consecutive-sum.apl", "ok": true, "seconds": 1.563, "output": "‫ ناجح: ١٥ ‬\n‫ ناجح: ٩ ‬\n‫ ناجح: ١ ‬\n‫ ناجح: ١٦ ‬\n"}
+{"file": "1777-pentagonal-numbers-first-terms.apl", "ok": true, "seconds": 1.168, "output": "‫ ناجح: خمسة ‬\n‫ ناجح: صفر ‬\n"}
+{"file": "1778-hexagonal-number-membership-test.apl", "ok": true, "seconds": 1.517, "output": "‫ ناجح: ٦ ‬\n‫ ناجح: ١٥ ‬\n‫ ناجح: ٢٨ ‬\n‫ ناجح: ١٠ ‬\n‫ ناجح: ١ ‬\n"}
+{"file": "1779-centered-hexagonal-numbers-list.apl", "ok": true, "seconds": 1.146, "output": "‫ ناجح: خمسة ‬\n‫ ناجح: واحد ‬\n"}
+{"file": "1780-ulam-numbers-first-terms.apl", "ok": true, "seconds": 1.681, "output": "‫ ناجح: عشرة ‬\n‫ ناجح: اثنان ‬\n"}
+{"file": "1781-kaprekar-routine-steps-to-6174.apl", "ok": true, "seconds": 1.565, "output": "‫ ناجح: ٣٥٢٤ ‬\n‫ ناجح: ٦١٧٤ ‬\n‫ ناجح: ١٠٠٠ ‬\n"}
+{"file": "1782-vowel-count-for-each-word.apl", "ok": true, "seconds": 1.433, "output": "‫ ناجح: ثلاث كلمات ‬\n‫ ناجح: فارغ ‬\n‫ ناجح: بلا علل ‬\n"}
+{"file": "1783-title-case-keep-small-words-lower.apl", "ok": true, "seconds": 1.796, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: أربعة ‬\n"}
+{"file": "1784-acronym-from-phrase-initials.apl", "ok": true, "seconds": 1.224, "output": "‫ ناجح: PNG ‬\n‫ ناجح: ASAP ‬\n‫ ناجح: فارغ ‬\n"}
+{"file": "1785-syllable-estimate-by-vowel-groups.apl", "ok": true, "seconds": 1.458, "output": "‫ ناجح: banana ‬\n‫ ناجح: queue ‬\n‫ ناجح: education ‬\n‫ ناجح: rhythm ‬\n"}
+{"file": "1786-longest-character-run-with-its-char.apl", "ok": true, "seconds": 1.771, "output": "‫ ناجح: b ‬\n‫ ناجح: أول حرف ‬\n‫ ناجح: فارغ ‬\n"}
+{"file": "1787-caesar-shift-between-two-words.apl", "ok": true, "seconds": 1.405, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: ليست إزاحة ‬\n‫ ناجح: التفاف ‬\n"}
+{"file": "1788-hamming-distance-between-two-strings.apl", "ok": true, "seconds": 1.25, "output": "‫ ناجح: حروف ‬\n‫ ناجح: ثنائي ‬\n‫ ناجح: فارغ ‬\n"}
+{"file": "1789-swap-letter-case-with-ascii-codes.apl", "ok": true, "seconds": 1.586, "output": "‫ ناجح: عبارة ‬\n‫ ناجح: أرقام ‬\n‫ ناجح: فارغ ‬\n"}
+{"file": "1790-count-upper-lower-digit-characters.apl", "ok": true, "seconds": 1.53, "output": "‫ ناجح: عبارة ‬\n‫ ناجح: فارغ ‬\n"}
+{"file": "1791-pangram-missing-letters-string.apl", "ok": true, "seconds": 1.305, "output": "‫ ناجح: ناقصة ‬\n‫ ناجح: كاملة ‬\n"}
+{"file": "1792-longest-common-substring-dp-table.apl", "ok": true, "seconds": 1.707, "output": "‫ ناجح: أربعة ‬\n‫ ناجح: لا يوجد ‬\n‫ ناجح: ستة ‬\n"}
+{"file": "1793-count-distinct-substrings-small-string.apl", "ok": true, "seconds": 6.437, "output": "‫ ناجح: abc ‬\n‫ ناجح: aaa ‬\n‫ ناجح: abab ‬\n"}
+{"file": "1794-lexicographically-smallest-string-rotation.apl", "ok": true, "seconds": 1.28, "output": "‫ ناجح: bca ‬\n‫ ناجح: cba ‬\n‫ ناجح: aaa ‬\n"}
+{"file": "1795-generate-all-balanced-parentheses.apl", "ok": true, "seconds": 1.686, "output": "‫ ناجح: واحد ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: ثلاثة ‬\n‫ ناجح: خمسة ‬\n"}
+{"file": "1796-binary-strings-without-adjacent-ones-count.apl", "ok": true, "seconds": 1.33, "output": "‫ ناجح: ١ ‬\n‫ ناجح: ٢ ‬\n‫ ناجح: ٣ ‬\n‫ ناجح: ٥ ‬\n‫ ناجح: ١٠ ‬\n"}
+{"file": "1797-permutation-lexicographic-rank-factorial.apl", "ok": true, "seconds": 1.686, "output": "‫ ناجح: الأولى ‬\n‫ ناجح: الرابعة ‬\n‫ ناجح: الأخيرة ‬\n"}
+{"file": "1798-nth-permutation-of-string-factoradic.apl", "ok": true, "seconds": 1.909, "output": "‫ ناجح: الرابعة ‬\n‫ ناجح: الأخيرة ‬\n‫ ناجح: الأولى ‬\n‫ ناجح: آخر أربعة ‬\n"}
+{"file": "1799-min-stack-class-constant-time-minimum.apl", "ok": true, "seconds": 2.461, "output": "‫ ناجح: الأصغر ٣ ‬\n‫ ناجح: سحب ٣ ‬\n‫ ناجح: ما زال ٣ ‬\n‫ ناجح: سحب ٧ ‬\n‫ ناجح: سحب ٣ ثانية ‬\n‫ ناجح: الأصغر ٥ ‬\n"}
+{"file": "1800-counter-class-step-and-reset.apl", "ok": true, "seconds": 1.826, "output": "‫ ناجح: ثلاث مرات ‬\n‫ ناجح: بعد الصفر ‬\n‫ ناجح: عدد المرات ‬\n"}
+{"file": "1801-bank-account-class-no-overdraft.apl", "ok": true, "seconds": 1.742, "output": "‫ ناجح: سحب ناجح ‬\n‫ ناجح: الرصيد ‬\n‫ ناجح: سحب فاشل ‬\n‫ ناجح: بعد الإيداع ‬\n"}
+{"file": "1802-fraction-class-add-and-reduce.apl", "ok": true, "seconds": 2.193, "output": "‫ ناجح: نصف وثلث ‬\n‫ ناجح: ربعان ‬\n‫ ناجح: واحد ‬\n"}
+{"file": "1803-vector-two-d-class-add-dot.apl", "ok": true, "seconds": 1.759, "output": "‫ ناجح: الجمع ‬\n‫ ناجح: نقطي ‬\n‫ ناجح: طول مربع ‬\n"}
+{"file": "1804-playlist-class-next-previous-wrap.apl", "ok": true, "seconds": 2.071, "output": "‫ ناجح: الأولى ‬\n‫ ناجح: التالية ‬\n‫ ناجح: رجوع ‬\n‫ ناجح: التفاف للخلف ‬\n‫ ناجح: التفاف للأمام ‬\n"}
+{"file": "1805-inventory-class-add-remove-stock.apl", "ok": true, "seconds": 2.006, "output": "‫ ناجح: سحب ‬\n‫ ناجح: المتبقي ‬\n‫ ناجح: فشل ‬\n‫ ناجح: غير موجود ‬\n"}
+{"file": "1806-todo-list-class-complete-and-remaining.apl", "ok": true, "seconds": 2.372, "output": "‫ ناجح: ثلاث ‬\n‫ ناجح: إنجاز ‬\n‫ ناجح: غير موجودة ‬\n‫ ناجح: اثنتان ‬\n"}
+{"file": "1807-shopping-cart-class-total-with-discount.apl", "ok": true, "seconds": 1.737, "output": "‫ ناجح: بلا خصم ‬\n‫ ناجح: عشرة بالمئة ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "1808-count-digits-equal-to-three-in-range.apl", "ok": true, "seconds": 1.246, "output": "‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 30 ‬\n‫ ناجح: حالة 100 ‬\n"}
+{"file": "1809-sum-of-squares-of-digits-total.apl", "ok": true, "seconds": 1.201, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 123 ‬\n‫ ناجح: حالة 9999 ‬\n"}
+{"file": "1810-product-of-digits-nonzero-only.apl", "ok": true, "seconds": 1.235, "output": "‫ ناجح: حالة 7 ‬\n‫ ناجح: حالة 100 ‬\n‫ ناجح: حالة 2030 ‬\n‫ ناجح: حالة 999 ‬\n"}
+{"file": "1811-count-even-digits-in-number.apl", "ok": true, "seconds": 1.143, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 13579 ‬\n‫ ناجح: حالة 2468 ‬\n‫ ناجح: حالة 1002 ‬\n"}
+{"file": "1812-reverse-digits-as-number.apl", "ok": true, "seconds": 0.952, "output": "‫ ناجح: حالة 12 ‬\n‫ ناجح: حالة 100 ‬\n‫ ناجح: حالة 4567 ‬\n‫ ناجح: حالة 9 ‬\n"}
+{"file": "1813-is-number-palindrome-digits.apl", "ok": true, "seconds": 1.173, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 121 ‬\n‫ ناجح: حالة 123 ‬\n‫ ناجح: حالة 1221 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1814-count-trailing-zeros-of-number.apl", "ok": true, "seconds": 1.195, "output": "‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 10 ‬\n‫ ناجح: حالة 1200 ‬\n‫ ناجح: حالة 70000 ‬\n"}
+{"file": "1815-pentagonal-number-formula.apl", "ok": true, "seconds": 0.988, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1816-hexagonal-number-formula.apl", "ok": true, "seconds": 1.131, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 6 ‬\n‫ ناجح: حالة 20 ‬\n"}
+{"file": "1817-centered-square-number-formula.apl", "ok": true, "seconds": 1.078, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1818-pronic-number-product-of-consecutive.apl", "ok": true, "seconds": 0.969, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 7 ‬\n‫ ناجح: حالة 12 ‬\n"}
+{"file": "1819-sum-of-odd-numbers-first-n.apl", "ok": true, "seconds": 1.145, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 9 ‬\n‫ ناجح: حالة 25 ‬\n"}
+{"file": "1820-sum-proper-divisors-total.apl", "ok": true, "seconds": 1.209, "output": "‫ ناجح: حالة 6 ‬\n‫ ناجح: حالة 12 ‬\n‫ ناجح: حالة 28 ‬\n‫ ناجح: حالة 13 ‬\n"}
+{"file": "1821-largest-prime-factor-simple.apl", "ok": true, "seconds": 1.418, "output": "‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 12 ‬\n‫ ناجح: حالة 13195 ‬\n‫ ناجح: حالة 97 ‬\n‫ ناجح: حالة 1000 ‬\n"}
+{"file": "1822-count-distinct-prime-factors.apl", "ok": true, "seconds": 1.514, "output": "‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 12 ‬\n‫ ناجح: حالة 30 ‬\n‫ ناجح: حالة 210 ‬\n‫ ناجح: حالة 64 ‬\n"}
+{"file": "1823-euler-totient-by-gcd-count.apl", "ok": true, "seconds": 1.434, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 9 ‬\n‫ ناجح: حالة 10 ‬\n‫ ناجح: حالة 36 ‬\n‫ ناجح: حالة 97 ‬\n"}
+{"file": "1824-binary-length-of-number.apl", "ok": true, "seconds": 1.287, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 8 ‬\n‫ ناجح: حالة 255 ‬\n‫ ناجح: حالة 256 ‬\n"}
+{"file": "1825-is-power-of-two-bit-trick.apl", "ok": true, "seconds": 1.377, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 64 ‬\n‫ ناجح: حالة 100 ‬\n‫ ناجح: حالة 1024 ‬\n"}
+{"file": "1826-xor-of-range-one-to-n.apl", "ok": true, "seconds": 1.181, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1827-gray-code-of-number.apl", "ok": true, "seconds": 1.017, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 7 ‬\n‫ ناجح: حالة 8 ‬\n"}
+{"file": "1828-fibonacci-mod-ten-last-digit.apl", "ok": true, "seconds": 1.222, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 10 ‬\n‫ ناجح: حالة 60 ‬\n‫ ناجح: حالة 100 ‬\n"}
+{"file": "1829-tribonacci-nth-term-loop.apl", "ok": true, "seconds": 1.286, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1830-lucas-number-nth-loop.apl", "ok": true, "seconds": 1.218, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 7 ‬\n‫ ناجح: حالة 15 ‬\n"}
+{"file": "1831-catalan-number-by-recurrence.apl", "ok": true, "seconds": 1.216, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1832-central-binomial-coefficient.apl", "ok": true, "seconds": 1.163, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 10 ‬\n"}
+{"file": "1833-stirling-triangle-row-sum-bell.apl", "ok": true, "seconds": 6.307, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 6 ‬\n‫ ناجح: حالة 7 ‬\n"}
+{"file": "1834-digital-root-formula-mod-nine.apl", "ok": true, "seconds": 1.055, "output": "‫ ناجح: حالة 0 ‬\n‫ ناجح: حالة 9 ‬\n‫ ناجح: حالة 38 ‬\n‫ ناجح: حالة 999 ‬\n‫ ناجح: حالة 12345 ‬\n"}
+{"file": "1835-harshad-number-divisible-by-digit-sum.apl", "ok": true, "seconds": 1.556, "output": "‫ ناجح: حالة 18 ‬\n‫ ناجح: حالة 19 ‬\n‫ ناجح: حالة 21 ‬\n‫ ناجح: حالة 100 ‬\n‫ ناجح: حالة 111 ‬\n‫ ناجح: حالة 12 ‬\n"}
+{"file": "1836-happy-number-cycle-detect.apl", "ok": true, "seconds": 1.803, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 7 ‬\n‫ ناجح: حالة 19 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 100 ‬\n"}
+{"file": "1837-smith-like-digit-sum-equals-factor-sum.apl", "ok": true, "seconds": 2.202, "output": "‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 22 ‬\n‫ ناجح: حالة 27 ‬\n‫ ناجح: حالة 13 ‬\n‫ ناجح: حالة 58 ‬\n‫ ناجح: حالة 85 ‬\n"}
+{"file": "1838-count-vowels-latin-letters.apl", "ok": true, "seconds": 1.322, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1839-swap-case-by-ord-offset.apl", "ok": true, "seconds": 1.565, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1840-caesar-shift-three-lowercase.apl", "ok": true, "seconds": 1.442, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1841-is-pangram-all-letters-present.apl", "ok": true, "seconds": 1.475, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1842-run-length-encode-compact-string.apl", "ok": true, "seconds": 1.932, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1843-longest-run-of-same-character.apl", "ok": true, "seconds": 1.638, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1844-remove-adjacent-duplicate-letters.apl", "ok": true, "seconds": 1.444, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1845-count-words-split-spaces.apl", "ok": true, "seconds": 1.007, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1846-title-case-first-letters.apl", "ok": true, "seconds": 1.233, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n"}
+{"file": "1847-acronym-from-first-letters-upper.apl", "ok": true, "seconds": 1.233, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n"}
+{"file": "1848-hamming-weight-of-text-bits.apl", "ok": true, "seconds": 1.405, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1849-vowel-consonant-difference-text.apl", "ok": true, "seconds": 1.573, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1850-list-max-minus-min-range.apl", "ok": true, "seconds": 1.02, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1851-list-second-largest-distinct.apl", "ok": true, "seconds": 1.393, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1852-list-index-of-maximum-first.apl", "ok": true, "seconds": 1.326, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1853-list-prefix-sums-running-total.apl", "ok": true, "seconds": 1.315, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1854-list-differences-adjacent-pairs.apl", "ok": true, "seconds": 1.248, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1855-list-remove-duplicates-keep-order.apl", "ok": true, "seconds": 1.233, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1856-list-rotate-left-by-one.apl", "ok": true, "seconds": 1.162, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1857-list-rotate-right-by-one.apl", "ok": true, "seconds": 1.191, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1858-list-keep-values-above-average.apl", "ok": true, "seconds": 1.369, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1859-list-count-inversions-pairs.apl", "ok": true, "seconds": 1.355, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1860-list-pair-sum-count-equals-ten.apl", "ok": true, "seconds": 1.459, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 6 ‬\n‫ ناجح: حالة 7 ‬\n"}
+{"file": "1861-list-most-frequent-smallest-tie.apl", "ok": true, "seconds": 1.351, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1862-list-alternating-sum-signs.apl", "ok": true, "seconds": 1.328, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1863-list-dot-product-with-itself.apl", "ok": true, "seconds": 1.18, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1864-list-median-sorted-middle.apl", "ok": true, "seconds": 1.289, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1865-list-max-subarray-kadane-sum.apl", "ok": true, "seconds": 1.477, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n‫ ناجح: حالة 6 ‬\n‫ ناجح: حالة 7 ‬\n"}
+{"file": "1866-list-longest-increasing-run-length.apl", "ok": true, "seconds": 1.485, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1867-list-flatten-pairs-sum-first-second.apl", "ok": true, "seconds": 1.268, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1868-list-merge-two-halves-interleave.apl", "ok": true, "seconds": 1.572, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n‫ ناجح: حالة 5 ‬\n"}
+{"file": "1869-list-binary-search-position-of-seven.apl", "ok": true, "seconds": 1.503, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1870-list-count-zero-crossings-sign-change.apl", "ok": true, "seconds": 1.202, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1871-list-min-gap-between-sorted-values.apl", "ok": true, "seconds": 1.334, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
+{"file": "1872-list-equilibrium-index-left-right.apl", "ok": true, "seconds": 1.299, "output": "‫ ناجح: حالة 1 ‬\n‫ ناجح: حالة 2 ‬\n‫ ناجح: حالة 3 ‬\n‫ ناجح: حالة 4 ‬\n"}
