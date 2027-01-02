@@ -185,3 +185,48 @@
 {"file": "185-find-arabic-numbers.apl", "ok": true, "seconds": 0.705, "output": "‫ الرقم 42 والعام 2026 ‬\n365\n"}
 {"file": "186-descriptive-stats.apl", "ok": true, "seconds": 1.379, "output": "‫ المتوسط: 16.77777777777778 ‬\n‫ الوسيط: 15 ‬\n‫ المنوال: 12 ‬\n"}
 {"file": "187-weighted-average.apl", "ok": true, "seconds": 0.744, "output": "‫ المتوسط المرجح: 86.11111111111111 ‬\n"}
+{"file": "188-moving-average.apl", "ok": true, "seconds": 6.643, "output": "‫ متوسط 3 أيام: [12.0, 13.0, 14.0, 15.0, 16.0, 17.0] ‬\n"}
+{"file": "189-percentiles.apl", "ok": true, "seconds": 0.946, "output": "‫ المئين 25: 66.25 ‬\n‫ المئين 50: 77.5 ‬\n‫ المئين 90: 95.5 ‬\n"}
+{"file": "190-frequency-table.apl", "ok": true, "seconds": 0.779, "output": "‫ أ: 4 مرة (44.44444444444444%) ‬\n‫ ب: 3 مرة (33.33333333333333%) ‬\n‫ ج: 2 مرة (22.22222222222222%) ‬\n"}
+{"file": "191-linear-regression.apl", "ok": true, "seconds": 1.168, "output": "‫ الميل: 0.6 ‬\n‫ المقطع: 2.2 ‬\n‫ التوقع عند 6: 5.8 ‬\n"}
+{"file": "192-chi-square.apl", "ok": true, "seconds": 0.749, "output": "‫ توزيع مجموع نردين: ‬\n2 -> 2.7777777777777777%\n3 -> 5.555555555555555%\n4 -> 8.333333333333332%\n5 -> 11.11111111111111%\n6 -> 13.88888888888889%\n7 -> 16.666666666666664%\n8 -> 13.88888888888889%\n9 -> 11.11111111111111%\n10 -> 8.333333333333332%\n11 -> 5.555555555555555%\n12 -> 2.7777777777777777%\n"}
+{"file": "193-hangman-game.apl", "ok": true, "seconds": 0.989, "output": "‫ ب____ (أخطاء: 0) ‬\n‫ ب_م__ (أخطاء: 0) ‬\n‫ برم__ (أخطاء: 0) ‬\n‫ برمج_ (أخطاء: 0) ‬\n‫ برمجة (أخطاء: 0) ‬\n‫ برمجة (أخطاء: 1) ‬\n‫ انتهت اللعبة ‬\n"}
+{"file": "194-typing-test.apl", "ok": true, "seconds": 1.047, "output": "‫ كلمة في الدقيقة: 15.0 ‬\n‫ الدقة: 100.0% ‬\n"}
+{"file": "195-connect-four.apl", "ok": true, "seconds": 0.942, "output": "‫ الفائز: أ ‬\n"}
+{"file": "196-base64-manual.apl", "ok": true, "seconds": 1.434, "output": "SGk\nQVBM\n"}
+{"file": "197-url-encode.apl", "ok": true, "seconds": 0.956, "output": "hello%20world%21\n"}
+{"file": "198-unicode-explorer.apl", "ok": true, "seconds": 0.573, "output": "‫ الأبجدية العربية الأولى: ‬\n‫ 1575 = ا ‬\n‫ 1576 = ب ‬\n‫ 1577 = ة ‬\n‫ 1578 = ت ‬\n‫ 1579 = ث ‬\n‫ 1580 = ج ‬\n‫ 1581 = ح ‬\n‫ 1582 = خ ‬\n‫ 1583 = د ‬\n‫ 1584 = ذ ‬\n‫ رموز خاصة: ‬\n❤\n✓\n★\n‫ ترميز حرف أ: 1571 ‬\n"}
+{"file": "199-morse-code.apl", "ok": true, "seconds": 1.041, "output": "... --- ...\n.- .--. .-..\n"}
+{"file": "200-run-length.apl", "ok": true, "seconds": 1.298, "output": "‫ مكبوس: 3a4b1c5d ‬\n‫ مفكوك: aaabbbbcddddd ‬\n"}
+{"file": "201-hex-binary.apl", "ok": true, "seconds": 0.676, "output": "‫ 255 ثنائي: 11111111 ‬\n‫ 255 سداسي: FF ‬\n‫ 255 ثماني: 377 ‬\n"}
+{"file": "202-html-entities.apl", "ok": true, "seconds": 1.317, "output": "‫ مهرب: &lt;div class=&quot;x&quot;&gt;أ &amp; ب&lt;/div&gt; ‬\n‫ مفكوك: <div class=\"x\">أ & ب</div> ‬\n"}
+{"file": "203-checksum.apl", "ok": true, "seconds": 0.83, "output": "‫ المجموع: 116 ‬\n‫ سطر صحيح؟ True ‬\n‫ سطر فاسد؟ False ‬\n"}
+{"file": "204-delta-encoding.apl", "ok": true, "seconds": 0.925, "output": "‫ مشفر: [100, 5, -2, 7, -2, 7] ‬\n‫ مفكوك: [100, 105, 103, 110, 108, 115] ‬\n"}
+{"file": "205-hamming-distance.apl", "ok": true, "seconds": 0.69, "output": "3\n2\n-1\n"}
+{"file": "206-graph-coloring.apl", "ok": true, "seconds": 0.802, "output": "‫ التلوين: {0: 0, 1: 1, 2: 2, 3: 0} ‬\n"}
+{"file": "207-graph-components.apl", "ok": true, "seconds": 0.909, "output": "‫ عدد المكونات: 3 ‬\n"}
+{"file": "208-graph-bipartite.apl", "ok": true, "seconds": 1.195, "output": "‫ مربع: True ‬\n‫ مثلث: False ‬\n"}
+{"file": "209-topo-sort.apl", "ok": true, "seconds": 1.336, "output": "‫ ترتيب اللبس: ['قميص', 'ملابس داخلية', 'بنطلون', 'جاكيت', 'حذاء'] ‬\n"}
+{"file": "210-kruskal-mst.apl", "ok": true, "seconds": 1.594, "output": "‫ الحواف المختارة: [[1, 2, 1], [1, 3, 2], [0, 2, 3]] ‬\n‫ التكلفة: 6 ‬\n"}
+{"file": "211-bellman-ford.apl", "ok": true, "seconds": 0.58, "output": "‫ المسافات من 0: {0: 0, 1: 5, 2: 2, 3: 4} ‬\n"}
+{"file": "212-floyd-warshall.apl", "ok": true, "seconds": 1.333, "output": "[0, 3, 5, 6]\n[999, 0, 2, 3]\n[999, 999, 0, 1]\n[999, 999, 999, 0]\n"}
+{"file": "213-trie-autocomplete.apl", "ok": true, "seconds": 1.461, "output": "‫ اقتراحات بـ ب: ['باب', 'بحر', 'بيت'] ‬\n"}
+{"file": "214-union-find.apl", "ok": true, "seconds": 0.982, "output": "‫ 0 و 3 معا؟ True ‬\n‫ 0 و 4 معا؟ False ‬\n"}
+{"file": "215-graph-diameter.apl", "ok": true, "seconds": 1.121, "output": "‫ القطر: 3 ‬\n"}
+{"file": "216-table-formatter.apl", "ok": true, "seconds": 0.883, "output": "‫ | الاسم       | العمر | المدينة     | ‬\n‫ | عمار        | 26    | المنصورة    | ‬\n‫ | سارة        | 24    | القاهرة     | ‬\n"}
+{"file": "217-progress-bar.apl", "ok": true, "seconds": 0.769, "output": "[----------] 0%\n[##--------] 25%\n[#####-----] 50%\n[#######---] 75%\n[##########] 100%\n"}
+{"file": "218-column-align.apl", "ok": true, "seconds": 0.978, "output": "[      42]\n[42      ]\n"}
+{"file": "219-number-format.apl", "ok": true, "seconds": 0.885, "output": "1,234,567\n950\n1,000,000\n"}
+{"file": "220-duration-format.apl", "ok": true, "seconds": 1.06, "output": "‫ 1 ساعة و 1 دقيقة و 1 ثانية ‬\n‫ 2 دقيقة و 5 ثانية ‬\n‫ 59 ثانية ‬\n"}
+{"file": "221-byte-format.apl", "ok": true, "seconds": 0.721, "output": "‫ 512.0 بايت ‬\n‫ 2.0 كيلوبايت ‬\n‫ 5.0 ميجابايت ‬\n‫ 3.0 جيجابايت ‬\n"}
+{"file": "222-text-wrap.apl", "ok": true, "seconds": 0.895, "output": "‫ البرمجة بلغة APL سهلة وممتعة ‬\n‫ وتدعم العربية بالكامل في كل ‬\n‫ شيء ‬\n"}
+{"file": "223-pad-center.apl", "ok": true, "seconds": 0.855, "output": "========================================\n‫              تقرير المبيعات              ‬\n========================================\n"}
+{"file": "224-markdown-table.apl", "ok": true, "seconds": 1.047, "output": "‫ | اللغة | السنة | المجال | ‬\n| --- | --- | --- |\n‫ | APL | 2026 | برمجة | ‬\n‫ | بايثون | 1991 | عام | ‬\n‫ | جافاسكربت | 1995 | ويب | ‬\n"}
+{"file": "225-polygon-area.apl", "ok": true, "seconds": 0.648, "output": "‫ مربع 4x4: 16.0 ‬\n‫ مثلث: 6.0 ‬\n"}
+{"file": "226-circle-line.apl", "ok": true, "seconds": 0.749, "output": "‫ المساحة: 78.53981633974475 ‬\n‫ المحيط: 31.4159265358979 ‬\n‫ الميل: 3.0 ‬\n‫ الميل: رأسي ‬\n"}
+{"file": "227-triangle-check.apl", "ok": true, "seconds": 0.727, "output": "‫ مختلف الأضلاع ‬\n‫ متساوي الأضلاع ‬\n‫ متساوي الساقين ‬\n‫ غير صالح ‬\n"}
+{"file": "228-angles.apl", "ok": true, "seconds": 0.544, "output": "‫ 90 درجة = 1.570796326794895 راديان ‬\n‫ 1 راديان = 57.29577951308238 درجة ‬\n‫ 360 درجة = 6.28318530717958 راديان ‬\n"}
+{"file": "229-matrix-determinant.apl", "ok": true, "seconds": 0.704, "output": "-2\n1\n"}
+{"file": "230-fractions-math.apl", "ok": true, "seconds": 0.923, "output": "1/2 + 1/3 = [5, 6]\n2/3 * 3/4 = [1, 2]\n‫ تبسيط 10/15 = [2, 3] ‬\n"}
+{"file": "231-acronym.apl", "ok": true, "seconds": 0.579, "output": "ASAP\nFYI\n"}
+{"file": "232-title-case.apl", "ok": true, "seconds": 0.96, "output": "The Lord of the Rings\nA Tale of Two Cities\n"}
