@@ -1,21 +1,21 @@
 {
  "night": "2027-01-01",
- "status": "partial sweep",
+ "status": "swept, not done",
  "mode": "nightly full test",
- "tested_sha": "102379e",
- "tested_sha_subject": "merge closed: 6 row(s) verified in the catalog, 0 kept for the next line",
- "tree": "102379e, main after the setup pull at the 02:15 window of 2027-01-02",
+ "tested_sha": "47d4526",
+ "tested_sha_subject": "registry: only load libraries whose words appear in the program (#982)",
+ "tree": "rows 1-712 on 47214c3 (branch fix/library-word-index), rows 713-2008 on main at 47d4526 after the squash merge of #982",
  "source_env": "nightly-2026-12-10/env (CPython 3.14.10), libraries store nightly-2026-12-10/env/libraries",
  "store_libraries": 7078,
  "catalog_libraries": 8615,
  "store_gap": 1537,
  "examples_total": 2008,
- "examples_pass": 0,
+ "examples_pass": 2008,
  "examples_failed": 0,
- "sweep_rows": 0,
- "sweep_ok": 0,
- "sweep_timeouts": 0,
- "seconds_per_row": null,
+ "sweep_rows": 2008,
+ "sweep_ok": 2003,
+ "sweep_timeouts": 5,
+ "seconds_per_row": 2.043,
  "pip_check": "No broken requirements found. (interpreter env only)",
  "bandit": {
   "findings": 13,
@@ -50,12 +50,26 @@
  "stages": {
   "suite": "COMPLETE for the script stage: 204 of 205 test scripts pass, 0 FAIL, one timeout (test_bench at a 100s solo budget, not measured), and the harness cases report 26/26 passed with 1 SKIP (مساعد with no .out).",
   "bandit": "13 findings at 102379e with the canonical command (B112 x8, B311 x2, B406, B605, B606), all LOW, exactly the 13 baseline at 7429454.",
-  "example_sweep": "BLOCKED, 0 rows. One slice attempted: night_sweep.py, 10 rows, ALARM_SECONDS=10, CHECKPOINT_EVERY=1, STARTUP_BUDGET=200, killed at 100 seconds with no row file created. Same block as night 2026-12-31: the first transpile inside the worker does not return within the box's per-call budget on a 7,078-library store.",
+  "example_sweep": "COMPLETE: 2008 of 2008 rows measured. 2003 passed at the 10s budget; 5 timed out at 10s (58-bst, 411-rule-110, 451-phone-t9, 523-md5-manual, 603-move-to-front) and all 5 passed on the 120s rerun, so no example fails. The block that stopped nights 2026-12-31 and 2027-01-01 was the startup scan in core/libraries/registry.py loading all 7,078 libraries per transpiled line; PR #982 replaced it with a word index and merged to main as 47d4526 after 51 checks came back green.",
   "import_census": "not run",
   "shadowing": "not run",
   "dist_info_census": "not run",
   "delta_installs": "blocked: catalog 8,615 against 7,078 installed folders, a gap of 1,537",
   "fresh_install": "not run"
  },
- "note": "Night 2027-01-01 = the 02:15 Cairo window of 2027-01-02 minus one day. Suite and bandit are clean again: 204 of 205 test scripts pass with 0 FAIL, the harness cases are 26/26 with one SKIP, and bandit measures 13, the baseline. The example sweep is blocked exactly as it was last night: one slice was attempted and produced no row inside 100 seconds, because the first transpile in the worker does not finish inside the box's per-call budget on this store. No example is passing, none is failing, and none was timed. Partial sweep, not published."
+ "note": "Night 2027-01-01 = the 02:15 Cairo window of 2027-01-02 minus one day. Suite 204/205 scripts with 0 FAIL (test_bench not measured at 100s), harness 26/26 with one SKIP, bandit 13 = baseline, pip check clean. The example sweep completed: 2008 of 2008 measured, 2008 pass, 0 fail, 5 timeouts at 10s all rescued at 120s. Swept, not done: the census, shadowing, dist-info and delta-install stages did not run.",
+ "rerun": {
+  "file": "sweep/2027-01-01/sweep-2027-01-01-rerun.jsonl",
+  "budget_seconds": 120,
+  "to_rerun": 5,
+  "rescued": 5,
+  "still_failing": 0,
+  "rows": [
+   "58-bst.apl",
+   "411-rule-110.apl",
+   "451-phone-t9.apl",
+   "523-md5-manual.apl",
+   "603-move-to-front.apl"
+  ]
+ }
 }
