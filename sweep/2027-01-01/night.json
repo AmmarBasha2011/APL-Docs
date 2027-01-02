@@ -79,5 +79,7 @@
   "dist_info_census",
   "delta_installs",
   "fresh_install"
- ]
+ ],
+ "covered_ok": 2008,
+ "still_failing": 0
 }
