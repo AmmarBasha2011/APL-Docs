@@ -230,3 +230,48 @@
 {"file": "230-fractions-math.apl", "ok": true, "seconds": 0.923, "output": "1/2 + 1/3 = [5, 6]\n2/3 * 3/4 = [1, 2]\n‫ تبسيط 10/15 = [2, 3] ‬\n"}
 {"file": "231-acronym.apl", "ok": true, "seconds": 0.579, "output": "ASAP\nFYI\n"}
 {"file": "232-title-case.apl", "ok": true, "seconds": 0.96, "output": "The Lord of the Rings\nA Tale of Two Cities\n"}
+{"file": "233-slug-generator.apl", "ok": true, "seconds": 7.276, "output": "hello-world-2026\nmy-first-blog-post\n"}
+{"file": "234-hashtag-generator.apl", "ok": true, "seconds": 0.592, "output": "#ArabicProgrammingLanguage\n#OpenSourceCommunity\n"}
+{"file": "235-mad-libs.apl", "ok": true, "seconds": 0.658, "output": "‫ في يوم مشمس، ذهب عمار إلى السوق لشراء الخبز وعاد سعيدا ‬\n"}
+{"file": "236-palindrome-maker.apl", "ok": true, "seconds": 1.224, "output": "abcba\nabcbcba\n"}
+{"file": "237-flatten-dict.apl", "ok": true, "seconds": 0.877, "output": "‫ {'مستخدم.اسم': 'عمار', 'مستخدم.عمر': 26, 'نشط': True} ‬\n"}
+{"file": "238-list-to-tree.apl", "ok": true, "seconds": 0.912, "output": "‫ جذر ‬\n‫   فرع أ ‬\n‫     ورقة ‬\n‫   فرع ب ‬\n"}
+{"file": "239-xml-lite.apl", "ok": true, "seconds": 0.77, "output": "‫ الاسم: عمار ‬\n‫ العمر: 26 ‬\n"}
+{"file": "240-login-limiter.apl", "ok": true, "seconds": 0.814, "output": "‫ محاولة خاطئة 1 ‬\n‫ محاولة خاطئة 2 ‬\n‫ محاولة خاطئة 3 ‬\n‫ الحساب مقفل ‬\n"}
+{"file": "241-otp-generator.apl", "ok": true, "seconds": 0.513, "output": "‫ الرمز الأول: 764615 ‬\n‫ الرمز الثاني: 776960 ‬\n‫ نفس العداد = نفس الرمز: 764615 ‬\n"}
+{"file": "242-rbac.apl", "ok": true, "seconds": 0.695, "output": "‫ مدير يحذف؟ True ‬\n‫ محرر يحذف؟ False ‬\n‫ زائر يقرأ؟ True ‬\n"}
+{"file": "243-fnv-hash.apl", "ok": true, "seconds": 0.526, "output": "1335831723\n1335831723\n933488787\n"}
+{"file": "244-firewall-sim.apl", "ok": true, "seconds": 0.598, "output": "‫ محظور: عنوان ممنوع ‬\n‫ محظور: منفذ مغلق ‬\n‫ مسموح ‬\n"}
+{"file": "245-inventory-system.apl", "ok": true, "seconds": 0.811, "output": "‫ تقرير المخزون: ‬\n‫ أرز 50 -> متوفر ‬\n‫ سكر 5 -> تحتاج إعادة طلب ‬\n‫ زيت 20 -> متوفر ‬\n"}
+{"file": "246-library-system.apl", "ok": true, "seconds": 1.115, "output": "‫ تمت الإعارة: مقدمة في البرمجة ‬\n‫ غير متاح: مقدمة في البرمجة ‬\n‫ تم الإرجاع: مقدمة في البرمجة ‬\n‫ تمت الإعارة: أسرار الخوارزميات ‬\n"}
+{"file": "247-grades-system.apl", "ok": true, "seconds": 1.062, "output": "‫ عمار : 90.0 - ممتاز ‬\n‫ سارة : 86.33333333333333 - جيد جدا ‬\n‫ خالد : 71.66666666666667 - جيد ‬\n"}
+{"file": "248-clinic-queue.apl", "ok": true, "seconds": 0.84, "output": "‫ حجز: أحمد - رقمك 1 ‬\n‫ حجز: منى - رقمك 2 ‬\n‫ حجز: سامي - رقمك 3 ‬\n‫ ادخل: أحمد - متبقي 2 ‬\n‫ ادخل: منى - متبقي 1 ‬\n‫ ادخل: سامي - متبقي 0 ‬\n‫ لا أحد في الانتظار ‬\n"}
+{"file": "249-expense-splitter.apl", "ok": true, "seconds": 1.275, "output": "‫ الإجمالي: 510 - نصيب كل واحد: 170.0 ‬\n‫ عمار يستحق 130.0 ‬\n‫ سارة يدفع 20.0 ‬\n‫ خالد يدفع 110.0 ‬\n"}
+{"file": "250-survey-analyzer.apl", "ok": true, "seconds": 0.67, "output": "‫ نتائج الاستبيان: ‬\n‫ ممتاز : 3 (42%) ‬\n‫ جيد : 3 (42%) ‬\n‫ مقبول : 1 (14%) ‬\n"}
+{"file": "251-payroll-system.apl", "ok": true, "seconds": 0.98, "output": "‫ عمار - أساسي: 8000 - صافي: 8550.0 ‬\n‫ سارة - أساسي: 9500 - صافي: 10350.0 ‬\n"}
+{"file": "252-bus-booking.apl", "ok": true, "seconds": 1.122, "output": "[_][_][_][_][_][_][_][_][_][_]\n‫ تم حجز المقعد 3 ‬\n‫ المقعد 3 محجوز مسبقا ‬\n‫ تم حجز المقعد 7 ‬\n[_][_][_][X][_][_][_][X][_][_]\n"}
+{"file": "253-habit-tracker.apl", "ok": true, "seconds": 0.879, "output": "‫ قراءة : 5 / 7 أيام ‬\n‫ رياضة : 4 / 7 أيام ‬\n‫ أفضل يوم للقراءة: السبت ‬\n"}
+{"file": "254-contact-search.apl", "ok": true, "seconds": 0.964, "output": "‫ نتائج البحث عن ali: 2 ‬\n   Ahmed Ali - 01011112222\n   Ali Hassan - 01055556666\n"}
+{"file": "255-event-planner.apl", "ok": true, "seconds": 1.022, "output": "‫ فحص التداخلات: ‬\n‫ تداخل: ورشة مع عرض ‬\n"}
+{"file": "256-dijkstra.apl", "ok": true, "seconds": 2.349, "output": "‫ المسافات من أ: {'أ': 0, 'ب': 4, 'ج': 2, 'د': 9, 'هـ': 11} ‬\n‫ ناجح: ديكسترا: أ إلى هـ ‬\n‫ ناجح: ديكسترا: أ إلى د ‬\n"}
+{"file": "257-kmp-search.apl", "ok": true, "seconds": 1.903, "output": "‫ جدول الفشل: [0, 0, 0, 1, 2, 0] ‬\n‫ ناجح: KMP: موضع أول تطابق ‬\n‫ ناجح: KMP: نمط غائب ‬\n"}
+{"file": "258-shell-sort.apl", "ok": true, "seconds": 1.278, "output": "‫ مفرزة: [1, 2, 3, 8, 9, 12, 21, 23, 34, 54] ‬\n‫ ناجح: فرز شل ‬\n"}
+{"file": "259-bucket-sort.apl", "ok": true, "seconds": 1.256, "output": "‫ مفرزة: [0.05, 0.23, 0.25, 0.32, 0.42, 0.47, 0.51, 0.52] ‬\n‫ ناجح: أصغر عنصر ‬\n‫ ناجح: أكبر عنصر ‬\n‫ ناجح: العدد ثابت ‬\n"}
+{"file": "260-interpolation-search.apl", "ok": true, "seconds": 1.657, "output": "‫ ناجح: استكمال: 70 ‬\n‫ ناجح: استكمال: الطرف ‬\n‫ ناجح: استكمال: غائب ‬\n"}
+{"file": "261-ternary-search.apl", "ok": true, "seconds": 1.729, "output": "‫ ناجح: ثلاثي: 23 ‬\n‫ ناجح: ثلاثي: الأخير ‬\n‫ ناجح: ثلاثي: غائب ‬\n"}
+{"file": "262-segment-tree.apl", "ok": true, "seconds": 2.554, "output": "‫ ناجح: مجموع [1..3] ‬\n‫ ناجح: المجموع الكلي ‬\n‫ ناجح: بعد التحديث ‬\n"}
+{"file": "263-fenwick-tree.apl", "ok": true, "seconds": 1.246, "output": "‫ ناجح: المجموع الكلي ‬\n‫ ناجح: بادئة حتى 3 ‬\n‫ ناجح: بعد إضافة 2 للعنصر 4 ‬\n"}
+{"file": "264-bloom-filter.apl", "ok": true, "seconds": 1.535, "output": "‫ ناجح: بلوم: المضاف يوجد ‬\n‫ ناجح: بلوم: الثاني يوجد ‬\n‫ ناجح: بلوم: الغائب مرفوض هنا ‬\n"}
+{"file": "265-chinese-remainder.apl", "ok": true, "seconds": 1.165, "output": "‫ ناجح: النظام الكلاسيكي ‬\n‫ ناجح: نظام بسيط ‬\n‫ ناجح: نظام متناقض ‬\n"}
+{"file": "266-fib-doubling.apl", "ok": true, "seconds": 1.189, "output": "‫ ناجح: فيب 10 ‬\n‫ ناجح: فيب 50 ‬\n‫ ناجح: فيب 0 ‬\n"}
+{"file": "267-house-robber.apl", "ok": true, "seconds": 1.019, "output": "‫ ناجح: المثال الكلاسيكي ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: بيت واحد ‬\n"}
+{"file": "268-word-break.apl", "ok": true, "seconds": 1.562, "output": "‫ ناجح: قابل ‬\n‫ ناجح: غير قابل ‬\n"}
+{"file": "269-flood-fill-islands.apl", "ok": true, "seconds": 1.673, "output": "‫ عدد الجزر: 5 ‬\n‫ ناجح: خمس جزر ‬\n"}
+{"file": "270-line-diff.apl", "ok": true, "seconds": 2.676, "output": "‫   أ ‬\n‫ - ب ‬\n‫   ج ‬\n‫ + د ‬\n‫ ناجح: فرق سطور ‬\n"}
+{"file": "271-token-bucket.apl", "ok": true, "seconds": 1.721, "output": "‫ ناجح: أول طلب ‬\n‫ ناجح: ثاني طلب ‬\n‫ ناجح: ثالث طلب ‬\n‫ ناجح: الرابع مرفوض ‬\n‫ ناجح: بعد ثانيتين ‬\n‫ ناجح: بقي رمز واحد ‬\n"}
+{"file": "272-luhn-check.apl", "ok": true, "seconds": 1.432, "output": "‫ ناجح: لون: صالح ‬\n‫ ناجح: لون: خاطئ ‬\n‫ ناجح: لون: مثال كلاسيكي ‬\n"}
+{"file": "273-isbn13-check.apl", "ok": true, "seconds": 1.392, "output": "‫ ناجح: ردمك صالح ‬\n‫ ناجح: ردمك خاطئ ‬\n‫ ناجح: طول خاطئ ‬\n"}
+{"file": "274-hijri-convert.apl", "ok": true, "seconds": 1.634, "output": "‫ 11 مارس 2024 هجرياً: [1445, 9, 1] ‬\n‫ ناجح: أول رمضان 1445 ‬\n"}
+{"file": "275-arabic-indic-digits.apl", "ok": true, "seconds": 1.728, "output": "‫ ناجح: غربية إلى مشرقية ‬\n‫ ناجح: مشرقية إلى غربية ‬\n"}
+{"file": "276-egypt-national-id.apl", "ok": true, "seconds": 2.398, "output": "‫ النتيجة: [2000, 9, 9, 'الدقهلية', 'أنثى'] ‬\n‫ ناجح: سنة الميلاد ‬\n‫ ناجح: المحافظة ‬\n‫ ناجح: النوع من التسلسل الزوجي ‬\n"}
+{"file": "277-zakat-calc.apl", "ok": true, "seconds": 1.093, "output": "‫ مال 300000: [7500.0, 255000] ‬\n‫ ناجح: زكاة 300 ألف ‬\n‫ ناجح: النصاب ‬\n‫ ناجح: دون النصاب لا زكاة ‬\n"}
