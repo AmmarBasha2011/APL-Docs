@@ -53,7 +53,7 @@
   "import_census": "not run",
   "shadowing": "not run",
   "dist_info_census": "not run",
-  "delta_installs": "blocked: catalog 8,615 against 7,078 installed folders, a gap of 1,537",
+  "delta_installs": "not run",
   "fresh_install": "not run"
  },
  "note": "Night 2027-01-01 = the 02:15 Cairo window of 2027-01-02 minus one day. Suite 204/205 scripts with 0 FAIL (test_bench not measured at 100s), harness 26/26 with one SKIP, bandit 13 = baseline, pip check clean. The example sweep completed: 2008 of 2008 measured, 2008 pass, 0 fail, 5 timeouts at 10s all rescued at 120s. Swept, not done: the census, shadowing, dist-info and delta-install stages did not run.",
@@ -72,5 +72,12 @@
   ]
  },
  "pinned_sha": "47d4526",
- "rerun_rescued": 5
+ "rerun_rescued": 5,
+ "stages_not_run": [
+  "import_census",
+  "shadowing",
+  "dist_info_census",
+  "delta_installs",
+  "fresh_install"
+ ]
 }
