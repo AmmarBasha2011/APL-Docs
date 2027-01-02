@@ -140,3 +140,48 @@
 {"file": "140-prime-factors.apl", "ok": true, "seconds": 0.817, "output": "12 = [2, 2, 3]\n315 = [3, 3, 5, 7]\n97 = [97]\n"}
 {"file": "141-totient.apl", "ok": true, "seconds": 0.893, "output": "φ(9) = 6\nφ(10) = 4\nφ(13) = 12\n"}
 {"file": "142-tribonacci.apl", "ok": true, "seconds": 0.89, "output": "0 : 0\n1 : 1\n2 : 1\n3 : 2\n4 : 4\n5 : 7\n6 : 13\n7 : 24\n8 : 44\n9 : 81\n"}
+{"file": "143-catalan.apl", "ok": true, "seconds": 5.622, "output": "[1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862]\n"}
+{"file": "144-pascal.apl", "ok": true, "seconds": 0.712, "output": "[1]\n[1, 1]\n[1, 2, 1]\n[1, 3, 3, 1]\n[1, 4, 6, 4, 1]\n[1, 5, 10, 10, 5, 1]\n"}
+{"file": "145-look-and-say.apl", "ok": true, "seconds": 0.893, "output": "1\n11\n21\n1211\n111221\n312211\n"}
+{"file": "146-arithmetic-sequence.apl", "ok": true, "seconds": 0.498, "output": "‫ الحد العاشر (أول=3، فرق=2): 21 ‬\n‫ مجموع أول 10 حدود: 120 ‬\n‫ مجموع 1 إلى 100: 5050 ‬\n"}
+{"file": "147-geometric-sequence.apl", "ok": true, "seconds": 0.604, "output": "‫ الحد الخامس (أول=2، نسبة=3): 162 ‬\n‫ مجموع أول 5 حدود: 242 ‬\n‫ مجموع قوى 2 العشر الأولى: 1023 ‬\n"}
+{"file": "148-divisors.apl", "ok": true, "seconds": 1.025, "output": "‫ قواسم 28: [1, 2, 4, 7, 14, 28] ‬\n‫ قواسم 36: [1, 2, 3, 4, 6, 9, 12, 18, 36] ‬\n‫ عدد قواسم 100: 9 ‬\n"}
+{"file": "149-lcm-list.apl", "ok": true, "seconds": 0.928, "output": "‫ م.م.أ [4, 6]: 12 ‬\n‫ م.م.أ [2, 3, 4, 5]: 60 ‬\n‫ م.م.أ [1..10]: 2520 ‬\n"}
+{"file": "150-modular-inverse.apl", "ok": true, "seconds": 1.007, "output": "‫ معكوس 3 mod 11 = 4 ‬\n‫ تحقق: 3 × 4 mod 11 = 1 ‬\n‫ معكوس 10 mod 17 = 12 ‬\n"}
+{"file": "151-sieve-count.apl", "ok": true, "seconds": 1.226, "output": "‫ أولية حتى 100: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97] ‬\n‫ عددها: 25 ‬\n‫ عدد الأولية حتى 1000: 168 ‬\n"}
+{"file": "152-chunk-list.apl", "ok": true, "seconds": 0.629, "output": "[[1, 2, 3], [4, 5, 6], [7]]\n‫ [['أ', 'ب'], ['ج', 'د']] ‬\n"}
+{"file": "153-flatten-nested.apl", "ok": true, "seconds": 0.739, "output": "[1, 2, 3, 4, 5, 6]\n‫ ['أ', 'ب', 'ج'] ‬\n"}
+{"file": "154-pairwise.apl", "ok": true, "seconds": 0.611, "output": "[[1, 2], [2, 3], [3, 4]]\n‫ الفروق: [3, 4, 1] ‬\n"}
+{"file": "155-interleave.apl", "ok": true, "seconds": 0.895, "output": "‫ [1, 'أ', 2, 'ب', 3, 'ج'] ‬\n‫ [1, 'أ', 2, 'ب', 'ج', 'د'] ‬\n"}
+{"file": "156-sliding-window.apl", "ok": true, "seconds": 0.607, "output": "[6, 9, 12]\n[30, 50, 70]\n"}
+{"file": "157-dedupe-consecutive.apl", "ok": true, "seconds": 0.693, "output": "[1, 2, 3, 1]\n‫ ['أ', 'ب'] ‬\n"}
+{"file": "158-unique-preserve.apl", "ok": true, "seconds": 0.673, "output": "[3, 1, 2, 4]\n‫ ['ب', 'أ', 'ج'] ‬\n"}
+{"file": "159-zip-manual.apl", "ok": true, "seconds": 0.831, "output": "‫ [['أحمد', 25], ['سارة', 30]] ‬\n‫ {'مفتاح1': 'قيمة1', 'مفتاح2': 'قيمة2'} ‬\n"}
+{"file": "160-group-parity.apl", "ok": true, "seconds": 0.771, "output": "‫ الزوجية: [2, 4, 6, 8] ‬\n‫ الفردية: [1, 3, 5, 7, 9] ‬\n"}
+{"file": "161-running-total.apl", "ok": true, "seconds": 0.717, "output": "[1, 3, 6, 10]\n[10, 5, 25, 30]\n‫ مبيعات: [100, 250, 175, 300] ‬\n‫ تراكمي: [100, 350, 525, 825] ‬\n"}
+{"file": "162-duplicate-finder.apl", "ok": true, "seconds": 0.914, "output": "‫ مكرر: ['أ.txt', 'ج.txt'] ‬\n‫ مكرر: ['ب.txt', 'د.txt'] ‬\n"}
+{"file": "163-backup-names.apl", "ok": true, "seconds": 0.915, "output": "‫ النسخة التالية: data.bak4 ‬\n"}
+{"file": "164-vector2d.apl", "ok": true, "seconds": 1.239, "output": "‫ أ + ب = (4, 6) ‬\n‫ طول أ: 5.0 ‬\n‫ أ × 2 = (6, 8) ‬\n"}
+{"file": "165-complex-manual.apl", "ok": true, "seconds": 1.324, "output": "‫ أ + ب = 3+2i ‬\n‫ أ × ب = 5+1i ‬\n"}
+{"file": "166-matrix-class.apl", "ok": true, "seconds": 1.203, "output": "[6, 8]\n[10, 12]\n‫ محدد أ: -2 ‬\n"}
+{"file": "167-rational.apl", "ok": true, "seconds": 1.364, "output": "1/2 + 1/3 = 5/6\n‫ تبسيط 4/8 = 1/2 ‬\n"}
+{"file": "168-employee-payroll.apl", "ok": true, "seconds": 1.427, "output": "‫ أحمد : الصافي = 5000 ‬\n‫ سارة : الصافي = 10000 ‬\n‫ خالد : الصافي = 5500 ‬\n"}
+{"file": "169-shapes-area.apl", "ok": true, "seconds": 1.233, "output": "‫ المساحة = 16 ‬\n‫ المساحة = 15 ‬\n‫ المساحة = 12.57 ‬\n"}
+{"file": "170-bank-accounts.apl", "ok": true, "seconds": 1.221, "output": "‫ أحمد : 700 ‬\n‫ سارة : 800 ‬\n‫ فشل التحويل: رصيد أحمد غير كاف ‬\n"}
+{"file": "171-school.apl", "ok": true, "seconds": 1.325, "output": "‫ مواد أحمد : ‬\n‫  - رياضيات ( 4 س_معتمدة) ‬\n‫  - علوم ( 3 س_معتمدة) ‬\n‫ إجمالي الس_معتمدة: 7 ‬\n"}
+{"file": "172-animals-farm.apl", "ok": true, "seconds": 1.605, "output": "‫ بقرة : 2 ‬\n‫ دجاجة : 2 ‬\n‫ حصان : 1 ‬\n‫ الأكبر سنا: صقر ( 7 سنوات) ‬\n"}
+{"file": "173-temperature-class.apl", "ok": true, "seconds": 0.885, "output": "0 °C = 32.0 °F = 273.15 K\n100 °C = 212.0 °F = 373.15 K\n212°F = 100.0 °C\n"}
+{"file": "174-recursion-basics.apl", "ok": true, "seconds": 0.654, "output": "3\n2\n1\n‫ انتهى ‬\n‫ المجموع حتى 10: 55 ‬\n"}
+{"file": "175-gcd-euclid.apl", "ok": true, "seconds": 0.485, "output": "‫ ق.م.أ(48, 18) = 6 ‬\n‫ ق.م.أ(100, 75) = 25 ‬\n‫ ق.م.أ(17, 5) = 1 ‬\n"}
+{"file": "176-reverse-string-rec.apl", "ok": true, "seconds": 0.449, "output": "‫ ابحرم ‬\nLPA\n"}
+{"file": "177-palindrome-rec.apl", "ok": true, "seconds": 0.629, "output": "level: True\nabcba: True\nhello: False\n"}
+{"file": "178-sum-digits-rec.apl", "ok": true, "seconds": 0.42, "output": "12345 -> 15\n999 -> 27\n"}
+{"file": "179-binary-rec.apl", "ok": true, "seconds": 0.489, "output": "10 = 1010\n42 = 101010\n255 = 11111111\n"}
+{"file": "180-flatten-rec.apl", "ok": true, "seconds": 0.609, "output": "6\n3\n"}
+{"file": "181-power-rec.apl", "ok": true, "seconds": 0.625, "output": "2^8 = 256\n3^4 = 81\n9^0 = 1\n"}
+{"file": "182-tree-sum.apl", "ok": true, "seconds": 0.809, "output": "‫ مجموع الشجرة: 35 ‬\n"}
+{"file": "183-fib-tree-count.apl", "ok": true, "seconds": 0.629, "output": "‫ فيب(10) = 55 ‬\n‫ عدد الاستدعاءات: 177 ‬\n"}
+{"file": "184-camel-snake.apl", "ok": true, "seconds": 1.146, "output": "hello_world_example\nhelloWorldExample\n"}
+{"file": "185-find-arabic-numbers.apl", "ok": true, "seconds": 0.705, "output": "‫ الرقم 42 والعام 2026 ‬\n365\n"}
+{"file": "186-descriptive-stats.apl", "ok": true, "seconds": 1.379, "output": "‫ المتوسط: 16.77777777777778 ‬\n‫ الوسيط: 15 ‬\n‫ المنوال: 12 ‬\n"}
+{"file": "187-weighted-average.apl", "ok": true, "seconds": 0.744, "output": "‫ المتوسط المرجح: 86.11111111111111 ‬\n"}
