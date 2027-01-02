@@ -7,14 +7,25 @@ only thing that turns one into the other.
 ## The one command a credentialled environment runs
 
     git -C <APL-Docs checkout> fetch origin '+refs/heads/*:refs/remotes/origin/*' \
-      && GH_TOKEN=<token with repo + actions:write> \
-         python3 tools/push_status.py --night <YYYY-MM-DD> --publish
+      && python3 tools/push_status.py --night <YYYY-MM-DD> --publish
 
 That is the whole publish: it reads `sweep-<night>/night.json` plus
 `rows/warmup/rerun/gaps/census.jsonl`, cross-checks the record against the rows,
 builds the `status.json` shape the page reads, commits it on the `status` branch,
 pushes, and dispatches the `docs-site` workflow so the page is rebuilt in the
 same run instead of waiting for the next push to `main` or the 03:17 UTC build.
+
+No token on the command line. The script reads it from `GITHUB_TOKEN`/`GH_TOKEN`
+or from the vault file at `APL_GH_TOKEN_FILE` (default
+`/home/sandbox/.vault/github-token-ammarbasha2011-3a3e9d/password`) and sends it
+as an HTTP header to the contents API. It does not `git push`, so a checkout
+whose remote still holds a dead token publishes anyway, and no credential is
+written into `.git/config`, into shell history or into a process listing. Never
+paste a token into an argument: that is a leaked token.
+
+Re-publishing the same night is a no-op: when `status.json` on the branch already
+holds the document, nothing is committed and the run goes straight to the
+dispatch and the live check.
 
 Flags worth knowing:
 
@@ -26,10 +37,10 @@ Flags worth knowing:
 * `--no-dispatch` - publish without asking GitHub to rebuild the page.
 * `--workflow NAME` / `--dispatch-ref REF` - dispatch a different workflow or ref.
 
-Requirements: repository write access on `status` (push) and a token with
-`actions:write` for the dispatch. `GITHUB_TOKEN` or `GH_TOKEN` is read from the
-environment. Without a token the script publishes and then says plainly that the
-page was not rebuilt and how to rebuild it (`gh workflow run pages.yml`).
+Requirements: a token with repository write access and `actions:write`, in the
+environment or in the vault file. Without one the script says exactly which half
+did not happen; nothing is written to `status` and the page keeps the last good
+file. The remote's own credential is never used and never needed.
 
 ## If it cannot publish, the page must not change
 
