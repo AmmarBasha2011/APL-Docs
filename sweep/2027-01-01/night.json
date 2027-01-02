@@ -1,0 +1,61 @@
+{
+ "night": "2027-01-01",
+ "status": "partial sweep",
+ "mode": "nightly full test",
+ "tested_sha": "102379e",
+ "tested_sha_subject": "merge closed: 6 row(s) verified in the catalog, 0 kept for the next line",
+ "tree": "102379e, main after the setup pull at the 02:15 window of 2027-01-02",
+ "source_env": "nightly-2026-12-10/env (CPython 3.14.10), libraries store nightly-2026-12-10/env/libraries",
+ "store_libraries": 7078,
+ "catalog_libraries": 8615,
+ "store_gap": 1537,
+ "examples_total": 2008,
+ "examples_pass": 0,
+ "examples_failed": 0,
+ "sweep_rows": 0,
+ "sweep_ok": 0,
+ "sweep_timeouts": 0,
+ "seconds_per_row": null,
+ "pip_check": "not run this night",
+ "bandit": {
+  "findings": 13,
+  "baseline": 13,
+  "bandit_version": "1.9.4",
+  "by_test": {
+   "B112": 8,
+   "B311": 2,
+   "B406": 1,
+   "B605": 1,
+   "B606": 1
+  },
+  "severity": {
+   "LOW": 13
+  }
+ },
+ "suite": {
+  "harness_cases_passed": 26,
+  "harness_cases_total": 26,
+  "skipped": [
+   "مساعد (no .out)"
+  ],
+  "scripts_total": 205,
+  "scripts_pass": 204,
+  "scripts_fail": 0,
+  "scripts_timeout": 1,
+  "timeouts": [
+   "test_bench.py at a 100s solo budget"
+  ],
+  "note": "the harness as one command still does not fit the ~110s box call: it printed 26/26 passed and 1 SKIP, then the script stage began and the call was cut. The 205 tests/test_*.py were then run directly in two halves; test_gui needed a 34s solo budget and passed, test_bench did not finish in 100s."
+ },
+ "stages": {
+  "suite": "COMPLETE for the script stage: 204 of 205 test scripts pass, 0 FAIL, one timeout (test_bench at a 100s solo budget, not measured), and the harness cases report 26/26 passed with 1 SKIP (مساعد with no .out).",
+  "bandit": "13 findings at 102379e with the canonical command (B112 x8, B311 x2, B406, B605, B606), all LOW, exactly the 13 baseline at 7429454.",
+  "example_sweep": "BLOCKED, 0 rows. One slice attempted: night_sweep.py, 10 rows, ALARM_SECONDS=10, CHECKPOINT_EVERY=1, STARTUP_BUDGET=200, killed at 100 seconds with no row file created. Same block as night 2026-12-31: the first transpile inside the worker does not return within the box's per-call budget on a 7,078-library store.",
+  "import_census": "not run",
+  "shadowing": "not run",
+  "dist_info_census": "not run",
+  "delta_installs": "blocked: catalog 8,615 against 7,078 installed folders, a gap of 1,537",
+  "fresh_install": "not run"
+ },
+ "note": "Night 2027-01-01 = the 02:15 Cairo window of 2027-01-02 minus one day. Suite and bandit are clean again: 204 of 205 test scripts pass with 0 FAIL, the harness cases are 26/26 with one SKIP, and bandit measures 13, the baseline. The example sweep is blocked exactly as it was last night: one slice was attempted and produced no row inside 100 seconds, because the first transpile in the worker does not finish inside the box's per-call budget on this store. No example is passing, none is failing, and none was timed. Partial sweep, not published."
+}
