@@ -910,3 +910,123 @@
 {"file": "910-bst-insert-delete.apl", "ok": true, "seconds": 2.932, "output": "‫ ناجح: بعد الإدراج ‬\n‫ ناجح: حذف ببن ‬\n‫ ناجح: حذف الجذر ‬\n‫ ناجح: غير موجود ‬\n"}
 {"file": "911-single-number-two.apl", "ok": true, "seconds": 1.355, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: واحد ‬\n"}
 {"file": "912-single-number-three.apl", "ok": true, "seconds": 1.41, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: صفر وواحد ‬\n‫ ناجح: مختلط ‬\n"}
+{"file": "913-hamming-weight-table.apl", "ok": true, "seconds": 6.312, "output": "‫ ناجح: صفر ‬\n‫ ناجح: أحد عشر ‬\n‫ ناجح: قوة اثنين ‬\n‫ ناجح: أقصى ‬\n‫ ناجح: بايت ‬\n"}
+{"file": "914-reverse-bits.apl", "ok": true, "seconds": 1.181, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: واحد ‬\n‫ ناجح: صفر ‬\n‫ ناجح: مرتان ‬\n"}
+{"file": "915-power-of-two-check.apl", "ok": true, "seconds": 1.64, "output": "‫ ناجح: واحد ‬\n‫ ناجح: ستة عشر ‬\n‫ ناجح: ثمانية عشر ‬\n‫ ناجح: صفر ‬\n‫ ناجح: أربعة ‬\n‫ ناجح: ثمانية ‬\n‫ ناجح: أربع وستون ‬\n"}
+{"file": "916-subsets-bitmask.apl", "ok": true, "seconds": 1.414, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: فارغة ‬\n‫ ناجح: عشرة عناصر ‬\n"}
+{"file": "917-max-xor-pair.apl", "ok": true, "seconds": 1.792, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: عنصر ‬\n"}
+{"file": "918-gcd-of-strings.apl", "ok": true, "seconds": 1.566, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: لا قاسم ‬\n‫ ناجح: تكرار ‬\n"}
+{"file": "919-pow-mod-recursive.apl", "ok": true, "seconds": 1.426, "output": "‫ ناجح: ألف ‬\n‫ ناجح: ثلاثة عشر ‬\n‫ ناجح: أس صفر ‬\n‫ ناجح: مقارنة بالمدمج ‬\n"}
+{"file": "920-count-primes-segment.apl", "ok": true, "seconds": 1.867, "output": "‫ ناجح: عشرة ‬\n‫ ناجح: مئة ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: ألف ‬\n"}
+{"file": "921-ugly-number-two.apl", "ok": true, "seconds": 1.927, "output": "‫ ناجح: الأول ‬\n‫ ناجح: العاشر ‬\n‫ ناجح: الخامس عشر ‬\n‫ ناجح: المئة ‬\n"}
+{"file": "922-super-ugly.apl", "ok": true, "seconds": 1.816, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: الأول ‬\n‫ ناجح: مثل القبيح ‬\n"}
+{"file": "923-kth-missing-positive.apl", "ok": true, "seconds": 1.374, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: بعد النهاية ‬\n‫ ناجح: قبل البداية ‬\n"}
+{"file": "924-split-array-largest-sum.apl", "ok": true, "seconds": 2.081, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: ثلاثة أجزاء ‬\n"}
+{"file": "925-koko-bananas.apl", "ok": true, "seconds": 1.76, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: خمس ساعات ‬\n‫ ناجح: ست ساعات ‬\n"}
+{"file": "926-ship-packages.apl", "ok": true, "seconds": 2.058, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: مثال ثالث ‬\n"}
+{"file": "927-find-min-rotated-dup.apl", "ok": true, "seconds": 1.495, "output": "‫ ناجح: بلا تكرار ‬\n‫ ناجح: مع تكرار ‬\n‫ ناجح: غير مدورة ‬\n‫ ناجح: تكرار محير ‬\n"}
+{"file": "928-search-insert-position.apl", "ok": true, "seconds": 1.587, "output": "‫ ناجح: موجود ‬\n‫ ناجح: بين عنصرين ‬\n‫ ناجح: في النهاية ‬\n‫ ناجح: في البداية ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "929-longest-common-prefix-trie.apl", "ok": true, "seconds": 1.787, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: لا بادئة ‬\n‫ ناجح: كلمة ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "930-valid-word-abbreviation.apl", "ok": true, "seconds": 2.483, "output": "‫ ناجح: صالح ‬\n‫ ناجح: حرف خاطئ ‬\n‫ ناجح: عشرة ‬\n‫ ناجح: صفر بادئ ‬\n"}
+{"file": "931-simplify-path.apl", "ok": true, "seconds": 1.612, "output": "‫ ناجح: شرطة أخيرة ‬\n‫ ناجح: فوق الجذر ‬\n‫ ناجح: شرطتان ‬\n‫ ناجح: مختلط ‬\n"}
+{"file": "932-longest-absolute-path.apl", "ok": true, "seconds": 1.662, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: لا ملفات ‬\n‫ ناجح: ملف في الجذر ‬\n"}
+{"file": "933-integer-to-english.apl", "ok": true, "seconds": 3.475, "output": "‫ ناجح: مئة وثلاثة وعشرون ‬\n‫ ناجح: آلاف ‬\n‫ ناجح: مليون ‬\n‫ ناجح: صفر ‬\n‫ ناجح: مليون وعشرة ‬\n"}
+{"file": "934-count-and-say-iter.apl", "ok": true, "seconds": 1.746, "output": "‫ ناجح: الأول ‬\n‫ ناجح: الرابع ‬\n‫ ناجح: الخامس ‬\n‫ ناجح: السادس ‬\n"}
+{"file": "935-multiply-strings-big.apl", "ok": true, "seconds": 2.196, "output": "‫ ناجح: صغير ‬\n‫ ناجح: ثلاثة أرقام ‬\n‫ ناجح: تسعات ‬\n‫ ناجح: صفر ‬\n‫ ناجح: كبير ‬\n"}
+{"file": "936-add-two-digit-lists.apl", "ok": true, "seconds": 1.725, "output": "‫ ناجح: 342 + 465 ‬\n‫ ناجح: صفران ‬\n‫ ناجح: حمل أخير ‬\n‫ ناجح: عشرة ‬\n"}
+{"file": "937-fraction-to-decimal.apl", "ok": true, "seconds": 2.516, "output": "‫ ناجح: نصف ‬\n‫ ناجح: صحيح ‬\n‫ ناجح: دورة ‬\n‫ ناجح: دورة متأخرة ‬\n‫ ناجح: سالب ‬\n"}
+{"file": "938-ones-and-zeroes.apl", "ok": true, "seconds": 2.042, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "939-last-stone-weight.apl", "ok": true, "seconds": 1.432, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: حجر ‬\n‫ ناجح: متساويان ‬\n"}
+{"file": "940-reorganize-string.apl", "ok": true, "seconds": 2.622, "output": "‫ ناجح: سليم ‬\n‫ ناجح: مستحيل ‬\n‫ ناجح: ثلاثة حروف ‬\n‫ ناجح: الطول ‬\n"}
+{"file": "941-task-assign-workers.apl", "ok": true, "seconds": 1.409, "output": "‫ ناجح: عاملان ‬\n‫ ناجح: الكل ‬\n‫ ناجح: لا أحد ‬\n‫ ناجح: لا مهام ‬\n"}
+{"file": "942-boats-to-save.apl", "ok": true, "seconds": 1.501, "output": "‫ ناجح: قارب ‬\n‫ ناجح: ثلاثة ‬\n‫ ناجح: أربعة ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "943-assign-cookies.apl", "ok": true, "seconds": 1.269, "output": "‫ ناجح: طفل واحد ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: لا أحد ‬\n"}
+{"file": "944-queue-reconstruction.apl", "ok": true, "seconds": 1.388, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n"}
+{"file": "945-minimum-cost-sticks.apl", "ok": true, "seconds": 1.462, "output": "‫ ناجح: ثلاث ‬\n‫ ناجح: أربع ‬\n‫ ناجح: عصا ‬\n"}
+{"file": "946-min-cost-climbing.apl", "ok": true, "seconds": 1.295, "output": "‫ ناجح: ثلاث درجات ‬\n‫ ناجح: عشر درجات ‬\n‫ ناجح: درجتان ‬\n"}
+{"file": "947-paint-house.apl", "ok": true, "seconds": 1.64, "output": "‫ ناجح: ثلاثة بيوت ‬\n‫ ناجح: بيت ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "948-delete-and-earn.apl", "ok": true, "seconds": 1.71, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: عنصر ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "949-maximal-rectangle-binary.apl", "ok": true, "seconds": 3.069, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: صفر ‬\n‫ ناجح: واحد ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "950-rate-limiter-window.apl", "ok": true, "seconds": 2.049, "output": "‫ ناجح: أول ‬\n‫ ناجح: ثان ‬\n‫ ناجح: ثالث مرفوض ‬\n‫ ناجح: خرج الأول من النافذة ‬\n‫ ناجح: خرج الثاني ‬\n‫ ناجح: ممتلئة ‬\n"}
+{"file": "951-parking-lot-slots.apl", "ok": true, "seconds": 1.54, "output": "‫ ناجح: كبيرة ‬\n‫ ناجح: متوسطة ‬\n‫ ناجح: لا صغيرة ‬\n‫ ناجح: ممتلئ ‬\n"}
+{"file": "952-elevator-sim.apl", "ok": true, "seconds": 1.959, "output": "‫ ناجح: ثلاثة طلبات ‬\n‫ ناجح: لا طلبات ‬\n‫ ناجح: نفس الطابق ‬\n"}
+{"file": "953-bank-transfer-ledger.apl", "ok": true, "seconds": 8.046, "output": "‫ ناجح: نجح ‬\n‫ ناجح: رصيد b ‬\n‫ ناجح: رُفض ‬\n‫ ناجح: الرفض لا يغير ‬\n‫ ناجح: تراجع عن التحويل ‬\n‫ ناجح: رصيد b أصلي ‬\n"}
+{"file": "954-shopping-offers.apl", "ok": true, "seconds": 2.161, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: بلا عروض ‬\n"}
+{"file": "955-candy-split-sim.apl", "ok": true, "seconds": 1.383, "output": "‫ ناجح: سبع ‬\n‫ ناجح: عشر ‬\n‫ ناجح: لا حلوى ‬\n"}
+{"file": "956-josephus-list.apl", "ok": true, "seconds": 1.266, "output": "‫ ناجح: سبعة وثلاثة ‬\n‫ ناجح: خمسة واثنان ‬\n‫ ناجح: واحد ‬\n"}
+{"file": "957-tic-tac-toe-winner.apl", "ok": true, "seconds": 2.494, "output": "‫ ناجح: صف ‬\n‫ ناجح: عمود ‬\n‫ ناجح: قطر ‬\n‫ ناجح: تعادل ‬\n‫ ناجح: جارية ‬\n"}
+{"file": "958-minesweeper-count.apl", "ok": true, "seconds": 2.4, "output": "‫ ناجح: لوحة صغيرة ‬\n‫ ناجح: خانة ‬\n‫ ناجح: ألغام فقط ‬\n"}
+{"file": "959-spiral-matrix-two.apl", "ok": true, "seconds": 2.583, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: واحد ‬\n‫ ناجح: أربعة ‬\n"}
+{"file": "960-diagonal-traverse.apl", "ok": true, "seconds": 1.665, "output": "‫ ناجح: ثلاثة في ثلاثة ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "961-prefix-sum-2d.apl", "ok": true, "seconds": 2.054, "output": "‫ ناجح: منطقة أولى ‬\n‫ ناجح: منطقة ثانية ‬\n‫ ناجح: منطقة ثالثة ‬\n‫ ناجح: خلية ‬\n"}
+{"file": "962-difference-array.apl", "ok": true, "seconds": 1.415, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: بلا تحديثات ‬\n‫ ناجح: كل المجال ‬\n"}
+{"file": "963-corporate-flight-bookings.apl", "ok": true, "seconds": 1.433, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n"}
+{"file": "964-car-pooling.apl", "ok": true, "seconds": 1.533, "output": "‫ ناجح: لا تكفي ‬\n‫ ناجح: تكفي ‬\n‫ ناجح: ثلاث رحلات ‬\n"}
+{"file": "965-range-addition-sorted.apl", "ok": true, "seconds": 1.468, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: منفصلة ‬\n‫ ناجح: تلامس ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "966-skyline-heights.apl", "ok": true, "seconds": 1.97, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: متلاصقان ‬\n"}
+{"file": "967-merge-sorted-streams.apl", "ok": true, "seconds": 1.635, "output": "‫ ناجح: ثلاث قوائم ‬\n‫ ناجح: لا قوائم ‬\n‫ ناجح: فارغة وواحدة ‬\n"}
+{"file": "968-smallest-range-k-lists.apl", "ok": true, "seconds": 2.143, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: متطابقة ‬\n"}
+{"file": "969-kth-largest-quickselect.apl", "ok": true, "seconds": 2.185, "output": "‫ ناجح: الثاني ‬\n‫ ناجح: الرابع ‬\n‫ ناجح: عنصر ‬\n"}
+{"file": "970-sort-colors-three-way.apl", "ok": true, "seconds": 1.936, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: ثلاثة ‬\n‫ ناجح: متشابهة ‬\n"}
+{"file": "971-merge-intervals-count.apl", "ok": true, "seconds": 1.568, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: متلاصقة ‬\n‫ ناجح: مجال يحوي الباقي ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "972-longest-increasing-triplet.apl", "ok": true, "seconds": 1.547, "output": "‫ ناجح: تصاعدي ‬\n‫ ناجح: تنازلي ‬\n‫ ناجح: متقطعة ‬\n‫ ناجح: متساوية ‬\n"}
+{"file": "973-russian-doll.apl", "ok": true, "seconds": 2.108, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: متطابقة ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "974-lis-count.apl", "ok": true, "seconds": 2.197, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: متساوية ‬\n‫ ناجح: ثلاث ‬\n"}
+{"file": "975-max-sum-increasing.apl", "ok": true, "seconds": 1.598, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: تصاعدي ‬\n‫ ناجح: تنازلي ‬\n"}
+{"file": "976-bitonic-subsequence.apl", "ok": true, "seconds": 2.06, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: تصاعدي ‬\n"}
+{"file": "977-longest-chain-pairs.apl", "ok": true, "seconds": 1.549, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: كلها ‬\n‫ ناجح: ازدحام ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "978-min-deletions-sorted.apl", "ok": true, "seconds": 1.596, "output": "‫ ناجح: حذف واحد ‬\n‫ ناجح: معكوسة ‬\n‫ ناجح: مرتبة ‬\n‫ ناجح: متساويات ‬\n"}
+{"file": "979-shortest-supersequence.apl", "ok": true, "seconds": 1.801, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: متطابقان ‬\n‫ ناجح: فارغ ‬\n"}
+{"file": "980-min-ascii-delete-sum.apl", "ok": true, "seconds": 1.744, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: متطابقان ‬\n"}
+{"file": "981-palindrome-removal.apl", "ok": true, "seconds": 1.747, "output": "‫ ناجح: حذف واحد ‬\n‫ ناجح: كلها مختلفة ‬\n‫ ناجح: متناظرة ‬\n‫ ناجح: اثنان متشابهان ‬\n"}
+{"file": "982-restore-ip-addresses.apl", "ok": true, "seconds": 2.654, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: أصفار ‬\n‫ ناجح: ست خانات ‬\n‫ ناجح: واحدات ‬\n"}
+{"file": "983-hash-set-design.apl", "ok": true, "seconds": 2.213, "output": "‫ ناجح: موجود ‬\n‫ ناجح: غير موجود ‬\n‫ ناجح: بعد الإزالة ‬\n‫ ناجح: إزالة بعد تكرار ‬\n"}
+{"file": "984-my-calendar.apl", "ok": true, "seconds": 1.637, "output": "‫ ناجح: أول ‬\n‫ ناجح: تداخل ‬\n‫ ناجح: متلاصق ‬\n‫ ناجح: قبله مباشرة ‬\n‫ ناجح: يحوي الكل ‬\n"}
+{"file": "985-my-calendar-two.apl", "ok": true, "seconds": 1.993, "output": "‫ ناجح: أول ‬\n‫ ناجح: ثان ‬\n‫ ناجح: مزدوج ‬\n‫ ناجح: ثلاثي ‬\n‫ ناجح: قبل ‬\n‫ ناجح: مزدوج آخر ‬\n"}
+{"file": "986-data-stream-first-bad.apl", "ok": true, "seconds": 1.598, "output": "‫ ناجح: خمسة ‬\n‫ ناجح: واحد ‬\n‫ ناجح: ألف ‬\n‫ ناجح: عدد قليل من الاستدعاءات ‬\n"}
+{"file": "987-guess-higher-lower.apl", "ok": true, "seconds": 1.793, "output": "‫ ناجح: عشرة ‬\n‫ ناجح: واحد ‬\n‫ ناجح: الحد الأدنى ‬\n‫ ناجح: الحد الأعلى ‬\n"}
+{"file": "988-random-pick-weight.apl", "ok": true, "seconds": 2.192, "output": "‫ ناجح: توزيع ‬\n‫ ناجح: التفاف ‬\n"}
+{"file": "989-shuffle-array-lcg.apl", "ok": true, "seconds": 2.013, "output": "‫ ناجح: نفس العناصر ‬\n‫ ناجح: نفس البذرة نفس الخلط ‬\n‫ ناجح: الأصل لم يتغير ‬\n"}
+{"file": "990-reservoir-sampling-fixed.apl", "ok": true, "seconds": 1.788, "output": "‫ ناجح: من التدفق ‬\n‫ ناجح: نفس البذرة ‬\n‫ ناجح: عنصر واحد ‬\n"}
+{"file": "991-linked-list-cycle-array.apl", "ok": true, "seconds": 1.609, "output": "‫ ناجح: حلقة ‬\n‫ ناجح: بلا حلقة ‬\n‫ ناجح: حلقة ذاتية ‬\n‫ ناجح: عقدة وحيدة ‬\n"}
+{"file": "992-linked-list-middle-array.apl", "ok": true, "seconds": 1.264, "output": "‫ ناجح: فردي ‬\n‫ ناجح: زوجي ‬\n‫ ناجح: واحد ‬\n"}
+{"file": "993-reverse-linked-list-arrays.apl", "ok": true, "seconds": 7.816, "output": "‫ ناجح: الأصل ‬\n‫ ناجح: المعكوس ‬\n"}
+{"file": "994-palindrome-linked-list.apl", "ok": true, "seconds": 1.437, "output": "‫ ناجح: زوجي ‬\n‫ ناجح: فردي ‬\n‫ ناجح: غير متناظرة ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "995-remove-nth-from-end.apl", "ok": true, "seconds": 1.452, "output": "‫ ناجح: الثاني من النهاية ‬\n‫ ناجح: الوحيد ‬\n‫ ناجح: الأخير ‬\n‫ ناجح: الأول ‬\n"}
+{"file": "996-odd-even-list.apl", "ok": true, "seconds": 1.336, "output": "‫ ناجح: خمسة ‬\n‫ ناجح: سبعة ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "997-rotate-list-right.apl", "ok": true, "seconds": 1.186, "output": "‫ ناجح: اثنان ‬\n‫ ناجح: أكبر من الطول ‬\n‫ ناجح: صفر ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "998-letter-combinations-count.apl", "ok": true, "seconds": 2.071, "output": "‫ ناجح: اثنان وثلاثة ‬\n‫ ناجح: فارغة ‬\n‫ ناجح: رقم واحد ‬\n‫ ناجح: سبعة وتسعة ‬\n"}
+{"file": "999-permutations-unique.apl", "ok": true, "seconds": 1.586, "output": "‫ ناجح: مع تكرار ‬\n‫ ناجح: ستة ‬\n‫ ناجح: فارغة ‬\n‫ ناجح: متطابقان ‬\n"}
+{"file": "1000-subsets-unique.apl", "ok": true, "seconds": 1.55, "output": "‫ ناجح: ست ‬\n‫ ناجح: صفر ‬\n‫ ناجح: أربع ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "1001-combination-sum-two.apl", "ok": true, "seconds": 1.989, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: مثال ثان ‬\n‫ ناجح: لا حل ‬\n"}
+{"file": "1002-combinations-k.apl", "ok": true, "seconds": 1.653, "output": "‫ ناجح: أربعة واثنان ‬\n‫ ناجح: واحد ‬\n‫ ناجح: ستة وثلاثة ‬\n‫ ناجح: صفر ‬\n"}
+{"file": "1003-gray-subsets-order.apl", "ok": true, "seconds": 2.093, "output": "‫ ناجح: ثماني مجموعات ‬\n‫ ناجح: فرق عنصر واحد ‬\n"}
+{"file": "1004-beautiful-arrangement.apl", "ok": true, "seconds": 1.663, "output": "‫ ناجح: واحد ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: ثلاثة ‬\n‫ ناجح: أربعة ‬\n‫ ناجح: ستة ‬\n"}
+{"file": "1005-matchsticks-square.apl", "ok": true, "seconds": 2.343, "output": "‫ ناجح: ممكن ‬\n‫ ناجح: غير ممكن ‬\n‫ ناجح: متساوية ‬\n‫ ناجح: قليلة ‬\n"}
+{"file": "1006-partition-k-subsets.apl", "ok": true, "seconds": 2.599, "output": "‫ ناجح: أربع مجموعات ‬\n‫ ناجح: لا يقسم ‬\n‫ ناجح: سبعة عناصر ‬\n‫ ناجح: اثنتان ‬\n"}
+{"file": "1007-sudoku-solver-mini.apl", "ok": true, "seconds": 2.372, "output": "‫ ناجح: حُلت ‬\n‫ ناجح: صف سليم ‬\n‫ ناجح: صف سليم ‬\n‫ ناجح: صف سليم ‬\n‫ ناجح: صف سليم ‬\n"}
+{"file": "1008-target-sum-combos.apl", "ok": true, "seconds": 1.473, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: عنصر ‬\n‫ ناجح: مستحيل ‬\n‫ ناجح: أصفار ‬\n"}
+{"file": "1009-expression-add-operators.apl", "ok": true, "seconds": 2.943, "output": "‫ ناجح: ستة ‬\n‫ ناجح: ثمانية ‬\n‫ ناجح: أصفار ‬\n‫ ناجح: أصفار فقط ‬\n‫ ناجح: لا حل ‬\n"}
+{"file": "1010-rotate-matrix-in-place.apl", "ok": true, "seconds": 1.428, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: اثنان ‬\n‫ ناجح: واحد ‬\n"}
+{"file": "1011-transpose-matrix.apl", "ok": true, "seconds": 1.452, "output": "‫ ناجح: اثنان في ثلاثة ‬\n‫ ناجح: مربعة ‬\n‫ ناجح: مرتان ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "1012-toeplitz-check.apl", "ok": true, "seconds": 1.37, "output": "‫ ناجح: توبليتز ‬\n‫ ناجح: ليست توبليتز ‬\n‫ ناجح: خلية ‬\n"}
+{"file": "1013-lonely-pixel.apl", "ok": true, "seconds": 2.191, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: مزدحمة ‬\n‫ ناجح: بيضاء ‬\n"}
+{"file": "1014-island-perimeter.apl", "ok": true, "seconds": 1.539, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: خلية ‬\n‫ ناجح: خلية مع ماء ‬\n"}
+{"file": "1015-max-area-island.apl", "ok": true, "seconds": 2.843, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: بلا أرض ‬\n‫ ناجح: كلها أرض ‬\n"}
+{"file": "1016-number-of-distinct-islands.apl", "ok": true, "seconds": 2.841, "output": "‫ ناجح: شكل واحد ‬\n‫ ناجح: ثلاثة أشكال ‬\n‫ ناجح: بلا جزر ‬\n"}
+{"file": "1017-shortest-bridge.apl", "ok": true, "seconds": 3.285, "output": "‫ ناجح: خطوة ‬\n‫ ناجح: خطوتان ‬\n‫ ناجح: حلقة ‬\n"}
+{"file": "1018-minimum-knight-moves.apl", "ok": true, "seconds": 2.291, "output": "‫ ناجح: حركة واحدة ‬\n‫ ناجح: أربع حركات ‬\n‫ ناجح: نفس الخانة ‬\n‫ ناجح: قطرية ‬\n"}
+{"file": "1019-open-the-lock.apl", "ok": true, "seconds": 2.328, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: لفة واحدة ‬\n‫ ناجح: بداية ميتة ‬\n‫ ناجح: الهدف بداية ‬\n"}
+{"file": "1020-dungeon-game.apl", "ok": true, "seconds": 2.108, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: خلية ‬\n‫ ناجح: موجبة ‬\n"}
+{"file": "1021-last-stone-weight-two.apl", "ok": true, "seconds": 1.825, "output": "‫ ناجح: واحد ‬\n‫ ناجح: خمسة ‬\n‫ ناجح: حجر ‬\n"}
+{"file": "1022-stone-game.apl", "ok": true, "seconds": 1.734, "output": "‫ ناجح: فارق واحد ‬\n‫ ناجح: فارق خمسة ‬\n‫ ناجح: كومة ‬\n"}
+{"file": "1023-predict-the-winner.apl", "ok": true, "seconds": 1.455, "output": "‫ ناجح: يخسر ‬\n‫ ناجح: يفوز ‬\n‫ ناجح: رقم واحد ‬\n"}
+{"file": "1024-largest-divisible-subset.apl", "ok": true, "seconds": 2.187, "output": "‫ ناجح: ثلاثة ‬\n‫ ناجح: قوى اثنين ‬\n‫ ناجح: فارغة ‬\n"}
+{"file": "1025-sum-subarray-minimums.apl", "ok": true, "seconds": 2.501, "output": "‫ ناجح: أربعة ‬\n‫ ناجح: خمسة ‬\n‫ ناجح: عنصر ‬\n"}
+{"file": "1026-jump-game-three.apl", "ok": true, "seconds": 2.116, "output": "‫ ناجح: ممكن ‬\n‫ ناجح: غير ممكن ‬\n‫ ناجح: في البداية ‬\n"}
+{"file": "1027-cheapest-flights-k-stops.apl", "ok": true, "seconds": 1.974, "output": "‫ ناجح: توقف واحد ‬\n‫ ناجح: توقفان ‬\n‫ ناجح: لا طريق ‬\n"}
+{"file": "1028-network-delay-time.apl", "ok": true, "seconds": 1.712, "output": "‫ ناجح: مثال أول ‬\n‫ ناجح: عقدتان ‬\n‫ ناجح: لا يصل ‬\n"}
+{"file": "1029-path-min-effort.apl", "ok": true, "seconds": 2.972, "output": "‫ ناجح: جهد اثنان ‬\n‫ ناجح: جهد واحد ‬\n‫ ناجح: خلية ‬\n"}
+{"file": "1030-longest-increasing-path-matrix.apl", "ok": true, "seconds": 2.496, "output": "‫ ناجح: أربعة ‬\n‫ ناجح: أربعة ثانية ‬\n‫ ناجح: خلية ‬\n"}
+{"file": "1031-count-sorted-vowels.apl", "ok": true, "seconds": 1.321, "output": "‫ ناجح: طول واحد ‬\n‫ ناجح: طول اثنين ‬\n‫ ناجح: طول كبير ‬\n"}
+{"file": "1032-paint-fence.apl", "ok": true, "seconds": 1.512, "output": "‫ ناجح: ثلاثة ألواح لونان ‬\n‫ ناجح: لوح ‬\n‫ ناجح: سبعة ألواح ‬\n"}
